@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/c4221e07cab1da25f6594d4d445fd843c93b4d0111dac28ecbd129084f59ed70.txt",
+   "text": "texts/2026-11/55efb5ec381bda3706db1241659953ccde32072e206e094a97d34c3fa2c69b5f.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
@@ -183,6 +183,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "spot_monthly",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.025,
   "base_offpeak": null,

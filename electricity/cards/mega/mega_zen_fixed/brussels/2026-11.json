@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/5ea8c5cb936269a83acc5aac9e7c9f1cfc92322f54d59b68c8598c86a6f9ce66.txt",
+   "text": "texts/2026-11/f3fc9b5182bd6733aa4688901812e9fc6d1fc9cfdba38ba50a69f0d1bc02b97f.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
@@ -56,6 +56,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": null,
   "base_offpeak": null,

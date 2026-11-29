@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/80782235f88d936a25346184e813439aee5c0fbe12bf546a3ec1dd74bf196e09.txt",
+   "text": "texts/2026-11/2e6b4076c0107405b1acc1a3265a6a6db959a9b61c37c56f3fe498573da70e70.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2027-incl.-btw-vast",
    "variant": "text"
   },
@@ -159,6 +159,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": null,
   "base_offpeak": null,

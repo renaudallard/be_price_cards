@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/59bbc3f3c679e800d2078bff27e0f4c5d626ab4acac63c12c0e934e275295d63.txt",
+   "text": "texts/2026-11/ce5f0c0b1c04a06f24561634f1f68235df7fd8cfe177f07e43bfbe03cfcb16bb.txt",
    "url": "https://www.ebem.be/tarieven/",
    "variant": "text"
   },
@@ -178,6 +178,7 @@
   "yearly_fixed_fee_exclusive_night": 35.04
  },
  "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.0125,
   "base_offpeak": null,

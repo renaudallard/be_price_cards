@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "b5ee3ef67a35db4034099064315a87b2821ee72675a16805c7e0f4233f3447c2",
@@ -152,6 +152,7 @@
   "yearly_fixed_fee": 25.0
  },
  "energy_kind": "dynamic",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.012,
   "base_offpeak": null,

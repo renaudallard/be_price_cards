@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/a2b59aa9c4ef9f96ef448d24b5044c5fc02231d98a9e2c3b948f142418891281.txt",
+   "text": "texts/2026-11/a60944bd2d3ca567bcf312e190afbe0f7c9d75457c08d5641905c758aa1e95c1.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-variabel",
    "variant": "text"
   },
@@ -178,6 +178,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": null,
   "base_offpeak": null,

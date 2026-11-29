@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/f0a7fa0c67c14b29a4bffbcd92934892fe8659a80bff96058c11b8df4e473cd3.txt",
+   "text": "texts/2026-11/64d9415b8544ec1845c5b5c9fcef0f0de56ebbe64190d7fae0f908308a59e670.txt",
    "url": "https://ecopower.be/groene-stroom/dynamische-burgerstroom",
    "variant": "text"
   },
@@ -157,6 +157,7 @@
   "yearly_fixed_fee": 60.0
  },
  "energy_kind": "dynamic",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.015,
   "base_offpeak": null,

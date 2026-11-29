@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/a28fd98fd5511636e6466912ef4541c8e0d7fc8fabb23c212938edb9ae2d2654.txt",
+   "text": "texts/2026-11/63670d07580e4841cd793cb3ece2e844593912c6fcc2391b128b4445a918fbcb.txt",
    "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten",
    "variant": "text"
   },
@@ -240,6 +240,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.03,
   "base_offpeak": null,

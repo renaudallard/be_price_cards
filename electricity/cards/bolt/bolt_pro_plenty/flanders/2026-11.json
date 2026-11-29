@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/05e2564504f50ef92cec48e381b6f7c44cb50998738fecb90c8b1958b86312a6.txt",
+   "text": "texts/2026-11/a326ef768b66388c581a04d5e3bbcea1f1693dc5589629ac314fc88a6f6fc940.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
@@ -179,6 +179,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": -0.01133,
   "base_offpeak": null,

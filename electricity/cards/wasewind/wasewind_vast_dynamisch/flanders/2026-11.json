@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
-   "text": "texts/2026-11/19249f331bf1c6c0602d7705b9867a1b345fa2df0fa686eb9a3e474474b1e7fe.txt",
+   "text": "texts/2026-11/1e1f8b62f1c8808a756388e8223f3495f1cb4d4006b127314b43b2864c702f6f.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-dynamisch",
    "variant": "text"
   },
@@ -157,6 +157,7 @@
   "yearly_fixed_fee": 65.0
  },
  "energy_kind": "dynamic",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": null,
   "base_offpeak": null,

@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-11-28T14:31:46.666190+00:00",
+ "_cached_at": "2026-11-29T12:51:54.337499+00:00",
  "_probe_key": null,
- "_schema_version": 93,
- "_seen_on": "2026-11-28",
+ "_schema_version": 94,
+ "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "fe95bb7f7ea1b56851d0e35946036c86202095d7133d928f1767297ad30e7ce0",
@@ -126,6 +126,7 @@
   "yearly_fixed_fee_exclusive_night": null
  },
  "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
  "injection": {
   "base": 0.0003,
   "base_offpeak": null,
