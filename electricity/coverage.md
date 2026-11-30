@@ -15,8 +15,8 @@ month the archive does not hold.
 - [bolt](coverage/bolt.md): 36 rows, 2025-01 to 2026-11
 - [cociter](coverage/cociter.md): 3 rows, 2024-09 to 2026-11
 - [dats24](coverage/dats24.md): 2 rows, 2023-11 to 2026-07
-- [dots](coverage/dots.md): 2 rows, 2026-11 to 2026-11
-- [ebem](coverage/ebem.md): 3 rows, 2025-01 to 2026-11
+- [dots](coverage/dots.md): 2 rows, 2026-11 to 2026-12
+- [ebem](coverage/ebem.md): 3 rows, 2025-01 to 2026-12
 - [ecofix](coverage/ecofix.md): 8 rows, 2026-05 to 2026-11
 - [ecopower](coverage/ecopower.md): 2 rows, 2025-01 to 2026-11
 - [elegant](coverage/elegant.md): 3 rows, 2025-11 to 2026-11
@@ -25,11 +25,11 @@ month the archive does not hold.
 - [energyknights](coverage/energyknights.md): 8 rows, 2025-01 to 2026-11
 - [energyvision](coverage/energyvision.md): 13 rows, 2025-09 to 2026-11
 - [engie](coverage/engie.md): 53 rows, 2023-11 to 2026-11
-- [frank](coverage/frank.md): 12 rows, 2025-01 to 2026-11
+- [frank](coverage/frank.md): 12 rows, 2025-01 to 2026-12
 - [luminus](coverage/luminus.md): 20 rows, 2024-01 to 2026-11
 - [mega](coverage/mega.md): 61 rows, 2024-01 to 2026-11
 - [octaplus](coverage/octaplus.md): 27 rows, 2023-11 to 2026-11
 - [social](coverage/social.md): 9 rows, 2023-11 to 2026-11
 - [totalenergies](coverage/totalenergies.md): 40 rows, 2026-09 to 2026-11
-- [trevion](coverage/trevion.md): 7 rows, 2026-02 to 2026-11
+- [trevion](coverage/trevion.md): 7 rows, 2026-02 to 2026-12
 - [wasewind](coverage/wasewind.md): 4 rows, 2026-01 to 2027-01

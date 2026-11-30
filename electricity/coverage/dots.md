@@ -9,7 +9,7 @@ captured while it was current; a month marked `(not parsed)` is a card the archi
 holds but no reader could read, so there is no JSON to link; a blank cell is a
 month the archive does not hold.
 
-| contract | region | 2026-11 |
-| --- | --- | --- |
-| dots_dynamic | flanders | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-11/9a42673f9c37c93197c614f971f8f2e84080e168727a0c48a53d14958ea596f9.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic/flanders/2026-11.json) |
-| dots_dynamic_insights | flanders | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-11/00cfcfc4f82eeac83fbbfd4b63b0cb9ba5303c144650194c1d42d31f348a2970.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic_insights/flanders/2026-11.json) |
+| contract | region | 2026-11 | 2026-12 |
+| --- | --- | --- | --- |
+| dots_dynamic | flanders | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-11/9a42673f9c37c93197c614f971f8f2e84080e168727a0c48a53d14958ea596f9.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic/flanders/2026-11.json) | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-12/d82e7652d94e096ebbee82afe522a0a39b8625386b2ea58a8d28f34506fd8132.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic/flanders/2026-12.json) |
+| dots_dynamic_insights | flanders | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-11/00cfcfc4f82eeac83fbbfd4b63b0cb9ba5303c144650194c1d42d31f348a2970.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic_insights/flanders/2026-11.json) | [pdf](https://github.com/renaudallard/be_price_cards/releases/download/electricity-2026-12/303286ace1587b72c7b2340001bee98f211480b0f04b8f5998ad9c409155e996.pdf) [json](https://github.com/renaudallard/be_price_cards/blob/main/electricity/cards/dots/dots_dynamic_insights/flanders/2026-12.json) |
