@@ -20,6 +20,7 @@ parsed it, both in this archive. A blank cell is a month it does not hold.
 - [inasep](coverage/inasep.md): 1 rows, 2026-09 to 2026-11
 - [inbw](coverage/inbw.md): 1 rows, 2026-09 to 2026-11
 - [pidpa](coverage/pidpa.md): 64 rows, 2026-09 to 2026-11
+- [saint_leger](coverage/saint_leger.md): 1 rows, 2026-11 to 2026-11
 - [swde](coverage/swde.md): 1 rows, 2026-09 to 2026-11
 - [vivaqua](coverage/vivaqua.md): 1 rows, 2026-09 to 2026-11
 - [water_link](coverage/water_link.md): 6 rows, 2026-09 to 2026-09
