@@ -1,0 +1,76 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "text": "texts/2026-12/aeef107bbc332378506c040a89d65d3fe0f353ae9f4ea17dc64492fda2ca64f9.txt",
+   "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten/",
+   "variant": "text"
+  },
+  {
+   "pdf": "f149edb6744db6b4601b5dcefd4d950948511241ccb85d4fe864e82eeb9fd6dd",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/3389d008358264b6567714cd6d7c364d126e3764dfa03976ad32f44bdb8de28d.txt",
+   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012612_NL_ENECO_GAS_FIX_ONE.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "live",
+ "contract": "eneco_aardgas_fix_one",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.0429
+    ],
+    "t2": [
+     140.93,
+     0.022099999999999998
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0464
+    ],
+    "t2": [
+     122.05,
+     0.0253
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 65.0,
+  "kind": "fixed",
+  "price": 0.1012
+ },
+ "publication_label": "2026-12",
+ "schema": 3,
+ "source_url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012612_NL_ENECO_GAS_FIX_ONE.pdf",
+ "supplier": "eneco",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0,
+  "excise": [
+   [
+    12000.0,
+    0.010929
+   ],
+   [
+    null,
+    0.01183
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-12-31"
+}

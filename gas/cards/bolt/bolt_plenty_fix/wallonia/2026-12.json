@@ -1,0 +1,72 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "text": "texts/2026-12/321d67de46c778fe88205e7f2e7b1c74b80c93ee3f7d828c64f8057deb3cf7d4.txt",
+   "url": "https://www.boltenergie.be/fr/listes-des-prix",
+   "variant": "text"
+  },
+  {
+   "pdf": "9cb25d67bb70b28974bbd9a77e28ba1e8e42fe351d93549911c1307a1a9189c4",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/0a8f8aa736972ac03c982e6fd5c49ee440fb75dbf7a14a5047945b8dc7affc4f.txt",
+   "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_ng_fr_202612.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "live",
+ "contract": "bolt_plenty_fix",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.04198
+    ],
+    "t2": [
+     140.93,
+     0.021150000000000002
+    ]
+   },
+   "transport": 0.0016539999999999999
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0464
+    ],
+    "t2": [
+     122.05,
+     0.02259
+    ]
+   },
+   "transport": 0.0016539999999999999
+  }
+ },
+ "energy": {
+  "fee": 47.88,
+  "kind": "fixed",
+  "price": 0.10400000000000001
+ },
+ "publication_label": "2026-12",
+ "schema": 3,
+ "source_url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_ng_fr_202612.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0,
+  "excise": [
+   [
+    null,
+    0.0109286
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-12-31"
+}
