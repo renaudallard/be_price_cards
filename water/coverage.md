@@ -7,20 +7,20 @@ Each month links to what its tariff was parsed from and to what came out of it:
 the text of the page as it was read, and `json` the tariff as the integration
 parsed it, both in this archive. A blank cell is a month it does not hold.
 
-- [agso_knokke](coverage/agso_knokke.md): 1 rows, 2026-09 to 2026-11
-- [aiec](coverage/aiec.md): 1 rows, 2026-09 to 2026-11
-- [aiem](coverage/aiem.md): 1 rows, 2026-09 to 2026-11
-- [aquaduin](coverage/aquaduin.md): 1 rows, 2026-09 to 2026-11
-- [ciesac](coverage/ciesac.md): 1 rows, 2026-09 to 2026-11
-- [cile](coverage/cile.md): 1 rows, 2026-09 to 2026-11
-- [de_watergroep](coverage/de_watergroep.md): 700 rows, 2026-09 to 2026-11
-- [farys](coverage/farys.md): 267 rows, 2026-09 to 2026-11
-- [iden](coverage/iden.md): 1 rows, 2026-09 to 2026-11
-- [ieg](coverage/ieg.md): 1 rows, 2026-09 to 2026-11
-- [inasep](coverage/inasep.md): 1 rows, 2026-09 to 2026-11
-- [inbw](coverage/inbw.md): 1 rows, 2026-09 to 2026-11
-- [pidpa](coverage/pidpa.md): 64 rows, 2026-09 to 2026-11
-- [saint_leger](coverage/saint_leger.md): 1 rows, 2026-11 to 2026-11
-- [swde](coverage/swde.md): 1 rows, 2026-09 to 2026-11
-- [vivaqua](coverage/vivaqua.md): 1 rows, 2026-09 to 2026-11
+- [agso_knokke](coverage/agso_knokke.md): 1 rows, 2026-09 to 2026-12
+- [aiec](coverage/aiec.md): 1 rows, 2026-09 to 2026-12
+- [aiem](coverage/aiem.md): 1 rows, 2026-09 to 2026-12
+- [aquaduin](coverage/aquaduin.md): 1 rows, 2026-09 to 2026-12
+- [ciesac](coverage/ciesac.md): 1 rows, 2026-09 to 2026-12
+- [cile](coverage/cile.md): 1 rows, 2026-09 to 2026-12
+- [de_watergroep](coverage/de_watergroep.md): 700 rows, 2026-09 to 2026-12
+- [farys](coverage/farys.md): 267 rows, 2026-09 to 2026-12
+- [iden](coverage/iden.md): 1 rows, 2026-09 to 2026-12
+- [ieg](coverage/ieg.md): 1 rows, 2026-09 to 2026-12
+- [inasep](coverage/inasep.md): 1 rows, 2026-09 to 2026-12
+- [inbw](coverage/inbw.md): 1 rows, 2026-09 to 2026-12
+- [pidpa](coverage/pidpa.md): 64 rows, 2026-09 to 2026-12
+- [saint_leger](coverage/saint_leger.md): 1 rows, 2026-11 to 2026-12
+- [swde](coverage/swde.md): 1 rows, 2026-09 to 2026-12
+- [vivaqua](coverage/vivaqua.md): 1 rows, 2026-09 to 2026-12
 - [water_link](coverage/water_link.md): 6 rows, 2026-09 to 2026-09
