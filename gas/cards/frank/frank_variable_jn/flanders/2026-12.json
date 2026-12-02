@@ -2,7 +2,7 @@
  "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "text": "texts/2026-12/615f06f39830512e84ffa6a03407c6101a472ebcf055df51e5d91513ab3e83f9.txt",
+   "text": "texts/2026-12/b33ba448ea05a95ef6c215bfe03429fa52578bbcc58de3479c4ce4cc1fb4d27e.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Gas*\"]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..39]')]",
    "variant": "text"
   },

@@ -1,0 +1,44 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "pdf": "9e0e301c38b86747e70549730c2fceab9046ccc829db170eff2f794cad15c791",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/2ffa6f747145dce55c3fe7c008266d9d3f2b94fbf8dc47614502dcb6b6eda50d.txt",
+   "url": "https://www.belvus.be/public/tariefkaarten/2026-02/Tariefkaart_SmartPlus_GAS.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "belvus_smart_plus",
+ "dsos": {},
+ "energy": {
+  "base": 0.014818800000000002,
+  "factor": 0.0011660000000000002,
+  "fee": 130.0,
+  "formula": "(TTF_RLP x 1,1) + €13,98/MWh",
+  "index": "TTF_RLP",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.054484,
+  "settled": false,
+  "vat_grossed": [
+   "factor",
+   "base",
+   "price"
+  ]
+ },
+ "publication_label": "2026-02",
+ "schema": 3,
+ "source_url": "https://www.belvus.be/public/tariefkaarten/2026-02/Tariefkaart_SmartPlus_GAS.pdf",
+ "supplier": "belvus",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0,
+  "excise": [],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-02-28"
+}

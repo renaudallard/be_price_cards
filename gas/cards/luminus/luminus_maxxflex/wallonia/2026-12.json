@@ -2,9 +2,9 @@
  "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "pdf": "392e1fb8bc6e53a289eb207ca9d4f3af747135edf86f217109b91b84cff818f8",
+   "pdf": "7bcd012786303cba620493917071a6a201ddb59cf8069e2176e1235a2ea62310",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-12/b374d765d29f9263f8378b6d3ee25677050274ad38cbb89371cfc4b4042088a6.txt",
+   "text": "texts/2026-12/ea7ddb5ebc2545d719e415d817e055e384cd7c209374245c99962c45ce9efe95.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=maxxflex&energyType=gas&language=fr&tabValue=Wallonia",
    "variant": "plain"
   }
@@ -57,7 +57,7 @@
   "index": "TTF DAH M",
   "kind": "indexed",
   "period": "month",
-  "price": 0.10800000000000001,
+  "price": 0.111,
   "settled": false,
   "vat_grossed": []
  },

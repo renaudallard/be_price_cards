@@ -1,0 +1,62 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "pdf": "97901aef74759bab75bd49cff5764ef6dc8cb88ee3e8c4413004ab2f11986fd4",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/03e2304851a48a2402d140189020d88312e929d4fac48eab1e2b77fd87bc4eb2.txt",
+   "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_ng_fr_202508.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "bolt_plenty_fix",
+ "dsos": {
+  "sibelga": {
+   "metering": 24.59,
+   "tiers": {
+    "t1": [
+     12.72,
+     0.01894
+    ],
+    "t2": [
+     42.24,
+     0.013040000000000001
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 71.88,
+  "kind": "fixed",
+  "price": 0.0492
+ },
+ "publication_label": "2025-08",
+ "schema": 3,
+ "source_url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_ng_fr_202508.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0010580000000000001,
+  "excise": [
+   [
+    null,
+    0.008723999999999999
+   ]
+  ],
+  "osp": {
+   "q100": 513.0,
+   "q10_gt5000": 12.34,
+   "q10_le5000": 3.56,
+   "q16": 29.89,
+   "q160": 658.77,
+   "q25": 73.78,
+   "q40": 147.55,
+   "q65": 368.88
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": "2025-08-31"
+}

@@ -2,9 +2,9 @@
  "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "pdf": "b222f855664994eea02afab33507e07c76566247959ac2facdf2541a1c5f1b13",
+   "pdf": "819ecd3a65a30d82eee7dcefadb23bf7536b946c6a3ee152c36a53b9c8c8526e",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-12/33ceb8c2594eb24d6422a244b693fdf36c99ef42d6069c5a94256855276e0670.txt",
+   "text": "texts/2026-12/4035292c2aab82e0ccc9bbe0463f39cc086f445c3064b5e11820be24bacdd46b.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicflex&energyType=gas&language=fr&tabValue=Wallonia",
    "variant": "plain"
   }
@@ -57,7 +57,7 @@
   "index": "TTF DAH M",
   "kind": "indexed",
   "period": "month",
-  "price": 0.0993,
+  "price": 0.1023,
   "settled": false,
   "vat_grossed": []
  },

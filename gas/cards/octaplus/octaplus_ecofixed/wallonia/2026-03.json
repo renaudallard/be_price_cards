@@ -1,0 +1,50 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "text": "texts/2026-12/3a03ad08568997ff407923c976fc189a0748f62c1eb7f0456f46f42581c7bfb1.txt",
+   "url": "https://srv.octaplus.be/websiterest/getTarifArchive?Lang=FR&Region=WL&AnneeMois=202603&Nrj=G&Canal=website&TypeContrat=RE",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/0dc4718aad8bf0ec47954c9dc25c0141331f6635bb721674baf5da408ffa5df6.txt",
+   "url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2026-03+G+OCTA%2BECOFIXEDD+RE+WL+FR.pdf",
+   "variant": "text"
+  },
+  {
+   "pdf": "312cb1ceef1f8d025313befd0003e510da90dfb0fd55ccfc668b765381e9e4de",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/38fd93e6cce5a938daefe6b75ed097eccb5901a6f33020d2b897c80bfa12f380.txt",
+   "url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2026-03+G+OCTA%2BECOFIXEDD+RE+WL+FR.pdf",
+   "variant": "layout"
+  },
+  {
+   "pdf": "312cb1ceef1f8d025313befd0003e510da90dfb0fd55ccfc668b765381e9e4de",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/9b62373f504b5bd9e8b8ed4f3a647c5d23621af0740979350ec724945f0af2a0.txt",
+   "url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2026-03+G+OCTA%2BECOFIXEDD+RE+WL+FR.pdf",
+   "variant": "rows"
+  }
+ ],
+ "_via": "archive",
+ "contract": "octaplus_ecofixed",
+ "dsos": {},
+ "energy": {
+  "fee": 130.0,
+  "kind": "fixed",
+  "price": 0.07429999999999999
+ },
+ "publication_label": "2026-03",
+ "schema": 3,
+ "source_url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2026-03+G+OCTA%2BECOFIXEDD+RE+WL+FR.pdf",
+ "supplier": "octaplus",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0,
+  "excise": [],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-03-31"
+}

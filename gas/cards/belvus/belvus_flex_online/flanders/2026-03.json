@@ -1,0 +1,44 @@
+{
+ "_seen_on": "2026-12-02",
+ "_sources": [
+  {
+   "pdf": "d0e36e996d467e5913950ef20390374134fe398a9962d23d5ea33a8b75fe8f57",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/7abe5dbd13457a76b3284a023edecc1ce9d198044717646d518af1d0ed672c84.txt",
+   "url": "https://www.belvus.be/public/tariefkaarten/2026-03/Tariefkaart_FlexOnline_GAS.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "belvus_flex_online",
+ "dsos": {},
+ "energy": {
+  "base": 0.00371,
+  "factor": 0.0011024000000000001,
+  "fee": 50.0,
+  "formula": "(TTF_RLP x 1,04) + €3,50/MWh",
+  "index": "TTF_RLP",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.040386000000000005,
+  "settled": false,
+  "vat_grossed": [
+   "factor",
+   "base",
+   "price"
+  ]
+ },
+ "publication_label": "2026-03",
+ "schema": 3,
+ "source_url": "https://www.belvus.be/public/tariefkaarten/2026-03/Tariefkaart_FlexOnline_GAS.pdf",
+ "supplier": "belvus",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0,
+  "excise": [],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-03-31"
+}

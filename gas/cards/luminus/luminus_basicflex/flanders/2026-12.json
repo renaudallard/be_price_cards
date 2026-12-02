@@ -2,9 +2,9 @@
  "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "pdf": "3fba69d0ee75892434b89c9a4b38717ee354dc2e2f66104786c4cb7fa6e0ea48",
+   "pdf": "8ef281ca2616316931880a721ccc2b157b5358df3c364317cc8819f46d2d0e21",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-12/a40635f49ff537e773c6b2d337336bb760bf5bf5acf756224016712f7c803100.txt",
+   "text": "texts/2026-12/2294611b9661cd826434cdb2c0714a0824ee69dc8afddc7ff7afbc9b055c5948.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicflex&energyType=gas&language=fr&tabValue=Flanders",
    "variant": "plain"
   }
@@ -165,7 +165,7 @@
   "index": "TTF DAH M",
   "kind": "indexed",
   "period": "month",
-  "price": 0.09699999999999999,
+  "price": 0.1,
   "settled": false,
   "vat_grossed": []
  },
