@@ -1,18 +1,35 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "pdf": "b1f363c5369176709789d87c2f3f7f135c29b5820908d630beec18e32c8edc3e",
+   "text": "texts/2026-12/3183f48be9c1a90e7924bb17e6eb50a8caee5bbdb34b1adc00b96f73c584ae1b.txt",
+   "url": "https://www.elegant.be/api/trpc/tariefArchief.search?[('batch', '1'), ('input', '{\"0\": {\"date\": \"2026-11-01\", \"energyType\": \"Electricity\", \"customerType\": \"Residential\"}}')]",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/3630b902687771f52d9984bbdc721ba48b21a37d72ad57794a2816fc5ff2ab5f.txt",
+   "url": "https://www.elegant.be/api/trpc/tariefArchief.search?[('batch', '1'), ('input', '{\"0\": {\"date\": \"2026-12-01\", \"energyType\": \"Electricity\", \"customerType\": \"Residential\"}}')]",
+   "variant": "text"
+  },
+  {
+   "pdf": "b10da28d37c7839eec668adb9ea2d659165fa56197ad413fb58d31506695b13c",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/8a21246c368e11bbd502bac10ea0c46aea0cce6d042e9c673ded925d646a2d2a.txt",
-   "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Flex%20Electricity_Residential.pdf",
+   "text": "texts/2026-12/8a107773145d7f0615156ab8e6b0ec0638f0c0bbf13aff038bf6b17b8d026307.txt",
+   "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DFlexElectricity_20261101%26proposalDate%3D2026-11-01T00%253A00%253A00.0000000%252B01%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
+   "variant": "layout"
+  },
+  {
+   "pdf": "944ebf41d90ea5345c31a19568ef27ca047f7196f8a7ab8d59fa4b5a908cb277",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/bef2c39b02c30372c889cf7aa03cd406c071a9440d13583cf62c8bce8de71264.txt",
+   "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DFlexElectricity_20261201%26proposalDate%3D2026-12-01T00%253A00%253A00.0000000%252B01%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
    "variant": "layout"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "elegant_flex",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -150,8 +167,8 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.21899999999999997,
-  "exclusive_night": 0.2168,
+  "current": 0.28618812800000004,
+  "exclusive_night": 0.2832261488000001,
   "formula": "24h (1,0800 x EPEXDAMREK + 1,850) x 1,06 · Piek (1,0920 x EPEXDAMREK + 1,850) x 1,06 · Dal (1,0680 x EPEXDAMREK + 1,850) x 1,06 · Excl. nacht (1,0680 x EPEXDAMREK + 1,850) x 1,06 c€/kWh",
   "formula_base": 0.019610000000000002,
   "formula_base_exclusive_night": 0.019610000000000002,
@@ -164,9 +181,10 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.23286,
   "month_indexed": true,
-  "offpeak": 0.2168,
-  "peak": 0.2212,
+  "offpeak": 0.2832261488000001,
+  "peak": 0.28915010720000006,
   "rlp_blend": "distinct",
   "rlp_indexed": false,
   "yearly_fixed_fee": 75.0,
@@ -179,7 +197,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.10529999999999999,
+  "current": 0.180245,
   "factor": 0.85,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -187,6 +205,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0.85 x EPEXDAMSPP -1.5 c€/kWh",
+  "index_realised": 0.2297,
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,
@@ -198,7 +217,7 @@
  },
  "network_year": null,
  "publication_label": "november 2026",
- "source_url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Flex%20Electricity_Residential.pdf",
+ "source_url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DFlexElectricity_20261101%26proposalDate%3D2026-11-01T00%253A00%253A00.0000000%252B01%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
  "supplier": "elegant",
  "supplier_prosumer_eur_per_kva_year": 48.0,
  "taxes": {

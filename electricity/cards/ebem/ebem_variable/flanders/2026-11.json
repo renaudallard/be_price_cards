@@ -1,23 +1,30 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "text": "texts/2026-11/ce5f0c0b1c04a06f24561634f1f68235df7fd8cfe177f07e43bfbe03cfcb16bb.txt",
+   "text": "texts/2026-12/83054a6ea503cc0b951615223669165632c002878027b2619a11f8b911da0054.txt",
    "url": "https://www.ebem.be/tarieven/",
    "variant": "text"
   },
   {
    "pdf": "92fabfe24c3743dfe4d3197b83eda0bf69f171e1eaa52cec23b3334e5af08576",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/5f5140b726907d816fdcbde91e1274309120f8bdfbb1dfe337c201e0abe2472f.txt",
+   "text": "texts/2026-12/5f5140b726907d816fdcbde91e1274309120f8bdfbb1dfe337c201e0abe2472f.txt",
    "url": "https://www.ebem.be/media/aspbo35z/ebem_tariefkaart-elek-11-2026.pdf",
+   "variant": "layout"
+  },
+  {
+   "pdf": "a389e7c8771926495c14076c762234b6c19dab10f9e3b4e8a849adfd7a271bdf",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/ddcef98c40d0501d3d5b12ce20ff14bc89b8a3cc4922249af759bac4a7d9880a.txt",
+   "url": "https://www.ebem.be/media/tqknyxzc/ebem_tariefkaart-elek-12-2026.pdf",
    "variant": "layout"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "ebem_variable",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -155,8 +162,8 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.236057,
-  "exclusive_night": 0.214783,
+  "current": 0.30057148000000006,
+  "exclusive_night": 0.272846332,
   "formula": "mono (0.11 BelpexRLP0 + 2.2) · peak (0.12 + 2.2) · off-peak (0.099 + 2.2) c€/kWh ex-VAT",
   "formula_base": 0.023320000000000004,
   "formula_base_exclusive_night": 0.023320000000000004,
@@ -169,9 +176,10 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.23778,
   "month_indexed": true,
-  "offpeak": 0.214783,
-  "peak": 0.255396,
+  "offpeak": 0.272846332,
+  "peak": 0.32577616,
   "rlp_blend": "flanders",
   "rlp_indexed": true,
   "yearly_fixed_fee": 85.0,
@@ -184,7 +192,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.118406,
+  "current": 0.1999725,
   "factor": 0.925,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -192,6 +200,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "(0.0925 BelpexSPP0 - 1,25) c€/kWh ex-VAT",
+  "index_realised": 0.2297,
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,

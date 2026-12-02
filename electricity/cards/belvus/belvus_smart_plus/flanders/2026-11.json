@@ -1,28 +1,35 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "text": "texts/2026-11/d92801e828b9cfacdcc1111b4bd7fd9278ee3913ca2346709d7ab6d012c76bb7.txt",
+   "text": "texts/2026-12/42d51d19f6264d90b77a738c329c7a43d34a88543ae1cfd84fde66667147e603.txt",
    "url": "https://www.belvus.be/diensten",
    "variant": "text"
   },
   {
-   "text": "texts/2026-11/4852f4303821b7a66b4be0f7bb9292d3cc84fc3f2c7bf58a073642640ab10f83.txt",
+   "text": "texts/2026-12/35f2706ccbf6cf09ea18e0865423e3aeb2d5fe6d8ae259feeb4b5b53992b9630.txt",
    "url": "https://www.belvus.be/historische-tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "aef82a651eb1f6b0ad21c5a12c78af77d1c8e7d26ff095be99954880b7bc8803",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/158ce79c423766b8f7a1a9bb41dd97115984c8fae5d6b4765270876395437e87.txt",
+   "text": "texts/2026-12/158ce79c423766b8f7a1a9bb41dd97115984c8fae5d6b4765270876395437e87.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-11/Tariefkaart_SmartPlus_EL.pdf?v=aef82a651eb1",
+   "variant": "plain"
+  },
+  {
+   "pdf": "638ed1f47ea3a33432d290a89e144fe86f680a660aef47dce6d0cc60618ac4a6",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/3ea38d56ffb29f321d158138c8894d46d7d12b6ec8684a8ae5c5d1ff3a955f29.txt",
+   "url": "https://www.belvus.be/public/tariefkaarten/2026-12/Tariefkaart_SmartPlus_EL.pdf?v=638ed1f47ea3",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "belvus_smart_plus",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -160,7 +167,7 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.23213999999999999,
+  "current": 0.29740897,
   "exclusive_night": null,
   "formula": "(Belpex_RLP × 1,1) + € 19/MWh excl. btw",
   "formula_base": 0.02014,
@@ -174,6 +181,7 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.23779499999999998,
   "month_indexed": true,
   "offpeak": null,
   "peak": null,
@@ -189,7 +197,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.1215,
+  "current": 0.209703,
   "factor": 1.0,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -197,6 +205,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "(Belpex_SPP × 1) + € -20/MWh",
+  "index_realised": 0.229703,
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,

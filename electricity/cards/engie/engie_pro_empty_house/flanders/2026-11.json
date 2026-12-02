@@ -1,18 +1,25 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
+  {
+   "pdf": "a19939f82eb31dc27997cadde94979555b8ca12b445720dfcb8ba66afcbcbf42",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/e7533c7736aa05aeaedb42182aa09de9816f92f212ffca31ed3cffa1ec09d1ce.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_36_V_F&monthOffset=0&segment=P&language=F",
+   "variant": "plain"
+  },
   {
    "pdf": "6e76eb3a9cafc3fe2e28d7202266b574c47e2931e311f799adf2487292e6a711",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/e22d8a1eac9f3f2cf048ba9bbfe4df44372ba1a8bf501836adec4162b24f9646.txt",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_36_V_F&monthOffset=0&segment=P&language=F",
+   "text": "texts/2026-12/e22d8a1eac9f3f2cf048ba9bbfe4df44372ba1a8bf501836adec4162b24f9646.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_36_V_F&monthOffset=1&segment=P&language=F",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "engie_pro_empty_house",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -150,7 +157,7 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.40710999999999997,
+  "current": 0.532799,
   "exclusive_night": null,
   "formula": null,
   "formula_base": 0.03215,
@@ -164,6 +171,7 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.23286,
   "month_indexed": true,
   "offpeak": null,
   "peak": null,
@@ -179,7 +187,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.06522,
+  "current": 0.09211559999999999,
   "factor": 0.45999999999999996,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -187,6 +195,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "-1.5000 + (0.0460 x EPEXDAM)",
+  "index_realised": 0.23286,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,
@@ -198,7 +207,7 @@
  },
  "network_year": null,
  "publication_label": "Novembre 2026",
- "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_36_V_F&monthOffset=0&segment=P&language=F",
+ "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_36_V_F&monthOffset=1&segment=P&language=F",
  "supplier": "engie",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

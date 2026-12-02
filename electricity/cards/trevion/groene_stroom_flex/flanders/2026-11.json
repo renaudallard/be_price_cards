@@ -1,23 +1,30 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "text": "texts/2026-11/55efb5ec381bda3706db1241659953ccde32072e206e094a97d34c3fa2c69b5f.txt",
+   "text": "texts/2026-12/db9fb15c9c5a0aba6e0f35e7a3309baab59388632bc9260e6bd5b715b1bf963f.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "6fc9b0c1971676d9964010030221a118aacf305799647e6104be87c1edcab516",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/920e97699fda3dbe3a772d5379cd12293f2bb7def8f368f1dc2df059d96a1dc6.txt",
+   "text": "texts/2026-12/920e97699fda3dbe3a772d5379cd12293f2bb7def8f368f1dc2df059d96a1dc6.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Stroom-Flex-Particulier-202611.pdf",
+   "variant": "layout"
+  },
+  {
+   "pdf": "f9155f6e973894036d0149f3aa60b4e2c3b52c932ad861c15fae7172434bed82",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/82ef9e79c043e1bd16cbc34b146209c683f8367fb85548de77938bad8422eb3c.txt",
+   "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Stroom-Flex-Particulier-202612.pdf",
    "variant": "layout"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "groene_stroom_flex",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -174,6 +181,7 @@
   "factor_peak": null,
   "factor_pic": null,
   "factor_transition": null,
+  "index_realised": 0.23778,
   "rlp_blend": "flanders",
   "rlp_indexed": true,
   "tier_kwh": null,
@@ -189,7 +197,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.10944494999999999,
+  "current": 0.19321499999999997,
   "factor": 0.95,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -197,6 +205,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": null,
+  "index_realised": 0.2297,
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,

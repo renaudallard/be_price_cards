@@ -1,23 +1,25 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
-  {
-   "text": "texts/2026-11/63670d07580e4841cd793cb3ece2e844593912c6fcc2391b128b4445a918fbcb.txt",
-   "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten",
-   "variant": "text"
-  },
   {
    "pdf": "b2c329ef16d2cc65bcbd66d5388ce6786f60ea02ba62ac94d0b16336db9cf1ba",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/b2d3b1b72cd314069bbab7022208628a0c17369cccd3e5ba62ecd8fbb75112c3.txt",
+   "text": "texts/2026-12/b2d3b1b72cd314069bbab7022208628a0c17369cccd3e5ba62ecd8fbb75112c3.txt",
    "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012611_NL_ENECO_POWER_FLEX_ONE.pdf",
+   "variant": "plain"
+  },
+  {
+   "pdf": "fd83c234d3aa8da97409ddc01ae61212b6b9fc3e45b1c086d8f6b5f54cd4e5c1",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/8fb97cc9d82064c992ea67e111a7bafe5e2ba4751877809f716ae80ce9bf902d.txt",
+   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012612_NL_ENECO_POWER_FLEX_ONE.pdf",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "power_flex_one",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -235,7 +237,7 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.1999,
+  "current": 0.26137053668,
   "day_night_under_impact": true,
   "exclusive_night": null,
   "formula": "(0,102 X BELPEX-RLP-M + 0,371)",
@@ -250,6 +252,7 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.2381039,
   "month_indexed": true,
   "offpeak": null,
   "peak": null,
@@ -265,7 +268,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.1024,
+  "current": 0.146973828,
   "factor": 0.76,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -273,6 +276,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0,076 X BELPEX -3",
+  "index_realised": 0.2328603,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,

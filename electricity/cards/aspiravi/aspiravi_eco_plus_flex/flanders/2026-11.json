@@ -1,23 +1,30 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-02T00:22:23.781451+00:00",
  "_probe_key": null,
  "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_seen_on": "2026-12-02",
  "_sources": [
   {
-   "text": "texts/2026-11/c7dc1522493372ded4233d206ece19e118777e27f49e0fbdfb4ad29f201ba9bd.txt",
-   "url": "https://aspiravi-energy.be/downloads/",
+   "text": "texts/2026-12/d0fd37ad2c14060798318c35958d143023138aa41ac9107271fc3f6d464264ba.txt",
+   "url": "https://aspiravi-energy.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "d6ba6d9e9a64aff8ff48fbe710c7cc03c5939d17f3b46667691172e11e71d075",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/d48952fd3857dc42725d77cb2509221805d4a36c98af02825e9607dcda48bec9.txt",
+   "text": "texts/2026-12/d48952fd3857dc42725d77cb2509221805d4a36c98af02825e9607dcda48bec9.txt",
    "url": "https://aspiravi-energy.be/wp-content/uploads/2026/11/900027_Eco_Plus_flex_huishoudelijk-formule-2026.pdf",
+   "variant": "plain"
+  },
+  {
+   "pdf": "65384f3b89c03c32a941dcc0ad90a2497f015fc6020b1d3ab0759793c8c8776a",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "text": "texts/2026-12/8b32ad22595c4ecca60fdfccf0307147816aad86c9d9287f180e8e178f825fab.txt",
+   "url": "https://aspiravi-energy.be/wp-content/uploads/2026/12/900027_Eco_Plus_flex_huishoudelijk-formule-2026-12.pdf",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "aspiravi_eco_plus_flex",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -155,8 +162,8 @@
   "ceiling_offpeak": null,
   "ceiling_peak": null,
   "ceiling_single": null,
-  "current": 0.23645000000000002,
-  "exclusive_night": 0.19930000000000003,
+  "current": 0.308584656,
+  "exclusive_night": 0.25892213808000003,
   "formula": "mono (0.116 Belpex +2.0) c€/kWh ex-VAT · peak (0.1335 Belpex +2.0) c€/kWh ex-VAT · off-peak (0.09854 Belpex +2.0) c€/kWh ex-VAT · excl. night (0.09588 Belpex +2.0) c€/kWh ex-VAT",
   "formula_base": 0.02226,
   "formula_base_exclusive_night": 0.02226,
@@ -169,9 +176,10 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.23286,
   "month_indexed": true,
-  "offpeak": 0.20421000000000003,
-  "peak": 0.26876,
+  "offpeak": 0.2654878586400001,
+  "peak": 0.35178018600000005,
   "rlp_blend": "distinct",
   "rlp_indexed": false,
   "yearly_fixed_fee": 38.5,
@@ -184,7 +192,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.10194,
+  "current": 0.14300200000000005,
   "factor": 0.7000000000000001,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -192,6 +200,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "(0.07 Belpex -2.0) c€/kWh",
+  "index_realised": 0.23286,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,
