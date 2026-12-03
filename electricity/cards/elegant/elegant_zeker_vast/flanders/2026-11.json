@@ -5,6 +5,16 @@
  "_seen_on": "2026-12-03",
  "_sources": [
   {
+   "text": "texts/2026-12/6bdaee51964284168755c89c186708a2e551d364c527b1d236d78d6dbe6ee4c7.txt",
+   "url": "https://www.elegant.be/api/trpc/energyExchanges.getRates?[('batch', '1'), ('input', '{\"0\": {\"exchangeId\": 13}}')]",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/5f7048511fcc5ab6f27a26fd0af93176d86815fd2810f8a3efb1eecb7a85a8bf.txt",
+   "url": "https://www.elegant.be/api/trpc/energyExchanges.listIndexes?[('batch', '1'), ('input', '{\"0\": {\"energyType\": \"Electricity\"}}')]",
+   "variant": "text"
+  },
+  {
    "text": "texts/2026-12/3183f48be9c1a90e7924bb17e6eb50a8caee5bbdb34b1adc00b96f73c584ae1b.txt",
    "url": "https://www.elegant.be/api/trpc/tariefArchief.search?[('batch', '1'), ('input', '{\"0\": {\"date\": \"2026-11-01\", \"energyType\": \"Electricity\", \"customerType\": \"Residential\"}}')]",
    "variant": "text"
