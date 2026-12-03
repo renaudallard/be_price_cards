@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
+ "_schema_version": 96,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
@@ -114,11 +114,12 @@
   "formula_factor_peak": 1.38118,
   "formula_factor_sunday": 0.0,
   "formula_factor_transition": 1.14798,
+  "index_realised": 0.23286,
   "month_indexed": true,
-  "offpeak": 0.1379,
-  "peak": 0.3031,
+  "offpeak": 0.1635550108,
+  "peak": 0.3840831348,
   "sunday": 0.0,
-  "transition": 0.2616,
+  "transition": 0.32893218280000003,
   "weekend_rule": "smartflex_seasonal",
   "yearly_fixed_fee": 65.0
  },
@@ -129,7 +130,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.07730000000000001,
+  "current": 0.10561366000000001,
   "factor": 0.481,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -137,6 +138,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0,0481 x Belpex - 0,6392",
+  "index_realised": 0.23286,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,

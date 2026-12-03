@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-11-30T17:27:03.251163+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-30",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "text": "texts/2026-11/8c6f608591a5c8d3628b2d1ba1a3484aa3fddb205200e744374d5da2de55a23a.txt",
+   "text": "texts/2026-12/18af18c0e4d500621f340e8af45838b9ed423926cab725ac55e61fedf91982a8.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "e75c1945c8f5b2e7c8029e47ad08a19cdc0392c3c7206682ed6425eb3ce1af63",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/06127e3bfbd4a45b9244688933b612a895a281b2094a98d6ef1e06ae7b31d68e.txt",
+   "text": "texts/2026-12/06127e3bfbd4a45b9244688933b612a895a281b2094a98d6ef1e06ae7b31d68e.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Energie-Dynamisch-Plus-Particulier-202612.pdf",
    "variant": "layout"
   }

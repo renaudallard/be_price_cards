@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
    "pdf": "4e8c907f81e2dafbf304d11e80b13533143c0e555f5111c074043b894e9d19cb",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/7163a2bda190dc4d805e34b0e8454c2ec8ea132d30e4a900caa6dcec8b02bef9.txt",
+   "text": "texts/2026-12/7163a2bda190dc4d805e34b0e8454c2ec8ea132d30e4a900caa6dcec8b02bef9.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOFIXED_RE_WL_FR.pdf",
    "variant": "aligned:1.0"
   }

@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-29",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
    "pdf": "2a5811bb8701590310aef8d6606f98fdb493a7d67369bf785c8736339e6aac79",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/d8a7f6c3075c0aa176c145118d6aa5c010467cdaef865626f1accf7fb40d1d24.txt",
+   "text": "texts/2026-12/d8a7f6c3075c0aa176c145118d6aa5c010467cdaef865626f1accf7fb40d1d24.txt",
    "url": "https://api.colruytgroup.com/api/static/dats24/parameters/site/2026/ELEK/NL/Elektriciteit%20Groen%20Variabel%20-%20Versie%2007%202026.pdf",
    "variant": "layout"
   }

@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-02T00:22:23.781451+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-12-02",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
    "pdf": "76bba4b35a63c2386b2dc3f62f7bf4ce8677ed9bf28dba7e1eaf894914f887f3",
@@ -153,7 +153,7 @@
   }
  },
  "energy": {
-  "base": 0.020457999999999997,
+  "base": 0.0214,
   "factor": 1.0854400000000002,
   "quarter_hourly": false,
   "yearly_fixed_fee": 90.0

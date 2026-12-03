@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-11-30T17:27:03.251163+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-30",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "text": "texts/2026-11/8fea7e2539bd1ff95908a27137dc7b8ba7f81175720fb53c7982ac33bc9c4e4c.txt",
+   "text": "texts/2026-12/2a3835029bc6f654daab934ed642cba1621ec5f902688d9953ce93febc6a2c4d.txt",
    "url": "https://www.ebem.be/tarieven/",
    "variant": "text"
   },
   {
    "pdf": "a389e7c8771926495c14076c762234b6c19dab10f9e3b4e8a849adfd7a271bdf",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/ddcef98c40d0501d3d5b12ce20ff14bc89b8a3cc4922249af759bac4a7d9880a.txt",
+   "text": "texts/2026-12/ddcef98c40d0501d3d5b12ce20ff14bc89b8a3cc4922249af759bac4a7d9880a.txt",
    "url": "https://www.ebem.be/media/tqknyxzc/ebem_tariefkaart-elek-12-2026.pdf",
    "variant": "layout"
   }

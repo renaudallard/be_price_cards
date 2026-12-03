@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
+ "_schema_version": 96,
  "_seen_on": "2026-10-16",
  "_sources": [
   {
@@ -10,22 +10,10 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-10/b75a542171927687b6051ff1029d13fffb7a99411f5c872d5746830ff600bee2.txt",
-   "url": "https://www.elegant.be/api/trpc/tariefArchief.search?[('batch', '1'), ('input', '{\"0\": {\"date\": \"2026-10-01\", \"energyType\": \"Electricity\", \"customerType\": \"Residential\"}}')]",
-   "variant": "text"
-  },
-  {
    "pdf": "ec66dbfc1c8185a5cd9a2278ea98d8617be7591c8b84212619feb627735a8994",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
    "text": "texts/2026-10/3808801da5db3c2a3826bee0ad00406be65039b25d2ef9f19ae5cd2671fdf3e9.txt",
    "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DFlexElectricity_20260901%26proposalDate%3D2026-09-01T00%253A00%253A00.0000000%252B02%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
-   "variant": "layout"
-  },
-  {
-   "pdf": "8bcd179fcb46de8f15e81ce06036617588710a11ef8d8da09337dad56cb49962",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-10/af9253e117d9175dd814c024f3db0ddfc56f12f6d6f0b2c2f99708fb2741a903.txt",
-   "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DFlexElectricity_20261001%26proposalDate%3D2026-10-01T00%253A00%253A00.0000000%252B02%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
    "variant": "layout"
   }
  ],

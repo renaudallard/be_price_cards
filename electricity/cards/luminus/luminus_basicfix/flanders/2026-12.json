@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-02T00:22:23.781451+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-12-02",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "pdf": "c240f4818f545c52ae04037ea1b5bcd5d1e444414c5d3be296de646e0e2c1036",
+   "pdf": "bb16b384f2c45500f824bb5c345fb7c2c7cf60ec701e61276854d8da54e68cac",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/0dc187d75db444383a1c7eebcc59a322731df3297a52b2ac0ee7e7595484ba11.txt",
+   "text": "texts/2026-12/e32248789c08369e893210ab9c189af2c63e87c961bedffbbb227c6e7d9fb108.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicfix&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
   }
@@ -160,7 +160,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.0724,
+  "current": 0.10060000000000001,
   "factor": 0.481,
   "factor_offpeak": null,
   "factor_peak": null,

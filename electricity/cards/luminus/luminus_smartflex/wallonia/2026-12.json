@@ -1,20 +1,20 @@
 {
- "_cached_at": "2026-12-02T00:22:23.781451+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-12-02",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "pdf": "b21dd0c416059a1bf09331c6f57a26fc07ffa19b6dbca5837ab8b960fafa76ad",
+   "pdf": "3680765b0196c82eec5bedb77d2e29aff0ecf1719b6dea3088807d35bae05a8b",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
    "text": "texts/2026-12/4bd8afca1b6bc3f0deb9b26f84c6cf0f0c446b18f04131a982f6e4e961b5625f.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
   },
   {
-   "pdf": "52a3128615eb0bdbbf6a2c875ac2f7a7c4513320d8fd8daf282b9c1a655acf88",
+   "pdf": "64df83ebf5b96301b26c6738374c2435335465802aab78e77f3edf464664e4bc",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/f6f3c0e8db74ea8e53790498db4b3a901fcfa5c6eb1cd4a0cb32b6b4c9be6d41.txt",
+   "text": "texts/2026-12/d2eae2ede63242b811af1d14ec87803663beae550f3785cdf47cd07ef5b31d15.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=smartflex&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
   }
@@ -115,10 +115,10 @@
   "formula_factor_sunday": 0.0,
   "formula_factor_transition": 1.14798,
   "month_indexed": true,
-  "offpeak": 0.1379,
-  "peak": 0.3031,
+  "offpeak": 0.1636,
+  "peak": 0.38420000000000004,
   "sunday": 0.0,
-  "transition": 0.2616,
+  "transition": 0.32899999999999996,
   "weekend_rule": "smartflex_seasonal",
   "yearly_fixed_fee": 65.0
  },
@@ -129,7 +129,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.07730000000000001,
+  "current": 0.10550000000000001,
   "factor": 0.481,
   "factor_offpeak": null,
   "factor_peak": null,

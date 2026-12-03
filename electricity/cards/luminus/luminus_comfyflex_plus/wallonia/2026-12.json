@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-02T00:22:23.781451+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-12-02",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "pdf": "507b5175c4585f1ab04eada91dba8f122d6939916f1fbdb9d37f48e98a15eff5",
+   "pdf": "0341d1c0a122e40aab83f970d6f2cba4c8393ce4ccfca1185937e33a1bd1a185",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
    "text": "texts/2026-12/f0e5d6f77b1fecf85a144f3aa76ba7c36ade5e22b4c0fa25344999e81d5abdd6.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex-plus&energyType=electricity&language=fr&tabValue=Wallonia",

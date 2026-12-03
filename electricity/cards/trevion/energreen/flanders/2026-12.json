@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-11-30T17:27:03.251163+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-30",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "text": "texts/2026-11/8c6f608591a5c8d3628b2d1ba1a3484aa3fddb205200e744374d5da2de55a23a.txt",
+   "text": "texts/2026-12/18af18c0e4d500621f340e8af45838b9ed423926cab725ac55e61fedf91982a8.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "7ed5c281624e72670e9c052e0495a2540557a1305eb1be2d2c2ef4263d53d30a",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/aea22a6a65d4e8675ccff80985cb85d22af9dfec8a4d36bbfacb9ac318b42f58.txt",
+   "text": "texts/2026-12/aea22a6a65d4e8675ccff80985cb85d22af9dfec8a4d36bbfacb9ac318b42f58.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-EnergreenByTrevion-Particulier-202612.pdf",
    "variant": "layout"
   }

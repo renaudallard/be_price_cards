@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-11-30T17:27:03.251163+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-30",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "text": "texts/2026-11/8c6f608591a5c8d3628b2d1ba1a3484aa3fddb205200e744374d5da2de55a23a.txt",
+   "text": "texts/2026-12/18af18c0e4d500621f340e8af45838b9ed423926cab725ac55e61fedf91982a8.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "f9155f6e973894036d0149f3aa60b4e2c3b52c932ad861c15fae7172434bed82",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/82ef9e79c043e1bd16cbc34b146209c683f8367fb85548de77938bad8422eb3c.txt",
+   "text": "texts/2026-12/82ef9e79c043e1bd16cbc34b146209c683f8367fb85548de77938bad8422eb3c.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Stroom-Flex-Particulier-202612.pdf",
    "variant": "layout"
   }

@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-11-29T12:51:54.337499+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
+ "_schema_version": 96,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
@@ -105,7 +105,7 @@
   }
  },
  "energy": {
-  "base": 0.022048000000000005,
+  "base": 0.02406400000000001,
   "factor": 1.0843800000000001,
   "quarter_hourly": false,
   "yearly_fixed_fee": 90.0

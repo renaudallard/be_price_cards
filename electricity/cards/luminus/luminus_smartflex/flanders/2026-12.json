@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-02T00:22:23.781451+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-12-02",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
-   "pdf": "93df6c198ee3b755dc5c43db7ecf423cbe7e16efe97450951c5b379929eb3ce5",
+   "pdf": "40e972f1aa7701ad7525ad94bace0856156b24c87670ee32aec5fb3e487ac487",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/9de694832bb20a2459782094c23fed9111cfc5fc01fcc9948cbb353a13c9806e.txt",
+   "text": "texts/2026-12/28de697930298b47269f093ae65d50000699621cafc0186f943bf4ab48e09a86.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=smartflex&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
   }
@@ -156,10 +156,10 @@
   "formula_factor_sunday": 0.0,
   "formula_factor_transition": 1.14798,
   "month_indexed": true,
-  "offpeak": 0.11710000000000001,
-  "peak": 0.2823,
+  "offpeak": 0.14279999999999998,
+  "peak": 0.36329999999999996,
   "sunday": 0.0,
-  "transition": 0.2408,
+  "transition": 0.30820000000000003,
   "weekend_rule": "smartflex_seasonal",
   "yearly_fixed_fee": 65.0
  },
@@ -170,7 +170,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.07730000000000001,
+  "current": 0.10550000000000001,
   "factor": 0.481,
   "factor_offpeak": null,
   "factor_peak": null,

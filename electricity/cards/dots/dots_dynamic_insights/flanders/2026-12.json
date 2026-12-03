@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-11-30T17:27:03.251163+00:00",
+ "_cached_at": "2026-12-03T05:36:29.128396+00:00",
  "_probe_key": null,
- "_schema_version": 94,
- "_seen_on": "2026-11-30",
+ "_schema_version": 96,
+ "_seen_on": "2026-12-03",
  "_sources": [
   {
    "pdf": "303286ace1587b72c7b2340001bee98f211480b0f04b8f5998ad9c409155e996",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-11/837ff69d28a614987349fad5ae5fd089df5b268fdce80e7a43230d93ff6f6284.txt",
+   "text": "texts/2026-12/837ff69d28a614987349fad5ae5fd089df5b268fdce80e7a43230d93ff6f6284.txt",
    "url": "https://www.dotsenergy.be/api/tariefkaarten/dots-dynamic-insights-elektriciteit",
    "variant": "aligned:1.0"
   }
