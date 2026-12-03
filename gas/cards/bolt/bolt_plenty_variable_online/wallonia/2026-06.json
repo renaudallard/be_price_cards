@@ -8,29 +8,29 @@
   },
   {
    "pdf": "19b34587ea5b7b8d622253aa9fed58d90e419b0cf6d094d0511008a5024c2843",
-   "readers": "pypdf==6.18.0 pdfplumber==0.11.9 render=ec5d4902a2ec75ea",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
    "text": "texts/2026-10/5d14f1a8ba768825ac6cf878612d1dc8cc8e3ed3c63d09967bc1c97cc744aca2.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_ng_fr_11.pdf",
    "variant": "layout"
   },
   {
    "pdf": "19b34587ea5b7b8d622253aa9fed58d90e419b0cf6d094d0511008a5024c2843",
-   "readers": "pypdf==6.18.0 pdfplumber==0.11.9 render=ec5d4902a2ec75ea",
-   "text": "texts/2026-10/d1af7edcdece8dc4c003c8a8470c63835baeaa36836ecb11af25a845e3cd5a91.txt",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-10/56ae5caefefc6efce7f87ffe620973e2beecd0b4fbff96b4f1531990dec267fe.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_ng_fr_11.pdf",
    "variant": "plain"
   },
   {
    "pdf": "ba11c8f0206dc3f339b72343b7b060a663bfcce020aaf07499f1b8513f389b4b",
-   "readers": "pypdf==6.18.0 pdfplumber==0.11.9 render=ec5d4902a2ec75ea",
-   "text": "texts/2026-10/41afd9d16848ad519bf4e0657d252cfa7e144e9b01fce2b59a7c94b0fb1af707.txt",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-10/5a5913bebd939926fef00898a7495c55e2c69e76a8563fc8de202c81f588da36.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_ng_fr_13.pdf",
    "variant": "plain"
   },
   {
    "pdf": "103e28084c789fcf8fe76bcd0a0d8604e22b026dfcd969effeff9949bd883b3b",
-   "readers": "pypdf==6.18.0 pdfplumber==0.11.9 render=ec5d4902a2ec75ea",
-   "text": "texts/2026-10/e3094da2553337374e9270d7695b2ea9559c4d3b81a944d8ea39a23617b36932.txt",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-10/6fe700d7c8c24ceaf707db01678fad9906e478b64f42b52ba4e72cc3ed037390.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_ng_fr_14.pdf",
    "variant": "plain"
   }
@@ -76,10 +76,14 @@
   "kind": "indexed",
   "period": "month",
   "price": 0.0516,
-  "settled": false
+  "settled": false,
+  "vat_grossed": [
+   "factor",
+   "base"
+  ]
  },
  "publication_label": "2026-06",
- "schema": 1,
+ "schema": 3,
  "source_url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_ng_fr_11.pdf",
  "supplier": "bolt",
  "taxes": {

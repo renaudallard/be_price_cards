@@ -17,7 +17,7 @@ there is no JSON to link; a blank cell is a month the archive does not hold.
 - [elegant](coverage/elegant.md): 3 rows, 2025-12 to 2026-12
 - [eneco](coverage/eneco.md): 8 rows, 2023-12 to 2026-12
 - [energiebe](coverage/energiebe.md): 2 rows, 2023-12 to 2026-12
-- [energyvision](coverage/energyvision.md): 6 rows, 2025-11 to 2026-12
+- [energyvision](coverage/energyvision.md): 6 rows, 2025-10 to 2026-12
 - [engie](coverage/engie.md): 23 rows, 2023-12 to 2026-12
 - [evident](coverage/evident.md): 1 row, 2024-12 to 2026-12
 - [frank](coverage/frank.md): 6 rows, 2025-01 to 2026-12

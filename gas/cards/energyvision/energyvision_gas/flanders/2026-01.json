@@ -1,0 +1,49 @@
+{
+ "_seen_on": "2026-12-03",
+ "_sources": [
+  {
+   "pdf": "721a254fba740875a9efb63c4a8764efc5d84762a85504e3e16a4eb162ab3a83",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/6a6d7029f018353065a95eeed04d2133302eaea8880b39cd3717dbe328bfd990.txt",
+   "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-0126-GSG-nl%20PDF_1.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "energyvision_gas",
+ "dsos": {},
+ "energy": {
+  "base": 0.004770000000000001,
+  "factor": 0.0010812000000000003,
+  "fee": 50.0,
+  "formula": "1,02 x ZTP-RLP-M + 4,5 EUR/MWh",
+  "index": "ZTP-RLP-M",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.0341,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2026-01",
+ "schema": 3,
+ "source_url": "https://www.energyvision.be/sites/default/files/inline-files/EV-0126-GSG-nl%20PDF_1.pdf",
+ "supplier": "energyvision",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0094757
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-01-31"
+}

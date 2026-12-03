@@ -1,0 +1,70 @@
+{
+ "_seen_on": "2026-12-03",
+ "_sources": [
+  {
+   "pdf": "acbd4825cca5f1ee559349268904f59e550112a572ec26261085f2d5702e76dc",
+   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "text": "texts/2026-12/5dd926e0e92042c6bd9608399330a147ccbdfe001d0079ca357c9257a7484c4d.txt",
+   "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1126-GS1JVG-WAL-fr-2_1.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "energyvision_gas_1_jaar_vast",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.042800000000000005
+    ],
+    "t2": [
+     140.93,
+     0.022000000000000002
+    ],
+    "t3": [
+     889.48,
+     0.0163
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0463
+    ],
+    "t2": [
+     122.05,
+     0.0252
+    ],
+    "t3": [
+     962.74,
+     0.022400000000000003
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 95.0,
+  "kind": "fixed",
+  "price": 0.092
+ },
+ "publication_label": "2026-11",
+ "schema": 3,
+ "source_url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1126-GS1JVG-WAL-fr-2_1.pdf",
+ "supplier": "energyvision",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.00075,
+  "contribution": 0.0,
+  "excise": [],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-11-30"
+}
