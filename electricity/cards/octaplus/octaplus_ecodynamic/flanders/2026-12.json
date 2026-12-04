@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "6e2bdcc84eff0552f10bf13146d5be6f72cc757fd8f7dcfb2ca218f84ada57f9",
+   "pdf": "5c2a3b1926e06f0e1fb57d0d1d3d008721d7af993f29969b727a77c8d1ecdcb2",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/56711405153b4dadd66572a5b6c2a96d585ae4b8683a76f18034c7f306047aa3.txt",
+   "text": "texts/2026-12/9ab14b126127497fcf200fe8d6517b7539739fbaf20757f6df252e54aad8952c.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECODYNAMIC_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
   }
@@ -154,7 +154,7 @@
  "energy_kind": "dynamic",
  "green_option_eur_per_kwh": null,
  "injection": {
-  "base": -0.0131,
+  "base": -0.01309,
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
@@ -165,7 +165,7 @@
   "factor_transition": null,
   "fixed_for_term": false,
   "floor_at_zero": false,
-  "formula": "prix de l’électricité injectée sont indexés sur une base quart-horaire, et ce sur base des cotations Day Ahead d'Epex 15 dont les\ndernières valeurs sont chaque jour publiées sur octaplus.be/prixepex. La formule de prix est la suivante, en €/kWh HTVA : Epex 15' * 0,0922 –\n1,31",
+  "formula": "prix de l’électricité injectée sont indexés sur une base quart-horaire, et ce sur base des cotations Day Ahead d'Epex 15 dont les\ndernières valeurs sont chaque jour publiées sur octaplus.be/prixepex. La formule de prix est la suivante, en €/kWh HTVA : Epex 15' * 0,9220 –\n1,3090",
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,
@@ -202,6 +202,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

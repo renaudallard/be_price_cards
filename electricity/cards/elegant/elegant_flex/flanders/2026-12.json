@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "f5a10b56fc599d77c9de6365236ca4c320e8ae5699e3594433c714d9ab770b83",
+   "pdf": "4e18f84a76312855573e1679664420acb54ab20ea7af95015917c07983a42c22",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
    "text": "texts/2026-12/bef2c39b02c30372c889cf7aa03cd406c071a9440d13583cf62c8bce8de71264.txt",
    "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Flex%20Electricity_Residential.pdf",
@@ -223,6 +223,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

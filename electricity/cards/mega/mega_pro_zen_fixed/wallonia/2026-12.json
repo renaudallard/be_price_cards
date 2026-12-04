@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
    "pdf": "10beb16683a16c3a02477255e92921d10dac045932268410f4f1797ccb12db13",
@@ -98,6 +98,7 @@
   }
  },
  "energy": {
+  "day_night_under_impact": true,
   "exclusive_night": 0.1909,
   "offpeak": 0.1909,
   "peak": 0.243,
@@ -168,6 +169,7 @@
  "welcome_credit_eur_per_kwh": 0.0495,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": 0.01,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "anniversary",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

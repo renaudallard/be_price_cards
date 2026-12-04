@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "25411ffd734bb9a3c464ad37566e29f214bef7b0171707238e4c4a96df58fae4",
+   "pdf": "139d88010f563ff04e65f95a216d2babd09dcb172017a604480b791c2fae72bf",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/e7d7d4bfe226051066965d73f7458fe387b086cd397e31bc65f8eae802a05fa9.txt",
+   "text": "texts/2026-12/1c484df494e29aa24b92e420c832b8acf7214c80b71eacffcfca6385f7038511.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=maxxfix&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
   }
@@ -187,7 +187,7 @@
   "card_vat_rate": 0.06,
   "energy_contribution": 0.0,
   "energy_fund_eur_per_month": 0.0,
-  "federal_excise": 0.048760000000000005,
+  "federal_excise": 0.044732,
   "federal_excise_bands": null,
   "flanders_renewables": 0.0,
   "published_vat_rate": 0.0,
@@ -205,6 +205,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "anniversary",
  "welcome_credit_kwh": 675.0,
  "welcome_credit_kwh_rate": null,

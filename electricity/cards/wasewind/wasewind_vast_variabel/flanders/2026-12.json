@@ -1,11 +1,96 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "text": "texts/2026-12/5f6a9b18d927e2652ddb16bd0b93c091944cfe8da9b47f5895abcf6db0c393f9.txt",
+   "text": "texts/2026-12/10ecc3f79e701a32b07773819f68823f385940d9d2088813e9bededd8aa989cc.txt",
+   "url": "https://www.fluvius.be/nl/factuur-en-tarieven/netkosten/netkosten-afname-elektriciteit",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/5176da8948fb928cc341315723ac03d63bf8289e180ccae57ba9113a1229b5c0.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-antwerpen-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/7a782b69ce5f7cf0fe8667ac77498a54c433b7494d7c203edeeb79c9206ec609.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-halle-vilvoorde-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/d115a7851261bbe1ad539dc6ed73f4a054fa250b45f30df58d173247beb10189.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-imewo-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/3f6bf0e243a0260539395de9c7659e0be3ba9be6eba3ed264bb6b1b3393754ba.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-kempen-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/f2d00d9003ddc46a9b9fa205ea97b3f265640fc5bd7631145468a50be5f9cc87.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-limburg-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/412c5933b045502c98a18156821a7dcbb31154ffc589a2428a8417fd8ba26b2c.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-midden-vlaanderen-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/9e8df1de5b54e8e6d81f9931da3fff844c8297b3949f7ba8818f9f1cb5b0abeb.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-west-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/9c0dbf05b11348895a463bff966baf8dd7f8b14dcd366f3abf8869f414c224c0.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/fluvius-zenne-dijle-distributienettarief-afname-elektriciteit-01012026-31122026",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/1acdfff04683225b71f9025c0c8e426dd73f431ad11605a0d9a629552d1c2f93.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-antwerpen-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/3206f2a98b5fff0ed932e08a3cffedfafaa087f34dfc4361def6ac4cef4e50d7.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-halle-vilvoorde-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/8723cf9c4c21b65dd864f12d60fa46eec7887cee98f3ad4c6125c58758f8dfe2.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-imewo-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/b1ff96ad88007e03b001db71c6944c6b9e3d395da51e10fdefd3b525a936ec81.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-kempen-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/d097497cb3e282daea8558a9153c6f37145f5e5ca0c3202f25638a6525e4bd22.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-limburg-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/76ef7d8d3ffc31228f4356548c855e9c4d1074198631bcecf2e8fd5403202645.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-midden-vlaanderen-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/24a40615cee7c51193a4e7ac3f0b2e51075fa41d2ad1e54e285e9d0380dfd95a.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-west-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/046da5e33900060d5299f736fd8148a59ac8e042119a0aa47f0df2edddad8270.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2025-11/distributienettarieven-elektriciteit-afname-fluvius-zenne-dijle-01012026-31122026.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/a2bf6c33148a97885e5eb52144b0d6379151e062ba3a50714deb28a9ab51dce9.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-variabel",
    "variant": "text"
   },
@@ -229,6 +314,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

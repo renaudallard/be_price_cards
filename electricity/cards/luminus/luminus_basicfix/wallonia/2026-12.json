@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "f671246f37c10770cf83e91dafa6c3a57809ef04fa83015141ae49bb347b464a",
+   "pdf": "5fd8f76f187c918ad560c4f0cf2ee687b3c8e3896da319a6808d9bd7b18c09a9",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/a9f897c15875f59919fff0972ae24a1b817dbc9c8bff5ca46ec245cf1b22b617.txt",
+   "text": "texts/2026-12/faed43f87fb43179512b4e8bc84c2d455cbc91d4112f1434b4f6de63259dd7b6.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicfix&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
   }
@@ -139,7 +139,7 @@
   "card_vat_rate": 0.06,
   "energy_contribution": 0.0,
   "energy_fund_eur_per_month": 0.0,
-  "federal_excise": 0.048760000000000005,
+  "federal_excise": 0.044732,
   "federal_excise_bands": null,
   "flanders_renewables": 0.0,
   "published_vat_rate": 0.0,
@@ -157,6 +157,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

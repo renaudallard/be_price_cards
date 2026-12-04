@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "9db9274357bcae9bc99a30d4a13c86dc861a2d8135a74197ad992e3516ee778b",
+   "pdf": "832363b1b803749db194a4b96ea88a0eb7c7dd4df26c0fcf41bb7f08f734d083",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/eafb79e284c501f51d302d11dc2cc56b511adb58ed62266f069c1c04b4d1bb5b.txt",
+   "text": "texts/2026-12/3560641c305134d84b32a30b8a7091642ed748f9264793186a5b68f3824beec2.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_BOOSTFIX_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
   }
@@ -156,7 +156,7 @@
  "energy_kind": "fixed",
  "green_option_eur_per_kwh": null,
  "injection": {
-  "base": -0.0161,
+  "base": -0.01615,
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
@@ -167,7 +167,7 @@
   "factor_transition": null,
   "fixed_for_term": false,
   "floor_at_zero": false,
-  "formula": "Epex SPP M * 0,0879 – 1,61",
+  "formula": "Epex SPP M * 0,8790 – 1,6150",
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,
@@ -203,6 +203,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,

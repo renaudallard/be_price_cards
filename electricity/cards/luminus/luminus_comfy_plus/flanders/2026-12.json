@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "pdf": "6965c68d84b95e587e1ad8c01aac7ad9eb7558d5fa95557c10b56a905c39429c",
+   "pdf": "d05f8fa925eee482f885d4f3c07bb4a32219513af193b8535eaad907c514e5ad",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-12/9e458da51ab6dda284efd05e5fe5f177f5145904d842df2130788fe6f87f0aac.txt",
+   "text": "texts/2026-12/ae2e1a2dc5b3064977d23d9da59f4b471d8ee9c38b043c676fcc159de6e03283.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy-plus&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
   }
@@ -187,7 +187,7 @@
   "card_vat_rate": 0.06,
   "energy_contribution": 0.0,
   "energy_fund_eur_per_month": 0.0,
-  "federal_excise": 0.048760000000000005,
+  "federal_excise": 0.044732,
   "federal_excise_bands": null,
   "flanders_renewables": 0.0,
   "published_vat_rate": 0.0,
@@ -205,6 +205,7 @@
  "welcome_credit_eur_per_kwh": null,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "anniversary",
  "welcome_credit_kwh": 675.0,
  "welcome_credit_kwh_rate": null,

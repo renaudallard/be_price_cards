@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-03T05:36:29.128396+00:00",
+ "_cached_at": "2026-12-04T06:21:35.257282+00:00",
  "_probe_key": null,
- "_schema_version": 96,
- "_seen_on": "2026-12-03",
+ "_schema_version": 97,
+ "_seen_on": "2026-12-04",
  "_sources": [
   {
-   "text": "texts/2026-12/c67a1463ec4acb2cb70b2219db241f86b8b828f4331b16072edf27ca8a268823.txt",
+   "text": "texts/2026-12/14528b7e0e22b282719e0175860a2d2694a5dc623d16361433e658f0c26baa86.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
@@ -211,6 +211,7 @@
  "welcome_credit_eur_per_kwh": 0.09,
  "welcome_credit_excludes_night_meter": false,
  "welcome_credit_injection_eur_per_kwh": 0.01,
+ "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "anniversary",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
