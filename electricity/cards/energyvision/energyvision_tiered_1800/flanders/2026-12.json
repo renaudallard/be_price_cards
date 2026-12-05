@@ -1,14 +1,14 @@
 {
- "_cached_at": "2026-12-04T06:21:35.257282+00:00",
+ "_cached_at": "2026-12-05T14:42:38.446267+00:00",
  "_probe_key": null,
- "_schema_version": 97,
- "_seen_on": "2026-12-04",
+ "_schema_version": 98,
+ "_seen_on": "2026-12-05",
  "_sources": [
   {
    "pdf": "c730b9dfb755c8507731f430738a59058def6746712b6cad7e1ae61814177a1f",
    "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
    "text": "texts/2026-12/f5d9ad8b648bc270ea68219dcc83d228bc1228a6a05b63a064714adce3a3f093.txt",
-   "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS1800V-nl.pdf",
+   "url": "https://www.energyvision.be/sites/default/files/2026-12/EV-1226-GS1800V-nl.pdf",
    "variant": "layout"
   }
  ],
@@ -203,7 +203,7 @@
  },
  "network_year": null,
  "publication_label": "december 2026",
- "source_url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS1800V-nl.pdf",
+ "source_url": "https://www.energyvision.be/sites/default/files/2026-12/EV-1226-GS1800V-nl.pdf",
  "supplier": "energyvision",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

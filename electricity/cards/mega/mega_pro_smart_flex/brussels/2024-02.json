@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-04T06:21:35.257282+00:00",
+ "_cached_at": "2026-12-05T14:42:38.446267+00:00",
  "_probe_key": null,
- "_schema_version": 97,
+ "_schema_version": 98,
  "_seen_on": "2026-11-04",
  "_sources": [
   {
@@ -25,14 +25,14 @@
  "dsos": {
   "sibelga": {
    "brussels_osp_by_tier": {
-    "gt56": 12.9,
-    "le13": 1.98,
-    "le18": 2.98,
+    "gt56": 154.8,
+    "le13": 23.76,
+    "le18": 35.76,
     "le1_44": 0.0,
-    "le36": 3.97,
-    "le56": 7.94,
-    "le6": 0.99,
-    "le9_6": 1.59
+    "le36": 47.64,
+    "le56": 95.28,
+    "le6": 11.88,
+    "le9_6": 19.08
    },
    "brussels_power_term_above_13kva": 64.87,
    "capacity_eur_per_kw_year": null,
