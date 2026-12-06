@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
-   "text": "texts/2026-12/0f49c53d620b7ef6344d4931c5a85c8462f85d83949a0701e35313c8a87685fb.txt",
+   "text": "texts/2026-12/63735846168d9d2fbdcd8fadcbab10d86ee9bc416e2c72ead4624dddd27513b9.txt",
    "url": "https://www.evidentenergie.be/products",
    "variant": "text"
   },
   {
    "pdf": "192c3f06137bfbd18aba9e56280551dfb3159286d4a927782ba7642569db4677",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/77a8d36262b7c0cdb2720718072238eabfadc23c9437b49544f23bf0c9b56254.txt",
    "url": "https://www.evidentenergie.be/web/content/xx.product.group.tariff.card/2013/file",
    "variant": "plain"

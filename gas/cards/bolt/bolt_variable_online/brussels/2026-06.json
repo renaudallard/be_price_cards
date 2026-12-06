@@ -8,29 +8,29 @@
   },
   {
    "pdf": "3dce0ee5931137aa80be24e1a931064e7d03f2d48f5e5ad5a5628e4aea9f7633",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-10/0063e8d73a5dfb1659f584225707554ff15db4d43a1bcda18e8c844827e54044.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_ng_fr_12.pdf",
    "variant": "layout"
   },
   {
    "pdf": "3dce0ee5931137aa80be24e1a931064e7d03f2d48f5e5ad5a5628e4aea9f7633",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/4d4af3b9c743891a3ee32a18ff36ffbc45be7016ff74124c751bc4da6f872707.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/ca0b1711c8df9f4a1f31ebeec25ccecda515951e1a8ca6ae5f60663d56966fa2.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_ng_fr_12.pdf",
    "variant": "plain"
   },
   {
    "pdf": "8796a74f1abf5c76f36b2161f3eeb2d8dbc08bece1fd0e3209b4042dad347244",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/e567a539f146f58fab902ac73acc83c31d81f7492bb13e79ec803660ee258954.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/fcea68ab468d67081eb488fd57c1311aabe5a2bc600f0ff0f2b999e83aeda52b.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_ng_fr_13.pdf",
    "variant": "plain"
   },
   {
    "pdf": "d96a37f1dc2c16464c87a9516d23cceafd5fd698902b0c1156da5e992fb63431",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/4d4963403a52e779d01fe1d68341b0706aae3620dd2513d7fa0842683725a722.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/726ecf74a2759eaba82c8da7e45c4d45a5e84d3846e70785627e6bf86dfea94a.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_ng_fr_14.pdf",
    "variant": "plain"
   }

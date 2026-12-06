@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "ecb3368e8d8553e84f05f8a4d911014e2a12763c10128ba38ec33528915e57ab",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/60a3dfaa0e5f415c10cbe82df000ff0a03fd7404e6f5017d41f5f9fa1a6a0bf5.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/GAZ-FIXE_GAS_WAL_FR.pdf",
    "variant": "layout"

@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "17667b3214efbf87e6d40aa00cc15149c7ceb4b7314914e10e0a310127a31772",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/46cc8684ebfdad090d1576387994b458223b14e13ee918fb9aae667af2f5587a.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT_GAS_VL_FR.pdf",
    "variant": "layout"

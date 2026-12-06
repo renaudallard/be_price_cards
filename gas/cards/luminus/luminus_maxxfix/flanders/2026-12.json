@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-04",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "f0ace094e586680f253454561de590275d2c5304ff2e960d0429899fb718b957",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/d03a942ffe6188d8c8b451cb4cd66818ee4f8efe86092d1cef6253863290c737.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=maxxfix&energyType=gas&language=fr&tabValue=Flanders",
    "variant": "plain"

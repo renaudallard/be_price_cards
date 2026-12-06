@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
-   "text": "texts/2026-12/f43a9e50213014868e87f1f2a02fae6c74d30516e2e31b8e651f87d11c5d0e0e.txt",
+   "text": "texts/2026-12/1aa3e5849e88c2943f3e4f48ebe00adeda64152558185fea8c5ab352a1330a77.txt",
    "url": "https://www.brusol.be/nl/elektriciteit-en-gas/schrijf-je-in-voor-goedkope-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "26c1ef19c036cbd0d1bfdba7610b454a9732770e79baca8d8f08f9ac7269936d",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/22e87389d0a645f6909892f31537e6b6d73d5120f5e518ee46cbc9ffff5368e8.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GSG-BXL-nl.pdf",
    "variant": "layout"

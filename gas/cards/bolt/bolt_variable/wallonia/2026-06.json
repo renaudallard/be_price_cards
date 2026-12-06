@@ -8,29 +8,29 @@
   },
   {
    "pdf": "6386ba907faff54fa7c11a33402505e525a92a888bf6c890118fda85add440a9",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-10/9f1304e35297e6cdc501dd24d027a7283aafa3473eb8a3b6f069f09c44369441.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_12.pdf",
    "variant": "layout"
   },
   {
    "pdf": "6386ba907faff54fa7c11a33402505e525a92a888bf6c890118fda85add440a9",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/cf632ecbe1eec3c18ebe2b191b36949fd3c0e0bfb0f7f3a85b229aee0f52948f.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/c1efe6b38bdc632ec9a3455ab8eb9715a3c895c66d545c16b2dfcc336aeb64c8.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_12.pdf",
    "variant": "plain"
   },
   {
    "pdf": "8239d30dd6d9ee61f755807ea9e7096ec036c0c248db377bed2350bd8a9ba4a5",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/9cf43f79529f87bd45c6f911bcf69030fbb9f411a54004fa8cdc8d30a12fa31e.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/3a4296f48d871aee1acaf33973a6e9c8c553878ebfdaaadef581a8b22982f22a.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_13.pdf",
    "variant": "plain"
   },
   {
    "pdf": "bcc3df351f2e14696f9f8c47ba4881790d7f0e3b47117e50c9e0e78b000368af",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
-   "text": "texts/2026-10/7ea11d380a62141cf94dc0ba3eeda70fa88c8e9e50ba85bdf68d75cc0bea5105.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "text": "texts/2026-10/62d5eef28cc3e20016fc37b7687e23912c4d9d5c3e77fc911bc42f774dff0446.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_14.pdf",
    "variant": "plain"
   }

@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-04",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "40a80930d62414e8fa2b5424688828fb0a9ec0a9d9204b6cad427593890828e9",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/acd383186039cd60d429755274976a2961ca41f4710c6fdff303cb33f4ba9a4b.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy-plus&energyType=gas&language=fr&tabValue=Wallonia",
    "variant": "plain"

@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "1e37fee0bab0548ccaff6fd5b65efc531642f3d9f6e4bb0dd8060c419868502a",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/acc74e05e28ca45d1112445182fb17f6022555c4ee100c57785514902ce9fffa.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_W_F&monthOffset=0&segment=R&language=F",
    "variant": "plain"

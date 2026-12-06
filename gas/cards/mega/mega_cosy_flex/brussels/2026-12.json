@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
-   "text": "texts/2026-12/c2ee6ffc92849804c2c3efcd550dc3436fa092e47b4bd1080fa1925a40a81e96.txt",
+   "text": "texts/2026-12/f916da4f3d3524f29cec8826bd1242a07bfbe5e89ea27751ee9dcf22599be2ad.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
    "pdf": "47f1293bf0e765dc673a75dbd1a471f5db01a80970916fe6bda238cf4e9196a2",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/a3b2683f9de037c1f387d2c4323f8e3c7ebeec2c5b26ed4ec56da4957c75fcd8.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Cosy0112.pdf",
    "variant": "plain"

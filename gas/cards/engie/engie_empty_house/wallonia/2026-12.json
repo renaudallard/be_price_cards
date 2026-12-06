@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-06",
  "_sources": [
   {
    "pdf": "42280418292c3b1b0106c14a7e216000cf955a4274f272d6656053c5f59e635c",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-12/d8b8eac040326133bc01b230e7c3f8f3c50c6fea317d8cae89265e98fc43a73a.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_36_W_F&monthOffset=0&segment=R&language=F",
    "variant": "plain"

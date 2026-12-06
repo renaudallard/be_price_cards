@@ -26,12 +26,12 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/43/f4a22ad/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "345d3a9be6583820bd3b86c4f6ce606a92aeb4a5o1827780272",
+                csrf_token: "e56ed17431a015287e852cfdca93e4ae2f62e81do1828104443",
                 debug: "",
             };
         </script>
         <script type="text/javascript">
-            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 43}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "CA", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 43}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
             if (!/(^|;\s)tz=/.test(document.cookie)) {
                 const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
                 document.cookie = `tz=${userTZ}; path=/`;
@@ -288,7 +288,7 @@ Top klantenservice
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="345d3a9be6583820bd3b86c4f6ce606a92aeb4a5o1827780272"/>
+                <input type="hidden" name="csrf_token" value="e56ed17431a015287e852cfdca93e4ae2f62e81do1828104443"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -310,7 +310,7 @@ Top klantenservice
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="345d3a9be6583820bd3b86c4f6ce606a92aeb4a5o1827780272"/>
+                <input type="hidden" name="csrf_token" value="e56ed17431a015287e852cfdca93e4ae2f62e81do1828104443"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
@@ -417,7 +417,7 @@ Top klantenservice
                             <p class="mb-2">
                                 <strong>evident energie</strong>
                             </p>
-                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="127b7c747d5277647b76777c66777c7760757b773c7077">[email&#160;protected]</a>
+                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3a53545c557a5f4c535e5f544e5f545f485d535f14585f">[email&#160;protected]</a>
                                 <br/>
                             </p>
                         </div></div>

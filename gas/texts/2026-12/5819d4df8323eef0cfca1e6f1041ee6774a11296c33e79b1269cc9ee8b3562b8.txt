@@ -29,12 +29,12 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/29/8012472/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "8f3784fcb0be182581a1facb43e3a1ec86aebef0o1827780277",
+                csrf_token: "b8a34e5a1f404b3172429045035b161c39bcb9a0o1828104448",
                 debug: "",
             };
         </script>
         <script type="text/javascript">
-            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 29}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "CA", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 29}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
             if (!/(^|;\s)tz=/.test(document.cookie)) {
                 const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
                 document.cookie = `tz=${userTZ}; path=/`;
@@ -370,7 +370,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="8f3784fcb0be182581a1facb43e3a1ec86aebef0o1827780277"/>
+                <input type="hidden" name="csrf_token" value="b8a34e5a1f404b3172429045035b161c39bcb9a0o1828104448"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -392,7 +392,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="8f3784fcb0be182581a1facb43e3a1ec86aebef0o1827780277"/>
+                <input type="hidden" name="csrf_token" value="b8a34e5a1f404b3172429045035b161c39bcb9a0o1828104448"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>

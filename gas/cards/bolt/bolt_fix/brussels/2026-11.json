@@ -8,7 +8,7 @@
   },
   {
    "pdf": "9df64b6dba3c50dc6520fd2288cefa0026d02e442f664c4791578a39e11764a7",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=8a57662878ed5256",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
    "text": "texts/2026-11/1e1e599857002678580f23e8ddf8cf86f068334a1f2bb8f14b1d7008a87c8a79.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202611.pdf",
    "variant": "layout"
