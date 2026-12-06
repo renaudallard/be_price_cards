@@ -13,7 +13,7 @@ parsed it, both in this archive. A blank cell is a month it does not hold.
 - [aquaduin](coverage/aquaduin.md): 1 rows, 2026-09 to 2026-12
 - [ciesac](coverage/ciesac.md): 1 rows, 2026-09 to 2026-12
 - [cile](coverage/cile.md): 1 rows, 2026-09 to 2026-12
-- [de_watergroep](coverage/de_watergroep.md): 700 rows, 2026-09 to 2026-12
+- [de_watergroep](coverage/de_watergroep.md): 704 rows, 2026-09 to 2026-12
 - [farys](coverage/farys.md): 267 rows, 2026-09 to 2026-12
 - [iden](coverage/iden.md): 1 rows, 2026-09 to 2026-12
 - [ieg](coverage/ieg.md): 1 rows, 2026-09 to 2026-12
