@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "8b7012b000eb991b19653d99abc96a28be5d619b3649f5cfb6bdeac1451546b8",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-11/351a2cd6e5393714ff3297dbe4175a5e68ea7a3fa5632a7568d574c40ca5d1df.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-112026-Dynamic0111.pdf",
    "variant": "plain"

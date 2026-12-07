@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-11-04",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "3b30a854ea0bd75965f26792b5164e1e43ae8870b11df179ad20a7547d968ec5",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-11/b53a6d13a519c0416afeb68386775b9642331bf1be20141424ce453f74e35eef.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p0800000CEbfDAAT&date=2024-06&region=Flanders&inline=true",
    "variant": "plain"

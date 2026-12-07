@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-10-16",
@@ -16,7 +16,7 @@
   },
   {
    "pdf": "3d4a32e1b8c277bc1d53a75c0ebc587e1a7f80bb34bec6eb4697d0aae98cb471",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/e6caf7c6d604a1356fab4b34fa1436e226e9922faaef328110b33b3c04fcfe2a.txt",
    "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DComfortFlexElectricity_20260601%26proposalDate%3D2026-06-01T00%253A00%253A00.0000000%252B02%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
    "variant": "layout"

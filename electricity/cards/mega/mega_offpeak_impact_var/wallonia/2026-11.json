@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-12-02",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "15a0834fe52af7149b1ca4bbdb2c989a418043f2b70f9e4949290dc7da025898",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/df85773fd798da2eeca2b2c2d9abdeb165e07bad217148d8647edc7193616d0e.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-112026-Offpeak-Impact-Var.pdf",
    "variant": "plain"
   },
   {
    "pdf": "f183215657801a199e61806721b008e36c2361fb97acf12cc2d71d3f565baad6",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/a6c39d40627419a6f4186c3b0e5830dce46bc610f64856554b0a59012d546672.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Offpeak-Impact-Var.pdf",
    "variant": "plain"

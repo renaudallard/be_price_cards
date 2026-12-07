@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "b00330f83d6857b00d1af237bed130c563f6cb75056295b1e4627294eb661c0f",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/f6940ca032e0a024f6063d85b9cac3e597671c1128bb3320337da874a3ec8691.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_BASIC_ONLINE_R_GREY_C_I_24_W_F&monthOffset=0&segment=R&language=F",
    "variant": "plain"

@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "0b4fef20d0c33df02d6a362e9096fae32313cec63c2d75033828822942d81515",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/1c8bb20148d02e021aed4d6618b9cfdf8c8d9657285fd0d7a99605363e8c3d25.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/latest/INJECTION_PRODRIVE_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "ee000ccf6f9d2204c612ddd52338c9b747857f08e661a67afaf87e5a67584c7e",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/f75354a22d772726baea94a2bfa4f1aea6cc268fc9230dd82d77297e7e94e81a.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/latest/PRODRIVE_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

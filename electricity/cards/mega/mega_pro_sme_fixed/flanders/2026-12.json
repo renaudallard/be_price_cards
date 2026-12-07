@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "e0516a67f654cb265d262b0a5925cc672f6f4a9d70e307651964d691c6d02376",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/06e399299a8393e8cf763d2a4728af323222094f4c67e18c839060b2c7d584c1.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-122026-SME0112-ND-Fixed.pdf",
    "variant": "plain"

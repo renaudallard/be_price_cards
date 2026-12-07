@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-09-29",
  "_sources": [
   {
    "pdf": "fd23908444c6e3c7d092e3ef7fefc3cbdf776f86f5306da91799a75234cddcab",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-09/30c4f1d74b50eea2d7337be627b683ce43b661623970349a7b846ccb7eefdd55.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-012026-Smart0101.pdf",
    "variant": "plain"
   },
   {
    "pdf": "bb497ae18981bbe6c908acbbb08403b0aed63865865c1230b76e56190d127175",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-09/9552118023dfc3a3bb37a62c0d366df228206aad3b229f2087dac66f3d579155.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-122025-Smart0112.pdf",
    "variant": "plain"

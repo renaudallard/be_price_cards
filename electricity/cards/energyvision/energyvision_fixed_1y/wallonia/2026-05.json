@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-12-03",
  "_sources": [
   {
    "pdf": "594596761eecf8b8eac9ac0afa44979e76090ee905999d009f20beaf06d85348",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/faa90cd614b3aef82b388b16acf4c67a50877682237c7fe751a9c3560981d9e7.txt",
    "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-0526-GS1JV-WAL-fr_0.pdf",
    "variant": "layout"

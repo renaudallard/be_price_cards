@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/a2c6d9f48bc3f727c722bc4615b3cf4a3f9b81f15489a7e2bb79ad206db01b95.txt",
+   "text": "texts/2026-12/8d6bb1af5e1602ce822ca1c8e446e874c332d5bb28bd490b863a1acabd1e2b53.txt",
    "url": "https://www.cociter.be/electricite/cartes-tarifaires/",
    "variant": "text"
   },
   {
    "pdf": "a716ec0bd5c1e6c339bd545d8511216f6657c8b4d0f33e093457930e89977996",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/6a35d0ab8bef9669b14a833e067971e642436e4ea27bf73f61b4cda7441f5c40.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCDyn_SM3_Coop-2612-fr.pdf",
    "variant": "plain"

@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/f47c4d1aa4cd630f85408be87d93094266d5f2b3c8cc7016d478f3bc50d4f4e5.txt",
+   "text": "texts/2026-12/8c60f44d059ec4ee3fc43d084b623ff923e528f2890f8e37caee7361aceb7343.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
   {
    "pdf": "0d1b65c8c13bdadbce5595a38b1b24f9d511bc9a95fbaceb220ba26177254a5c",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/e0031174e8b0c62f46040916a5b57348bf3141676175d7b51d7b594cbb6f97d4.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_pro_el_fr_202612.pdf",
    "variant": "layout"

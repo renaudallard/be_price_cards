@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/721a749a9261481c1ac11e0cfbfa3c14529793b56a349ea2f5c7df9870618761.txt",
+   "text": "texts/2026-12/c49e1228f2f91ee8746baa51b751dfe3b38f611dba7dab9aacdce8f685992145.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "94200ee3a735d995880600deb0641cd93410d35c92dd0c472d17d10b6883b8c9",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/a25df4f56fc5733c65de7ae1c834470afe0ec29d24472a00bd9489c3153d351b.txt",
    "url": "https://trevion.be/tariefkaarten/Trevion-tariefkaart-Groene-energie-VAST-particulier-202612.pdf",
    "variant": "layout"

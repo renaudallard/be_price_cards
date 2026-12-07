@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-09-28",
  "_sources": [
   {
    "pdf": "c5bdab8e4046161dd7f161b45d7a2d20d2a6bf1e9d4d9715776c866f2f6c4bd6",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-09/cc7b126610ed520c05f7d469fab0f12c7e0e27c54a9daf51593cf3d8c046f137.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-092026-SME0109-ND-Fixed.pdf",
    "variant": "plain"

@@ -1,24 +1,24 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/f47c4d1aa4cd630f85408be87d93094266d5f2b3c8cc7016d478f3bc50d4f4e5.txt",
+   "text": "texts/2026-12/8c60f44d059ec4ee3fc43d084b623ff923e528f2890f8e37caee7361aceb7343.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
   {
    "pdf": "c0793c929bfda3fd2cc33199ce3010e79769988ec507623da7bc576e6af1d683",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/ea097507495b0497c2390dffb4fbb729ee32de63a3d975aca6008437e604d360.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_el_fr_14.pdf",
    "variant": "layout"
   },
   {
    "pdf": "fb57ab9f5d2f99dfa38ec71e1dfd73afb9d6fec155583d95889a736627329e8a",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/3c298d36f94942a896b56b0a1ffe7abc03da038059062586bb8e4876117b26e7.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_online_res_el_fr_14.pdf",
    "variant": "layout"

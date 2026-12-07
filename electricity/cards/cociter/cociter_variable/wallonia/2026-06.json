@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
  "_seen_on": "2026-09-12",
@@ -11,15 +11,15 @@
   },
   {
    "pdf": "060ab9356fc5b90132a9eba811244c23f6fe3dc9efaa4c7a10e10d54ad15d7a1",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-09/fa28de7e00f08eecf51fb620f9cf279adb5d47c2d7f9ebeac31beb7ab4e73a22.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "text": "texts/2026-09/09cd2459104a16f58c8ed0aa8fbe37fca7ae381fd94c8aa275d0d4fdd312306e.txt",
    "url": "https://www.cociter.be/wp-content/uploads/2026/09/RCVar_YMR_Coop-2606-fr.pdf",
    "variant": "plain"
   },
   {
    "pdf": "e2a4abd806124da451ea8f8af64c1bd7f4ec519718f72c6186b35c57e0e3913a",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
-   "text": "texts/2026-09/7e246bc07bcddbe9d90034d0ab316d868ae91e31e976932ef6e3ee78c159624b.txt",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "text": "texts/2026-09/5138994d13adaf3af4f926f0b0512d706e9ca09868687dfdf5ba1858547f7825.txt",
    "url": "https://www.cociter.be/wp-content/uploads/2026/09/RCVar_YMR_Coop-2607-fr.pdf",
    "variant": "plain"
   }

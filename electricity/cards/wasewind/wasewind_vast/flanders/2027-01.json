@@ -1,51 +1,51 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/10ecc3f79e701a32b07773819f68823f385940d9d2088813e9bededd8aa989cc.txt",
+   "text": "texts/2026-12/051548defb1fab82835eb7db561408cda4e65cf268b848b18ea125952de15a4b.txt",
    "url": "https://www.fluvius.be/nl/factuur-en-tarieven/netkosten/netkosten-afname-elektriciteit",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/5176da8948fb928cc341315723ac03d63bf8289e180ccae57ba9113a1229b5c0.txt",
+   "text": "texts/2026-12/59adbbe86c23b0e2f20f20f2a4dd1209591d5aab3793d853fd4c6a513a7e8ef5.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-antwerpen-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/7a782b69ce5f7cf0fe8667ac77498a54c433b7494d7c203edeeb79c9206ec609.txt",
+   "text": "texts/2026-12/b970160dbff19ff78a62fa8cb68e0f34dcdabcc29008b768fb7df4a37df7ef26.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-halle-vilvoorde-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/d115a7851261bbe1ad539dc6ed73f4a054fa250b45f30df58d173247beb10189.txt",
+   "text": "texts/2026-12/c3f135216b54ca3712c31d0bc478a5c87158febfeacf892bfed5c2cfa3709ef7.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-imewo-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/3f6bf0e243a0260539395de9c7659e0be3ba9be6eba3ed264bb6b1b3393754ba.txt",
+   "text": "texts/2026-12/410b4b27b3beaab7bb5d0c33aaa4061546e3819e224f37d5d0bb762e01aeb6cf.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-kempen-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/f2d00d9003ddc46a9b9fa205ea97b3f265640fc5bd7631145468a50be5f9cc87.txt",
+   "text": "texts/2026-12/80dea5b730fd1a2b39b1a9e5875b4d8f7eccf29c132d1723d741d4b7698fdc6a.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-limburg-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/412c5933b045502c98a18156821a7dcbb31154ffc589a2428a8417fd8ba26b2c.txt",
+   "text": "texts/2026-12/cc546ed11175c24b7479dc58e8a14bae697cd749d78eb9357b3d3a102eb9dc54.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-midden-vlaanderen-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/9e8df1de5b54e8e6d81f9931da3fff844c8297b3949f7ba8818f9f1cb5b0abeb.txt",
+   "text": "texts/2026-12/3973353d51263c2fb00d45cbcd7a97d429c89d0e3c22835dddfe6c568a7e9d53.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-west-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/9c0dbf05b11348895a463bff966baf8dd7f8b14dcd366f3abf8869f414c224c0.txt",
+   "text": "texts/2026-12/0c188fa2a95ca63a95072a593cec1f9f6ba6476eb9c5ead40b7ae2d7cca88dc2.txt",
    "url": "https://www.fluvius.be/nl/publicatie/fluvius-zenne-dijle-distributienettarief-afname-elektriciteit-01012026-31122026",
    "variant": "text"
   },
@@ -90,13 +90,13 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/f4e3e5c35b99e6df04d0614feb54fe47f43359459e341bd92fe519a321b1c3c3.txt",
+   "text": "texts/2026-12/f848244c45a4f6ab83252996eafe15a3e29230ad56867618053f9b66f095df27.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2027-incl.-btw-vast",
    "variant": "text"
   },
   {
    "pdf": "d12dc7d064f4debc842dad92428b195d0a6048f5ce893cae8da72d70b8cb0e7a",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/0204d9565d9e1513dbcfedad7a108a1f9497d5f2995b6d1297408b87886aab4d.txt",
    "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202027/Tariefkaart%20WW-V-HH-2700.pdf",
    "variant": "layout:min480"

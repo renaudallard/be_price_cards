@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-05T14:42:38.446267+00:00",
+ "_cached_at": "2026-12-07T17:33:45.542871+00:00",
  "_probe_key": null,
  "_schema_version": 98,
- "_seen_on": "2026-12-05",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "192719b9a12f4765b9d2a4dd7385f8492a03d47cb88d48967fb9d759dbd57b22",
-   "readers": "pypdf==7.2.0 pdfplumber==0.11.9 render=f5457ab13056546f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/03d0f0eb25f0199781afbb7a3e199f2c25c668f6f2a240a4345e99d6808d6dce.txt",
    "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GSDYN-nl.pdf",
    "variant": "layout"
