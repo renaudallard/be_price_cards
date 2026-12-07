@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/f916da4f3d3524f29cec8826bd1242a07bfbe5e89ea27751ee9dcf22599be2ad.txt",
+   "text": "texts/2026-12/d8afa3343f23a9000e40a533e7affd5d95f9696efb4c313c0622300f58dc3c8b.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
    "pdf": "7517ddebbe0efa3c821b0e0e219855737c65b4c315651821022b3a6e0d153b21",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/c7ef54e079575792637bb8b01b71f16f344560e00f189e9616d201d2a5d910a7.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart0512-Fixed.pdf",
    "variant": "plain"

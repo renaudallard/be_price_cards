@@ -1,5 +1,5 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "text": "texts/2026-12/cef7c6baaac98aea15bc9ceb7a1996aafb2c3b14cb1a22ed23d01f85490c1a23.txt",
@@ -7,20 +7,20 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/73d4d716dd73917cea3cc485227625e1482542cb63249e056833598bc312a21e.txt",
+   "text": "texts/2026-12/b33ba448ea05a95ef6c215bfe03429fa52578bbcc58de3479c4ce4cc1fb4d27e.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Gas*\"]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..39]')]",
    "variant": "text"
   },
   {
    "pdf": "4e8ea637fbe18f98abe26a73ba1a429d9381039027a8d3afa4bd484c3570f0af",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/029752a892706bef79c82403ed0a660e7f16146603ec3aff21e66db845f8ae0d.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/0fd56362f87d6f3eeb7ffc067a45010646a36b6a.pdf",
    "variant": "layout"
   },
   {
    "pdf": "67a8091447ff3be990eeea4f9bd33739f6a4b3a4edb0a9b2172159d55f030360",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/c943a06e90704098c0c13c36ecd91564601bf5941ce0fb29bc4d6dce9a2fe11d.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/6fd1cc7de2715f9aabea39d19c9accb80a4f46fa.pdf",
    "variant": "layout"

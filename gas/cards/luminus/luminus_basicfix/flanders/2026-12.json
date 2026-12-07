@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "ccdfc299e99dd7ebbb0664f0ae7702f53db08ce68a05eca1d5f5e25eab69417a",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/7912dfbecf26f5b1e62be59ff130e3a9b842d7b9d139c3bb14179a6b088fbc31.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicfix&energyType=gas&language=fr&tabValue=Flanders",
    "variant": "plain"

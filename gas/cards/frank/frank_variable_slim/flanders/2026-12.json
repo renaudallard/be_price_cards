@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/73d4d716dd73917cea3cc485227625e1482542cb63249e056833598bc312a21e.txt",
+   "text": "texts/2026-12/b33ba448ea05a95ef6c215bfe03429fa52578bbcc58de3479c4ce4cc1fb4d27e.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Gas*\"]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..39]')]",
    "variant": "text"
   },
   {
    "pdf": "21eea484f1a5118d9b910608e58e3db8b0edbfcca227f38f843f7f9e5f3a768f",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/0658a01bec7218dfc72c0086b2478fdefd10b0b869cdfff5f718dea87e385899.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/55cc34eff8a6be7d1398075862705b0a9264bb8b.pdf",
    "variant": "layout"

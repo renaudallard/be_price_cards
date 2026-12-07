@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/18d19124750453a6f0954c5440412ab9a42da4879e77313aa1580bf6e84b0457.txt",
+   "text": "texts/2026-12/8c60f44d059ec4ee3fc43d084b623ff923e528f2890f8e37caee7361aceb7343.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
   {
    "pdf": "a609377b5920c6cef68b4433527dde0a0262610970a1ea2a260a0fa16488157c",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/1f0f15898718fbaa10cf4542a7b69a4e5c194ef2387833eaec8bed9b4d6c4530.txt",
    "url": "https://files.boltenergie.be/pricelists/var/online_res_ng_fr_14.pdf",
    "variant": "layout"

@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-06",
+ "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "25c149b8b3cb6585a4c7dd4d5cd2e93fefcfe4f554d571807aa50a9fbf289715",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=409129db648cb488",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
    "text": "texts/2026-12/5e44dc53782e86146fa0c326282d854d107cb190464ec45db801e750a1909c0d.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy&energyType=gas&language=fr&tabValue=Flanders",
    "variant": "plain"
