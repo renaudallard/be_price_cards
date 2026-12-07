@@ -1,8 +1,22 @@
 {
+  "energiebe/energiebe_dynamic/flanders/2025-10": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Oktober_Tariefkaart_Energie_be_Dynamisch_Res_3b059ccb8c.pdf",
+      "pdf": "553ca39cf95c55693445395f6f275f7a2d61c0136f16dc5a1bbacd7bdceaaa40",
+      "via": "archive"
+    }
+  ],
   "energiebe/energiebe_dynamic/flanders/2025-11": [
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Dynamisch_aangepast_wkk_Res_43803a2f3c.pdf",
       "pdf": "40220e230f7ed1c697bb25ae48c35404a64ac594214cf7b8e5bfcc7147428e06",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-10": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Oktober_Tariefkaart_Energie_be_Vast_EL_Res_30e9225eb6.pdf",
+      "pdf": "b6d250df9754074b3b72c258d223bdbba44e8991c3c287031e9e2d8382b2c8c2",
       "via": "archive"
     }
   ],
@@ -13,17 +27,17 @@
       "via": "archive"
     }
   ],
+  "energiebe/energiebe_variable/flanders/2025-10": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Oktober_Tariefkaart_Energie_be_Variabel_EL_Res_bd17b5f20c.pdf",
+      "pdf": "328d0243837b19ae06940673ff8ab312019efa814eb10a3523e0dbc148619687",
+      "via": "archive"
+    }
+  ],
   "energiebe/energiebe_variable/flanders/2025-11": [
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Variabel_aangepast_wkk_res_d27627ab7e.pdf",
       "pdf": "a25be2c7e574a8e20e383146c04b926e644daffb5fed901e5511e2845441b2c0",
-      "via": "archive"
-    }
-  ],
-  "energyvision/energyvision_fixed_1y/wallonia/2025-11": [
-    {
-      "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-1125-GS1JV-WAL-fr.pdf",
-      "pdf": "8c5b6d0affccc4545d39eb14ecf84e54f4e4e705a02c0b959a1833f9f12430d0",
       "via": "archive"
     }
   ],
@@ -122,6 +136,78 @@
     {
       "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-062026-Dynamic0106.pdf",
       "pdf": "8e97d54b6116580a837405c4191efe0d138a6865c4d9e758a08edd0076aee7ee",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2025-10": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_10_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "2a7d970d1269d2bc78501d7d3eb85b52d5e5595753e51da63b37f4a61ed7f646",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_10_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "300ba40f71cdfce7b8b7e624ee7a9190b1eff1527698b86b525e3706c07ec944",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2025-11": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_11_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "a32f22393668b051043366bdf0dfe36bd2fb9a1bf575798648acf35e1440461d",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_11_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "a73acac8eb0f440967e39bb977c1fb9530eb3442cd345a5c1859268614873840",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2025-12": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_12_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "3379652ff0ea2ce00b2141fd9c88c5b4ad10fc502c0adb83b8c437d2e05b1733",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_12_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "316bca84dba58c63eebea4f097e71f42b5e7ed736a4584cc750ac283ed012cf0",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2026-01": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_1_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "889fb3761febcf8bad8c4716bde4a35ed1842de1ef7e46f0097414cbac0e2970",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_1_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "1e9236d9586d120881880663d09fc55c55d3d0195c89b1d47def96a2c1c1a0b1",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2026-02": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_2_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "4a5827812af228b1d56e1cc76264c66907907f1407daeb38bb3c270c77f3d32b",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_2_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "8bdb2ccacf2f42aca06d93102db86ea0092feee40335e0a9e7e2c31defb18748",
+      "via": "archive"
+    }
+  ],
+  "totalenergies/totalenergies_mydynamic/brussels/2026-03": [
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_3_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
+      "pdf": "ace2557096df1a792a334a9fb31d67bbfadb59d63c9e37556f93060eddfc2a3a",
+      "via": "archive"
+    },
+    {
+      "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_3_MYDYNAMIC_ELECTRICITY_BXL_NL.pdf",
+      "pdf": "ef24b221f76761a5b30aa6a60599a58139e1a0ecc7c0935f5b16fcdd74d531a3",
       "via": "archive"
     }
   ]

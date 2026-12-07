@@ -1,16 +1,16 @@
 {
- "_cached_at": "2026-12-07T17:33:45.542871+00:00",
+ "_cached_at": "2026-12-07T21:53:59.378893+00:00",
  "_probe_key": null,
- "_schema_version": 98,
+ "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
-   "text": "texts/2026-12/c0a5f76e8bb0c915762e58ae6dbee898d0271251f1bc8e94f85f4d63f33eba18.txt",
+   "text": "texts/2026-12/3fa7f1fba601ef4fea4f0ba5f91dbaa02e86effea4c7b4ae239e8786dafbdc07.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\") && originalFilename match \"*Oktober*\" && originalFilename match \"*2026*\"]{originalFilename,url,_createdAt}')]",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/adc33d251b91ca380a9b0e9c037c61ffcdcae69f9a1376dd39ff9cabda89b6a1.txt",
+   "text": "texts/2026-12/938bfed4e98848efa724f41f71fd41e7edda5fd5d5ae0cf9cd87d67543021129.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\")]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..29]')]",
    "variant": "text"
   },
