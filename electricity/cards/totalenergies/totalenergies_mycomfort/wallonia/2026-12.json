@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "8e44ba7d264957145b01f2782369aa8b6857dd3aa98b5c60ff9e2087fd9f1542",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/94dd4e3edd0920dd8d39e1e7e8976c71e9fbcb057216804ac7f23d2956302997.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/INJECTION_MYCOMFORT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "7bbc02354bf0ac8868640591696c2fa7319b7c68a4c549e46d162b6645b5c587",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/279a799d011b90b27a6d4ce47821d46f994c15a5edc1ddc403989ae04531556d.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

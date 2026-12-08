@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
    "pdf": "6f14f97b760e241e7cbedfe2255d24b349f0be010cb1747c837801260bf55653",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/441041aabdba30218965abd758287160e8bb54005a24e3541a23f4f732f96cfe.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_R_GREEN_C_I_12_V_F&monthOffset=15&segment=R&language=F",
    "variant": "plain"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "1d0481abef74b8a26c977d2ffc20e66f2321bd89915cf3d2793d2cc1427e5263",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/8ce1b3c57cc097bac9b84ac285ec1d445b525df65e581155eb0fd1b829b2af0c.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_11_MYESSENTIAL-FIXED_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

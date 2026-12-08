@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-10-20",
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "fe41f40dcc357c223ed5692286e81e37999c9a4d92f605ac7b49001e51f68532",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/e6da13f411ebe633d34b26d023e46a33db3bdf522b3a6451e976ba85286eaf26.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-07 E OCTA+ECODYNAMIC RE WL FR.pdf",
    "variant": "aligned"
   },
   {
    "pdf": "fe41f40dcc357c223ed5692286e81e37999c9a4d92f605ac7b49001e51f68532",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/cef81233fb022601afa9e3a8c9929eb72493029ab2cc835ab00174aa9adbf543.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-07 E OCTA+ECODYNAMIC RE WL FR.pdf",
    "variant": "plain"

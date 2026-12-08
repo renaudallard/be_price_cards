@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-11-04",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "bd55bbc4184a3fed87b83691d65f67a5d93f865157c7791b7ae68c555424706c",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-11/fe49aa379419542997890f67dbc5db45e419797bd9b0ba3f31ddf79884c0320f.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2412-fr.pdf",
    "variant": "plain"
   },
   {
    "pdf": "daebc47638e6037e40e540857d77def61c903e42bca8223367fa7df0d0719708",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-11/468bd7f79428119372a62ca9949e77a010fced90c175b24c369b43b1eaa09737.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2501-fr.pdf",
    "variant": "plain"

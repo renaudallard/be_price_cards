@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "13a7c2ff7361ae7afe1be82a9dbdd6393accb06b529ca57265fbd5501a9d65c6",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/f407a86ba5e33941e5cd59239b7ce4a5c4bc961bbd1b754cd00fd0a58bb33d79.txt",
    "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/ComfortFlex%20Electricity_Residential.pdf",
    "variant": "layout"

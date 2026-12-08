@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
-   "text": "texts/2026-12/2445b6c754ee1ea6bd3d14791561f62474a4e11ccc838a7e941aae1df0ee1c56.txt",
+   "text": "texts/2026-12/20506ce1a70680a5be7948d2d128ce5327826cf981a470e2bd5e5e98183d2c39.txt",
    "url": "https://ecopower.be/groene-stroom/dynamische-burgerstroom",
    "variant": "text"
   },
   {
    "pdf": "bdbb4442f034eedde450dc2e30f51f53c330889db82b753adfeb82835cd6cdee",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/70ffdeb5ef088b0ba4271c29273068dd9131f26e7ecbfb6b370357873af68632.txt",
    "url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/1slcny6/files/1785767305340/20260801_dbs_tariefkaart.pdf?q127ge0=&dl=1",
    "variant": "layout"

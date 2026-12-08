@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "f72727a7accf83284c8a2e76b35fe803e5dd6037ad506c75e4aa5cde146733a7",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/e8c02f1a746b644eb89e744f249ca6de966ef2855ed5c7dd7aa7cd0e86ef194e.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2025_12_PROCOMFORT-FIXED_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

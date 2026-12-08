@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "db99c6711b40f4d8a144450e94d0557c001814a4495bb5251dd5b35c58aeed20",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/0846f523359786453e9073e86ecff9ef733ad5abe538c44fd03a88d97d9e3214.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_4_ELECTRICITE-FIXE_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

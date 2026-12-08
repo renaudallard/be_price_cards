@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "text": "texts/2026-12/dc2fd60e7adf4d3052e6133bee74e658f95e2cd50db33b326c97bc49e273703c.txt",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "f5667281879e6e79ba6b4bc9487428988924686d53f62f74d01d320947d46514",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/46673b02f619077dd60152969f13a74d29b3e3081e0ef3c960a2c28060ecc945.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/b4d499b036aa413e0e38e4adff6747956b532fce.pdf",
    "variant": "layout"

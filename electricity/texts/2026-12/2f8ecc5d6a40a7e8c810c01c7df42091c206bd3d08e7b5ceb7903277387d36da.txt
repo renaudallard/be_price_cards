@@ -1263,7 +1263,7 @@ Tu profites ainsi de la souplesse du tarif variable et de la protection contre l
                                      class="flex flex-col gap-2 md:gap-4 lg:gap-6 xl:gap-8">
                                 <h3 id="historique-belpex"
                                     class="text-cc-teal-500 font-display tracking-[0.03em] leading-tight text-2xl md:text-2.5xl lg:text-3.5xl">Historique Belpex</h3>
-                                <a href="https://www.cociter.be/wp-content/uploads/belpex/2026/belpex.xlsx?v=1796659256"
+                                <a href="https://www.cociter.be/wp-content/uploads/belpex/2026/belpex.xlsx?v=1796745657"
    
 
           target="_blank"     rel="noopener noreferrer"     class="link-arrow-teal link-arrow-base md:link-arrow-lg rl:link-arrow-xl lg:link-arrow-1.5xl xl:link-arrow-2.5xl" >
@@ -1811,7 +1811,7 @@ Tu pourras découvrir les détails de chacune des composantes en cliquant dessus
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/cociter-2026/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
 <script id="wp-statistics-tracker-js-extra">
-var WP_Statistics_Tracker_Object = {"requestUrl":"https://www.cociter.be/wp-json/wp-statistics/v2","ajaxUrl":"https://www.cociter.be/wp-admin/admin-ajax.php","hitParams":{"wp_statistics_hit":1,"source_type":"page","source_id":791,"search_query":"","signature":"117c5272272e1657c6c953e14994d875","endpoint":"hit"},"option":{"dntEnabled":false,"bypassAdBlockers":false,"consentIntegration":{"name":null,"status":[]},"isPreview":false,"userOnline":false,"isWpConsentApiActive":false},"downloadQueryKeys":["protected_download","download","file","filename"],"isLegacyEventLoaded":"","customEventNonce":"58139c663e","onlineParams":{"wp_statistics_hit":1,"source_type":"page","source_id":791,"search_query":"","signature":"117c5272272e1657c6c953e14994d875","action":"wp_statistics_online_check"},"jsCheckTime":"60000"};
+var WP_Statistics_Tracker_Object = {"requestUrl":"https://www.cociter.be/wp-json/wp-statistics/v2","ajaxUrl":"https://www.cociter.be/wp-admin/admin-ajax.php","hitParams":{"wp_statistics_hit":1,"source_type":"page","source_id":791,"search_query":"","signature":"117c5272272e1657c6c953e14994d875","endpoint":"hit"},"option":{"dntEnabled":false,"bypassAdBlockers":false,"consentIntegration":{"name":null,"status":[]},"isPreview":false,"userOnline":false,"isWpConsentApiActive":false},"downloadQueryKeys":["protected_download","download","file","filename"],"isLegacyEventLoaded":"","customEventNonce":"d25819dc24","onlineParams":{"wp_statistics_hit":1,"source_type":"page","source_id":791,"search_query":"","signature":"117c5272272e1657c6c953e14994d875","action":"wp_statistics_online_check"},"jsCheckTime":"60000"};
 //# sourceURL=wp-statistics-tracker-js-extra
 </script>
 <script id="wp-statistics-tracker-js" src="https://www.cociter.be/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1"></script>

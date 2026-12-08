@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "9337d2fd9fdee7cfaee4208fc3b737473e49dbb2e418a01ff73955bc3cce1e8a",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/a94b5e2d0de3ff78a428856dabbb2091b26b6664c5800e80b0cb3568443a46c4.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_3_PROESSENTIAL_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

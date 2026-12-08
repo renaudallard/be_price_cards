@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "6a22777243dcfaaa35550026fc5e81027533b17e29d16fc278cceae0a4e4a215",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/35eb5d0d0d8296e71c3e782566001a37c572226288ff295a4a49cd485d5198eb.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_10_INJECTION_PROESSENTIAL-FIXED_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "a991d563ad8af69ad35b79929e2e32d27e4ff73567038026473dec6dc9c2c302",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/97ebc2938324cb57f1af61f995c33739f424a2390a5f2c65620063c9d0d454bd.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_10_PROESSENTIAL-FIXED_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

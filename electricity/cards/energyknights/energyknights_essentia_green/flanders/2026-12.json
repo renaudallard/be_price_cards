@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "fe62c9f566b1ad404aeef443de180a4a91cc2e761cf5905fd01719a2d517b5df",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/1fa7230efa1a29dea6844125a91a15cea6901e57eff0e415f236f5bc05e8ae86.txt",
    "url": "https://www.energyknights.be/website/getCurrentTariffchart/par/essentiaonlinegreen/nl",
    "variant": "layout"

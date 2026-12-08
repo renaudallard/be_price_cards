@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "780e618caaa8522c718cddc76730e8826e11fa2c6a4fe504ad933662f74ba780",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/6fcc94df36e6cd08bc94b511f99627cdb85d4ce72ac8bf405f5fd10a9ec03757.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_10_MYCOMFORT-FIXED_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

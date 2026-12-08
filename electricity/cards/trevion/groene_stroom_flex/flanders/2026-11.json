@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-02",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "6fc9b0c1971676d9964010030221a118aacf305799647e6104be87c1edcab516",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/920e97699fda3dbe3a772d5379cd12293f2bb7def8f368f1dc2df059d96a1dc6.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Stroom-Flex-Particulier-202611.pdf",
    "variant": "layout"
   },
   {
    "pdf": "f9155f6e973894036d0149f3aa60b4e2c3b52c932ad861c15fae7172434bed82",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/82ef9e79c043e1bd16cbc34b146209c683f8367fb85548de77938bad8422eb3c.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Groene-Stroom-Flex-Particulier-202612.pdf",
    "variant": "layout"

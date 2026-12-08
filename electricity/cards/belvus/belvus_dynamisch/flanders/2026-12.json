@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "text": "texts/2026-12/42d51d19f6264d90b77a738c329c7a43d34a88543ae1cfd84fde66667147e603.txt",
@@ -16,7 +16,7 @@
   },
   {
    "pdf": "3246bb55ce74aefc1ba4bf9799a785e6efb4451df2e8f151628804ad10f571a3",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/2a3737bb19331cf043d7c341e74a56d439cdded05df635553106867bf21c38f0.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-12/Tariefkaart_Dynamisch_EL.pdf?v=3246bb55ce74",
    "variant": "plain"

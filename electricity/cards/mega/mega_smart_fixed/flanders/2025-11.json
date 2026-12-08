@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-10-01",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "9653ef83692d7277dba0872bf9a1854ff0faff1411df3010097b8ab6beda271a",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/b1868c9717ee169fa2fd7006e1d0fb5d74400fdb5ca7e6cb9a9b797be230fd0a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-112025-Smart0111-Fixed.pdf",
    "variant": "plain"

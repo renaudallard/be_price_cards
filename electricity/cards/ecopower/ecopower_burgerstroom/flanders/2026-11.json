@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-12-02",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "ed636cbb34802f9518133d968b7a00474fb0d8ab7f4c40f7de83dad4d9053aec",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/483c15ef85b23478c9aa631d642a27872bf9add4234fdddb90b95581ecc3c245.txt",
    "url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/3qv06m1/files/1796051124643/202611_gbs_tariefkaart.pdf?psa7o4f=&dl=1",
    "variant": "layout"

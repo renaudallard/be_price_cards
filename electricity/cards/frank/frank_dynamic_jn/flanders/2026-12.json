@@ -1,29 +1,29 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
-   "text": "texts/2026-12/3fa7f1fba601ef4fea4f0ba5f91dbaa02e86effea4c7b4ae239e8786dafbdc07.txt",
+   "text": "texts/2026-12/d01db79da00ed29c336e2fe6b97c417b39c988276e8f34989ac54b7c35646b0a.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\") && originalFilename match \"*Oktober*\" && originalFilename match \"*2026*\"]{originalFilename,url,_createdAt}')]",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/938bfed4e98848efa724f41f71fd41e7edda5fd5d5ae0cf9cd87d67543021129.txt",
+   "text": "texts/2026-12/1ed085b79331f66e845f8f700132fe5a61c047d4d0bb6db3b36ceb4b649c92e7.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\")]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..29]')]",
    "variant": "text"
   },
   {
    "pdf": "56e429fa98dd0e3b01680b670fefc1a529bf7de951978a924662418d57b94d83",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/abc670ee3bf53157735154e8f76e78b06656e74ee28822bc308325016ac42fe3.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/287f92c73cfa065f4b639d7efdffae32a1dab497.pdf",
    "variant": "layout"
   },
   {
    "pdf": "75f948509e11c7392aff7ecbf2f99b2f3c1c02fdd126d4da90761b145f8116ce",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/90cb2da07a9c3c03d4aca62fa09318916d3899e0fe1fe0bde49b59686bc6a9be.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/76b2830761a55e7779b0841e5e3a9b85e19f73bf.pdf",
    "variant": "layout"

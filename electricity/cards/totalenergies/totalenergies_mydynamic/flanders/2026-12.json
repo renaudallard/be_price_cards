@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "76bba4b35a63c2386b2dc3f62f7bf4ce8677ed9bf28dba7e1eaf894914f887f3",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/cd2293cc6cdc40f9cdb2aa3f5a63750b65c4f1ca06c2a3a75f55c709bc60dd46.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/INJECTION_MYDYNAMIC_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "224c5d46025b0bf15fe0fc77c9a86b3e3a5929ee9664d9982fa98f171f3b7201",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-12/b187c9c1be094c8c7489fa27c944ba7e5552d7cc262bef233986ea7f23c9b99c.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYDYNAMIC_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-07T21:53:59.378893+00:00",
+ "_cached_at": "2026-12-08T17:11:35.348750+00:00",
  "_probe_key": null,
  "_schema_version": 99,
  "_seen_on": "2026-10-30",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "d481fce041f24a4533b9c138f4cda9249fd23c7643ab76414cdbea5cc6a7a180",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/3d8ef4aef4f36bba5cf80b0ae313b407a2cc527bf8940b07b6e886036b99cb7c.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicfix&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
   },
   {
    "pdf": "dbea7f1d9d5530fac7a951af402f98438675687b6cce15a05bc53d68da5b7d36",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
    "text": "texts/2026-10/7c2d944aa8df5309ba647230cdbfa865da410fae7e81bb6ef4d0cdfbbb463cf8.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p0800000CEbfDAAT&date=2026-10&region=Wallonia&inline=true",
    "variant": "plain"
