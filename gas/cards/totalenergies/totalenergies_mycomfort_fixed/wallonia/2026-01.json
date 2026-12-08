@@ -1,0 +1,79 @@
+{
+ "_seen_on": "2026-12-08",
+ "_sources": [
+  {
+   "pdf": "3bab2652191430eaa49e7caa089bf1457370ce1a5e1605dfe28c6b5006b8977f",
+   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "text": "texts/2026-12/9eedb8561589be8ae5c578a0b1d0bc21d85da5a8686cb0dfb5bd095af506e855.txt",
+   "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_1_MYCOMFORT-FIXED_GAS_WAL_FR.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "totalenergies_mycomfort_fixed",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.0429
+    ],
+    "t2": [
+     140.93,
+     0.022099999999999998
+    ],
+    "t3": [
+     889.48,
+     0.016399999999999998
+    ]
+   },
+   "transport": 0.0017000000000000001
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0525
+    ],
+    "t2": [
+     122.05,
+     0.031400000000000004
+    ],
+    "t3": [
+     962.74,
+     0.0286
+    ]
+   },
+   "transport": 0.0017000000000000001
+  }
+ },
+ "energy": {
+  "fee": 90.0,
+  "kind": "fixed",
+  "price": 0.0443
+ },
+ "publication_label": "2026-01",
+ "schema": 3,
+ "source_url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_1_MYCOMFORT-FIXED_GAS_WAL_FR.pdf",
+ "supplier": "totalenergies",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0001,
+  "contribution": 0.0011,
+  "excise": [
+   [
+    12000.0,
+    0.0087
+   ],
+   [
+    null,
+    0.0096
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-01-31"
+}
