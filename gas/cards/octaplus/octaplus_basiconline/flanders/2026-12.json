@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "cc3904c3f415e31890169ebad7f058516ef8ef5c18099228536d927d75bc8ff6",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/84c33e30d0884406f6ea6bc8a2433ee4d9ee648b27aefb5f0445ccb741579c85.txt",
    "url": "https://files.octaplus.be/tariffs/G_OCTA_BASICONLINE_RE_VL_FR.pdf",
    "variant": "layout"

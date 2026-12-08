@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "63d66289f064d08de41d39edd3935f62485a21f4cd92391efe6f84d3390d625a",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/88b44d71781b00c6507c7aa1b86132dbbe644960946eecdb33bc8a1d736bb3ad.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPOWER_R_GREY_C_I_00_B_F&monthOffset=0&segment=R&language=F",
    "variant": "plain"

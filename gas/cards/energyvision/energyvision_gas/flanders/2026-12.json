@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "bddb5a6c07b5d5f28e517bf6577b54d64cf690be8fa4126737a5d864191be8ea",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/7d794c4a78c630c29e92318b6bea3b2d155c406b2df725a9603511b012801b5d.txt",
    "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GSG-nl.pdf",
    "variant": "layout"

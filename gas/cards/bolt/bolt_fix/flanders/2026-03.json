@@ -3,14 +3,14 @@
  "_sources": [
   {
    "pdf": "afc0f22e819cb82687e5c3f3d5798b619aa91c2fda730a0b3255289097da5448",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/a46fb12955c513c71563b206df826846f3679133ac939702fd66207e8f781c13.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202603.pdf",
    "variant": "layout"
   },
   {
    "pdf": "528eaedba51895b13aabc5658e8103e4e2fbe8171f8185a902314cd4d80757b9",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/04c2e10a614dd88a2669425fac5a726c375cca34bc22ee75f3ea33d047788f69.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202603_2.pdf",
    "variant": "layout"

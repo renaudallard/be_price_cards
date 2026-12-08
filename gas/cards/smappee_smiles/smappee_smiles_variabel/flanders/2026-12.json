@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
-   "text": "texts/2026-12/fd37e2f69b7a263bf8f3107a97293431f7f679306359946b11f3af1cae2df0d6.txt",
+   "text": "texts/2026-12/55f0342f050342e1e692fe0fe23f41dd0bce0eee94eadcbac1c46aecdb537329.txt",
    "url": "https://www.smappeesmiles.be/products",
    "variant": "text"
   },
   {
    "pdf": "20a7c7795c3a9df97ca7d6256dc0b105cb076fbb8223b647c5cc373eeaccda86",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/6c2b06302c10b406775ce3838ec41923e6926b9102c4b6afc24f5cb82e717d0e.txt",
    "url": "https://www.smappeesmiles.be/web/content/xx.product.group.tariff.card/2091/file",
    "variant": "plain"

@@ -3,7 +3,7 @@
  "_sources": [
   {
    "pdf": "b56c90c6ba037bad30048afc9b44de6c1ddc683aee2d773f75da3eebd7aa2b62",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-10/8bc02ad19267da27a91290c64017c67e6a4e9657602e9090bda6542d005bbf38.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=21&segment=R&language=F",
    "variant": "plain"

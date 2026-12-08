@@ -1,5 +1,5 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "text": "texts/2026-12/38770dbb94ef1fd551a4378c678075fb427fbff7e63e1291d260ee9c743b4f83.txt",
@@ -8,14 +8,14 @@
   },
   {
    "pdf": "b18466962744650b1d0ef1e643ffaf5d77e9e36f557e6a72dab51da62ca0a43d",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/f13fbb281d3b84b9fc3512157a1ed18df4f7780364178a3248b309c0ae0ed57e.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",
    "variant": "layout"
   },
   {
    "pdf": "b18466962744650b1d0ef1e643ffaf5d77e9e36f557e6a72dab51da62ca0a43d",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/94dc9fa5b7f143065b362ae91e0f52f5801100eaef07c33d517abe27b3a13ada.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",
    "variant": "plain"

@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "ae422a57b55eb86bac6f3c1b680a4f5a6033a9a19a1aac8f72b3a74ad4297a26",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/9e0f815dd9e20d6ae7807984467ddfb5919d72e6cce17905a991cc832f20f596.txt",
    "url": "https://www.dotsenergy.be/api/tariefkaarten/dots-connect-gas-digital",
    "variant": "plain"

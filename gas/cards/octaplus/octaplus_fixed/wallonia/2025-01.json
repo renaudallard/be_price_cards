@@ -13,14 +13,14 @@
   },
   {
    "pdf": "5b09524e1b9e9e4025fd46ba0ad8f814662f6ad670f19703fc442ad42a6c9179",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/5a64e412d0a6609dfc88b2680c31c6962bc5e76588f1ff8d1d5aa4225606a8de.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2025-01+G+OCTA%2BFIXED+RE+WL+FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "5b09524e1b9e9e4025fd46ba0ad8f814662f6ad670f19703fc442ad42a6c9179",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/9f4b1487ab7bf599e93a5faf2b877caf5ea88f76fab8f1a61d280ca3d93298b7.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2025-01+G+OCTA%2BFIXED+RE+WL+FR.pdf",
    "variant": "rows"

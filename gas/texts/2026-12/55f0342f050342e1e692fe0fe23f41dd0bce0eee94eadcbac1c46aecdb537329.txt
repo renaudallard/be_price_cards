@@ -29,7 +29,7 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/29/8012472/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "9cd0a080b54bea9a7825594903c68132009f3692o1828201216",
+                csrf_token: "66ca24fb346e7c7397f03603b60377e4b1e240b6o1828286286",
                 debug: "",
             };
         </script>
@@ -280,13 +280,13 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2080/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_Smart_EL</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2081/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_VariabelSmiles_Gas</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2080/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_Smart_EL</span>
                                         </a>
             
                                 </div>
@@ -323,13 +323,13 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2083/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_VariabelSmiles_Gas</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2082/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_Sunplus_EL</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2083/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_VariabelSmiles_Gas</span>
                                         </a>
             
                                 </div>
@@ -355,13 +355,13 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2091/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_VariabelSmiles_Gas</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2090/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_VariabelSmiles_EL</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2091/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_VariabelSmiles_Gas</span>
                                         </a>
             
                                 </div>
@@ -370,7 +370,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="9cd0a080b54bea9a7825594903c68132009f3692o1828201216"/>
+                <input type="hidden" name="csrf_token" value="66ca24fb346e7c7397f03603b60377e4b1e240b6o1828286286"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -392,7 +392,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="9cd0a080b54bea9a7825594903c68132009f3692o1828201216"/>
+                <input type="hidden" name="csrf_token" value="66ca24fb346e7c7397f03603b60377e4b1e240b6o1828286286"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>

@@ -3,7 +3,7 @@
  "_sources": [
   {
    "pdf": "f6406a7e80c6b9037c48ec1cabd1448adb061a3e6156ad310f73e73c921d77ea",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-10/c712cbc3de701ef40d0d4e42ab524aeb24781dd182ec927ab1fff1aa3a59415d.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPOWER_R_GREY_C_F_00_W_F&monthOffset=2&segment=R&language=F",
    "variant": "plain"

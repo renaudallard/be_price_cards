@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "7585c53d6f11766d808dc0612f3212c0f45a51837019236e7cc838f0a38195ba",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/2769d90747bc9849acb622bc14d4969df4c2efc0e3b621c404eec6ee5367c7d6.txt",
    "url": "https://files.octaplus.be/tariffs/G_OCTA_BOOSTFIX_RE_VL_FR.pdf",
    "variant": "layout"

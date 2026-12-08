@@ -1,5 +1,5 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "text": "texts/2026-12/38770dbb94ef1fd551a4378c678075fb427fbff7e63e1291d260ee9c743b4f83.txt",
@@ -8,14 +8,14 @@
   },
   {
    "pdf": "30823f245d740ae5004d3b47b3d0854ac4c9059a6b0a1a990abce429dc0d3b31",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/dd10493ed0d00ace64477c45eb8b1500966f24f40750741c13a2dc45e6e5221f.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/Energie_be_Gas_Particulier_18ddc53692.pdf",
    "variant": "layout"
   },
   {
    "pdf": "30823f245d740ae5004d3b47b3d0854ac4c9059a6b0a1a990abce429dc0d3b31",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/d2bacd91112328e5693547fd683938238a2450b96830795da7b1f274b81c3fde.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/Energie_be_Gas_Particulier_18ddc53692.pdf",
    "variant": "plain"

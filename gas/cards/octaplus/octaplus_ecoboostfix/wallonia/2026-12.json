@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-07",
+ "_seen_on": "2026-12-08",
  "_sources": [
   {
    "pdf": "8e25ad9380d16aa0aa47131c3fdf50eb20bbb302d3f6b5a01dbbaf589c6f33b2",
-   "readers": "pypdf==7.3.0 pdfplumber==0.11.9 render=42210615442274d8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
    "text": "texts/2026-12/a9e3433c2d2d776942d799de9077d35da6a7b79591e1b3ea78364ce67144698a.txt",
    "url": "https://files.octaplus.be/tariffs/G_OCTA_ECOBOOSTFIX_RE_WL_FR.pdf",
    "variant": "layout"
