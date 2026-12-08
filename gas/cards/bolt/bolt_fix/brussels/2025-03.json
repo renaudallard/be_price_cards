@@ -1,0 +1,62 @@
+{
+ "_seen_on": "2026-12-08",
+ "_sources": [
+  {
+   "pdf": "11fd198f55459a6b5c62d122532d47a56524c169be143955a7f6554fce40df98",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
+   "text": "texts/2026-12/2b251c549f770b8ada7c6dbfb327ce54066c99f18b8dfa17203a098dda17605e.txt",
+   "url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202503.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "bolt_fix",
+ "dsos": {
+  "sibelga": {
+   "metering": 24.59,
+   "tiers": {
+    "t1": [
+     12.72,
+     0.01894
+    ],
+    "t2": [
+     42.24,
+     0.013040000000000001
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 131.88,
+  "kind": "fixed",
+  "price": 0.061900000000000004
+ },
+ "publication_label": "2025-03",
+ "schema": 3,
+ "source_url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202503.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0010580000000000001,
+  "excise": [
+   [
+    null,
+    0.000572
+   ]
+  ],
+  "osp": {
+   "q100": 513.0,
+   "q10_gt5000": 12.34,
+   "q10_le5000": 3.56,
+   "q16": 29.89,
+   "q160": 658.77,
+   "q25": 73.78,
+   "q40": 147.55,
+   "q65": 368.88
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": "2025-03-31"
+}

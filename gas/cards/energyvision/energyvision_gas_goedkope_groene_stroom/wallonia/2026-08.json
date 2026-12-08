@@ -1,0 +1,86 @@
+{
+ "_seen_on": "2026-12-08",
+ "_sources": [
+  {
+   "pdf": "db850a64c99e732a3a6a4e7d7efebdb170a3c620e7ff516a4fd4ba2c4c9ab469",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
+   "text": "texts/2026-12/94602342cd51a87bdb636f029731a51f705e4eb107ff9a215952af428c2bd2bc.txt",
+   "url": "https://www.energyvision.be/sites/default/files/2026-07/EV-0826-GGSG-WAL-fr.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "energyvision_gas_goedkope_groene_stroom",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.042800000000000005
+    ],
+    "t2": [
+     140.93,
+     0.022000000000000002
+    ],
+    "t3": [
+     889.48,
+     0.0163
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0463
+    ],
+    "t2": [
+     122.05,
+     0.0252
+    ],
+    "t3": [
+     962.74,
+     0.022400000000000003
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "base": 0.004770000000000001,
+  "factor": 0.0010812000000000003,
+  "fee": 50.0,
+  "formula": "1,02 x ZTP-RLP-M + 4,5 EUR/MWh",
+  "index": "ZTP-RLP-M",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.0645,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2026-08",
+ "schema": 3,
+ "source_url": "https://www.energyvision.be/sites/default/files/2026-07/EV-0826-GGSG-WAL-fr.pdf",
+ "supplier": "energyvision",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0096229
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-08-31"
+}

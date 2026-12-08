@@ -8,21 +8,21 @@
   },
   {
    "pdf": "8239d30dd6d9ee61f755807ea9e7096ec036c0c248db377bed2350bd8a9ba4a5",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
    "text": "texts/2026-10/00cabd1acb63df2add300b4bac693a626ca10c7de007b650503b277f48dbf838.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_13.pdf",
    "variant": "layout"
   },
   {
    "pdf": "8239d30dd6d9ee61f755807ea9e7096ec036c0c248db377bed2350bd8a9ba4a5",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
    "text": "texts/2026-10/3a4296f48d871aee1acaf33973a6e9c8c553878ebfdaaadef581a8b22982f22a.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_13.pdf",
    "variant": "plain"
   },
   {
    "pdf": "bcc3df351f2e14696f9f8c47ba4881790d7f0e3b47117e50c9e0e78b000368af",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
    "text": "texts/2026-10/62d5eef28cc3e20016fc37b7687e23912c4d9d5c3e77fc911bc42f774dff0446.txt",
    "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_14.pdf",
    "variant": "plain"

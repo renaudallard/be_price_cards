@@ -2,13 +2,13 @@
  "_seen_on": "2026-12-08",
  "_sources": [
   {
-   "text": "texts/2026-12/9d34d06cf3ee71981e36cf2936070752321fffca533b61002189da1326e49b96.txt",
+   "text": "texts/2026-12/53f364d1db86fa1daa745639f547428923dadfd63e897e11d1b08f276ddb6ad3.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
   {
    "pdf": "dad3f68a5f80ee05fb40fb6496b7fb2e2807b6fb044ec0f0ddef5b0671dd4c42",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
    "text": "texts/2026-12/8cb5a9bc663c21101a79138c1e96b09e33fb9377a17a2b7e372e28e5478cc50d.txt",
    "url": "https://files.boltenergie.be/pricelists/var/plenty_res_ng_fr_14.pdf",
    "variant": "layout"

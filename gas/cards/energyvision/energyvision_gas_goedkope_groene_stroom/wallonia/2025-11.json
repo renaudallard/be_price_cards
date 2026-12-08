@@ -1,0 +1,49 @@
+{
+ "_seen_on": "2026-12-08",
+ "_sources": [
+  {
+   "pdf": "f04653a9ab495c64fee3509c456af818b7ee8e221ad246a118dc3ffa564870cd",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
+   "text": "texts/2026-12/a7664c94310c5f81c316120cd7ef29377bda65c8e62fd16781a327a68afec2cc.txt",
+   "url": "https://www.energyvision.be/sites/default/files/2025-11/EV-1125-GGSG-WAL-fr.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "energyvision_gas_goedkope_groene_stroom",
+ "dsos": {},
+ "energy": {
+  "base": 0.004770000000000001,
+  "factor": 0.0010812000000000003,
+  "fee": 50.0,
+  "formula": "1,02 x ZTP-RLP-M + 4,5 EUR/MWh",
+  "index": "ZTP-RLP-M",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.039,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2025-11",
+ "schema": 3,
+ "source_url": "https://www.energyvision.be/sites/default/files/2025-11/EV-1125-GGSG-WAL-fr.pdf",
+ "supplier": "energyvision",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0087717
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2025-11-30"
+}

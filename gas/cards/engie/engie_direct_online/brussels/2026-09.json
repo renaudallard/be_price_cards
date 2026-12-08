@@ -3,7 +3,7 @@
  "_sources": [
   {
    "pdf": "93d12ea9ab27edface3eee0fe453a41ffa0efb794073dc3ef4f3f2d76e7a865f",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=f48afda4c9947221",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
    "text": "texts/2026-10/605b7fae588c138aa3937b84bcaa039288c7e99f4db5e377c5ab58c70a41fae4.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_DIRECT_ONLINE_R_GREY_C_I_36_B_F&monthOffset=1&segment=R&language=F",
    "variant": "plain"
