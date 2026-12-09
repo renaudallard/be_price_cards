@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "9b107a9aa235f535183b12914668856c3f717fa7bf2fdd7f671c7c28934b55cb",
+   "pdf": "e64913ed9dd739722bcdf59168203d1c27b8b8e90dff63de15bb7de46a59746c",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/483205df58066c55fbae979ad8031cd9e5532ec52549bb861b73247e9c8abe3b.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy-plus&energyType=electricity&language=fr&tabValue=Wallonia",

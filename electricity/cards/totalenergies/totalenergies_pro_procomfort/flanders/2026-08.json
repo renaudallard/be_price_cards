@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-07",
@@ -180,7 +180,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.0194,
+  "current": 0.024153125000000004,
   "factor": 0.235,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -188,6 +188,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0.0235 * BELPEXM -0.625",
+  "index_realised": 0.12937500000000002,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,

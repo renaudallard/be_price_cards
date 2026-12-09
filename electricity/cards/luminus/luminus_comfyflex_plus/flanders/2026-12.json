@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "4114683aa6e0ec8ff9c2cc1bbada86333ea4b636aeba42e27dbcc35aa1069f7a",
+   "pdf": "db82e2e3e8b71251d1ab25be1bfe79b603ef870aaf70e92d14845c8132e1c3cb",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/6f9c8f6b6039dca1d28b306e4355261fe98849a7c6b4fa17629fe428933a6cbe.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex-plus&energyType=electricity&language=fr&tabValue=Flanders",

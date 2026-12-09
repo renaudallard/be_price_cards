@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "ba647753997cc91eff750bdcf80aed08318289f9ac958913b0a2ac1da8f713a1",
+   "pdf": "31bd45d217f2d180c679c2edde2e615856d9bdda89cbdd1e5db0fcf67335852d",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/15cc0e5fac408b57274eaeac129756c470af4a488a7fe3155c3cddc7209c7b85.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=dynamic&energyType=electricity&language=fr&tabValue=Wallonia",

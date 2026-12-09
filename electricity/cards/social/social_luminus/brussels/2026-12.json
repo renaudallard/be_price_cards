@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
@@ -17,7 +17,7 @@
    "variant": "plain"
   },
   {
-   "pdf": "464691b0765d2c7bf0abde75018a65f59bdb1628f70aa6718f3c1104d1b6dc13",
+   "pdf": "f9ed22f9c250a5496486cba2c0829e5da2e9c1c8f190f43bf9659d5f6c317092",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/1e8f892fe3861fc046ae2ea9657ba95309648afa919bab475954bddf9937c660.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p24000000MuG4AAK&date=2026-12&region=Brussels&inline=true",

@@ -1,0 +1,136 @@
+{
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
+ "_probe_key": null,
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
+ "_sources": [
+  {
+   "text": "texts/2026-12/934b92ce90936e975638fb559094ce51f9d742396951c7df5176c9e1051f55e8.txt",
+   "url": "https://www.ebem.be/tarieven/",
+   "variant": "text"
+  },
+  {
+   "pdf": "2d3692b818db86057a97efa8ac32a84f4ba88a7699d2a5b67dfce830dfb1061b",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/9f9b039196a9f4ccf8d3a9d71e0a8bb176f02ff95d397040fe8a022b89caa2c8.txt",
+   "url": "https://www.ebem.be/media/3gkmp4ze/ebem_tariefkaart-elek-05-2024_web.pdf",
+   "variant": "layout"
+  },
+  {
+   "pdf": "ccb4e4df39a504c241bed97df12e2fd6f2cec0e6f80870156ea40f76e9901ef8",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/93ee11aa762e0d97672bf6a8ba445aca63acd23c3484f9e465ef2244a523c747.txt",
+   "url": "https://www.ebem.be/media/nqybs5gl/ebem_tariefkaart-elek-06-2024_web.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "ebem_basic_plus",
+ "direct_debit_discount_eur": null,
+ "dsos": {},
+ "energy": {
+  "ceiling_exclusive_night": null,
+  "ceiling_offpeak": null,
+  "ceiling_peak": null,
+  "ceiling_single": null,
+  "current": 0.08542328,
+  "exclusive_night": null,
+  "formula": "(0.11 BelpexRLP0 + 2.0) c€/kWh ex-VAT",
+  "formula_base": 0.0212,
+  "formula_base_exclusive_night": null,
+  "formula_base_offpeak": null,
+  "formula_base_peak": null,
+  "formula_factor": 1.1660000000000001,
+  "formula_factor_exclusive_night": null,
+  "formula_factor_offpeak": null,
+  "formula_factor_peak": null,
+  "impact_eco": null,
+  "impact_medium": null,
+  "impact_pic": null,
+  "index_realised": 0.05508,
+  "month_indexed": true,
+  "offpeak": null,
+  "peak": null,
+  "rlp_blend": "flanders",
+  "rlp_indexed": true,
+  "yearly_fixed_fee": 75.0,
+  "yearly_fixed_fee_exclusive_night": 35.04
+ },
+ "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
+ "injection": {
+  "base": -0.005,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.022047000000000004,
+  "factor": 0.8500000000000001,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": false,
+  "floor_at_zero": false,
+  "formula": "(0.085 BelpexSPP0 - 0,5) c€/kWh ex-VAT",
+  "index_realised": 0.03182,
+  "minimum": null,
+  "month_indexed": false,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": true,
+  "transition": null,
+  "vat_applies": false
+ },
+ "network_year": null,
+ "publication_label": "2024-05",
+ "source_url": "https://www.ebem.be/media/3gkmp4ze/ebem_tariefkaart-elek-05-2024_web.pdf",
+ "supplier": "ebem",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.0,
+  "card_vat_rate": 0.06,
+  "energy_contribution": 0.0020417,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.050329,
+  "federal_excise_bands": [
+   [
+    3000.0,
+    0.050329
+   ],
+   [
+    20000.0,
+    0.050329
+   ],
+   [
+    50000.0,
+    0.048188
+   ],
+   [
+    1000000.0,
+    0.047569
+   ]
+  ],
+  "flanders_renewables": 0.016112,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.0,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": null,
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": null,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "pro_rata",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_signing_month": null
+}

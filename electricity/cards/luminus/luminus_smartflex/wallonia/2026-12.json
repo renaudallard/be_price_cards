@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "17452d4191c0f91d70068859e4057554297dcdfd57d9f7f77beae7d5917de318",
+   "pdf": "b606d290edaf003357672ae974f991cb68e5e4c3069af5dddb4bcbd2d57ecc58",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/7ee5861e4f5603bbd363a26bb815f9ba446e57e271cca0dde912f050f2c1c20c.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
   },
   {
-   "pdf": "76aeaca007dddb44e17f923f3b6f8abd508c42e71698bfce0f954a76fb595cb4",
+   "pdf": "5fa8b1842c46eea19354d2c337e22281d424a9663d1378518efe9bbc72e4720e",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/fd78f439a8bad643fdbb4416a727875cd8daf90292a87874ffe960404fa6d519.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=smartflex&energyType=electricity&language=fr&tabValue=Wallonia",

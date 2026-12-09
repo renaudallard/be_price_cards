@@ -5,6 +5,8 @@
    "suppliers": [
     "eneco",
     "engie",
+    "luminus",
+    "mega",
     "octaplus",
     "social"
    ]
@@ -12,6 +14,7 @@
   "2024-01": {
    "rate": 0.06,
    "suppliers": [
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -23,6 +26,7 @@
   "2024-02": {
    "rate": 0.06,
    "suppliers": [
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -34,6 +38,7 @@
   "2024-03": {
    "rate": 0.06,
    "suppliers": [
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -46,6 +51,7 @@
    "rate": 0.06,
    "suppliers": [
     "aspiravi",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -58,6 +64,8 @@
    "rate": 0.06,
    "suppliers": [
     "aspiravi",
+    "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -70,6 +78,8 @@
    "rate": 0.06,
    "suppliers": [
     "aspiravi",
+    "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -82,6 +92,8 @@
    "rate": 0.06,
    "suppliers": [
     "aspiravi",
+    "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -94,6 +106,8 @@
    "rate": 0.06,
    "suppliers": [
     "aspiravi",
+    "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -107,6 +121,7 @@
    "suppliers": [
     "aspiravi",
     "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -119,6 +134,7 @@
    "rate": 0.06,
    "suppliers": [
     "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -131,6 +147,7 @@
    "rate": 0.06,
    "suppliers": [
     "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",
@@ -144,6 +161,7 @@
    "suppliers": [
     "aspiravi",
     "cociter",
+    "ebem",
     "eneco",
     "engie",
     "luminus",

@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
- "_seen_on": "2026-12-08",
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "fa3f05d777bf9094c15e62eabf0634b3c712a4fe65e5e0b2bcff550a9617fa38",
+   "pdf": "bb54a7f61b2dbc98b0531dd06fb206cd53af7f0bedf86c67311264dd7b9e521a",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/e318a0ab9f67ebded52c8cacb4cc5435484424f750db38efd144b75422f0c2cf.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy&energyType=electricity&language=fr&tabValue=Flanders",

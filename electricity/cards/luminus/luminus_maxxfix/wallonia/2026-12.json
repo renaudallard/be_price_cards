@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T06:45:14.541184+00:00",
  "_probe_key": null,
  "_schema_version": 100,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "pdf": "8b92ee4506c20eb068e33d645902ae67b073b37ae7cac6234e0b40ffd51e8297",
+   "pdf": "56513b5a6ee77f30aec9cae046e8efd669f840eabed9cded299538363d67c0d9",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/92196118afdd9f71197bfa4c0473569fc7190af96905fa3526b4b8192cd3ce75.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=maxxfix&energyType=electricity&language=fr&tabValue=Wallonia",
