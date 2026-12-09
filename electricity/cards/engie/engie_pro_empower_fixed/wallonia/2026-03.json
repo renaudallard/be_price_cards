@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T09:28:58.985217+00:00",
  "_probe_key": null,
- "_schema_version": 100,
+ "_schema_version": 101,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
@@ -98,6 +98,7 @@
   }
  },
  "energy": {
+  "day_night_under_impact": true,
   "exclusive_night": 0.12093,
   "offpeak": 0.10404,
   "peak": 0.13656000000000001,

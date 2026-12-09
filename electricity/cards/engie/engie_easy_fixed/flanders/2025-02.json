@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T09:28:58.985217+00:00",
  "_probe_key": null,
- "_schema_version": 100,
+ "_schema_version": 101,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
@@ -160,6 +160,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
+  "bi_hourly": true,
   "current": 0.026600000000000002,
   "factor": null,
   "factor_offpeak": null,
@@ -170,8 +171,8 @@
   "formula": null,
   "minimum": null,
   "month_indexed": false,
-  "offpeak": null,
-  "peak": null,
+  "offpeak": 0.010360000000000001,
+  "peak": 0.03028,
   "slot_indexed": false,
   "spp_indexed": false,
   "transition": null,

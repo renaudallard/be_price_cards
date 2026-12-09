@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T23:07:16.789395+00:00",
+ "_cached_at": "2026-12-09T09:28:58.985217+00:00",
  "_probe_key": null,
- "_schema_version": 100,
+ "_schema_version": 101,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
@@ -110,6 +110,7 @@
   "ceiling_peak": null,
   "ceiling_single": null,
   "current": 0.1280079214,
+  "day_night_under_impact": true,
   "exclusive_night": 0.11461840420000001,
   "formula": null,
   "formula_base": 0.023061360000000003,
