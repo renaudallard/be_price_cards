@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "4537cf0e79b337308469bce92e0145694669e886e84c9472c95f17fd9c7b418c",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/42496108f84afcce2cf6660a1f949383f9efd05af59aeae6a5fee3059e44f6b0.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-122026-Online0112-Fixed.pdf",
    "variant": "plain"

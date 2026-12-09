@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
    "pdf": "0a1527952db0227b58944788a4b80b5e0b6a7bcb991ae113166ea5cf3546087f",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/3f58078ee166284bbcafe937e2cd82bae19193ab57fc8585826c24bfae75030c.txt",
    "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012312_NL_ENECO_POWER_FLEX.pdf",
    "variant": "plain"
   },
   {
    "pdf": "e8faa7fa4ff6224b117488bc627ad307d7b23a46c43017bc1a27a97973c5ef25",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/e0b1445a2c82f45f475ba3ec467e39d1b7bc11e850c27b1298e6214edf688239.txt",
    "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012401_NL_ENECO_POWER_FLEX.pdf",
    "variant": "plain"
@@ -187,7 +187,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.04769999999999999,
+  "current": 0.03135666599999999,
   "factor": 0.74,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -195,6 +195,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0,074 X BELPEX -2",
+  "index_realised": 0.06940089999999999,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,

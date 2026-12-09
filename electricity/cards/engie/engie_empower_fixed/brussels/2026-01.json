@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "c45296f5d8725b2b1a91be1ae480c4214687a3474eb802a388e845741c67be61",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/9a72cac73bd152dab24dda9419d202179a223a39285c8a09cedc6d49f4ac5c14.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_F_00_B_F&monthOffset=8&segment=R&language=F",
    "variant": "plain"

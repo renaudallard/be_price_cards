@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "83b259057d59456a9b5ddd0ce1fd638e06d762424195a3a58df516b8135de493",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/b5ee6ead41c8b2474368f584c1e5871eb9bb006fbb4fa74d8e961fb4cb71b125.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_7_MYDYNAMIC_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
    "text": "texts/2026-12/9a6781bc985a5b24eb7377bb9aef2e24fda3d9a681078a5d7685c62b4f11c932.txt",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "47a65291a950f7dc108be06d78668dc0754b432d7c55b014ecb859d106ddf659",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/7fb06a076418a0fc5e916d193e1891bfe47ff15ecac700bf09eab62466b6f7b2.txt",
    "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2026-Q4.pdf",
    "variant": "plain"
   },
   {
    "pdf": "001d3538ead78f2ef4432373c531167919be083cb9f597b7401f1d1165a50cf4",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/35f0d5455abe46f65744c304cafc3bc544f23b7cfa2f506e0402599cf5bbace3.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p24000000MuG4AAK&date=2026-12&region=Wallonia&inline=true",
    "variant": "plain"

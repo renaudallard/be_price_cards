@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "4844be8e463b751afb56d59cacf85c88d1b698f36fa9c2d9d3806898599d4db0",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/64b1707295a0a92d81288e9746dd29dd57ca4211105e89cb4af784654c80957f.txt",
    "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS3JV-WAL-fr.pdf",
    "variant": "layout"

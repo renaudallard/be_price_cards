@@ -1,23 +1,25 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-10-29",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "text": "texts/2026-10/7fc1691666d3cb3e58318c238540c4621c9a10773e814e968533130598dcee00.txt",
-   "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten",
-   "variant": "text"
+   "pdf": "7dfcf48ca4b22092ae3c2a63ea6a6cc692439f6e31d1f246438bda610811aaac",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/63cc69f14df932306a8a634af4d5059c9a95ef7d6c3d5aea7236dec9453cc272.txt",
+   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012610_NL_ENECO_POWER_FIX.pdf",
+   "variant": "plain"
   },
   {
-   "pdf": "7dfcf48ca4b22092ae3c2a63ea6a6cc692439f6e31d1f246438bda610811aaac",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
-   "text": "texts/2026-10/63cc69f14df932306a8a634af4d5059c9a95ef7d6c3d5aea7236dec9453cc272.txt",
-   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012610_NL_ENECO_POWER_FIX.pdf",
+   "pdf": "74c8da291ca6d90c4547618297c3fbc514ac7f5b8b5a822ff7903aa7e2bef637",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/23236dadfaf07befe7726075926b9abb85341791b4b38ec4839b26a4b0b44621.txt",
+   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012611_NL_ENECO_POWER_FIX_ONE.pdf",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "power_fix",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -246,7 +248,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.0904,
+  "current": 0.104129534,
   "factor": 0.77,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -254,6 +256,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0,077 X BELPEX -3",
+  "index_realised": 0.1741942,
   "minimum": null,
   "month_indexed": true,
   "offpeak": null,

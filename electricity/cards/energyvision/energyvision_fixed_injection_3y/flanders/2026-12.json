@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "08b450cba4423454317079cd153b98af2157dc03f76a009a5ccae812bfa166c8",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/b9060284a5dda7cf8e2b2c68f50f36e5bcc656d130f13bfcfcb99d5336baaa7c.txt",
    "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GSVI3-nl.pdf",
    "variant": "layout"

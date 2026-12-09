@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "ab7dc70b2496fd1f872a7232591336aa2990f822a4088c4ab015eb099a7583a4",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/b8a7d5c2f675ec63cb5c5c7b208a22585538569e83a2a2fe5932bc80befe6fdc.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_7_MYESSENTIAL_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

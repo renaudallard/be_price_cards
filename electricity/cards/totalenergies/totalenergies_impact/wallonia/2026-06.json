@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "2f91fb8e39c954982077d2ce5501bcf2384bf2b0e40614ca1c5b341ac05922ea",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/bb6b3096c0708d4e924d507c41a528ee796acfff663189899bf05d694278c620.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_6_IMPACT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

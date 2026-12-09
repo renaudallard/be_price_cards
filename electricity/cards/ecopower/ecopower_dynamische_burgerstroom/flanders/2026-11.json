@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-11-29",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "text": "texts/2026-11/64d9415b8544ec1845c5b5c9fcef0f0de56ebbe64190d7fae0f908308a59e670.txt",
+   "text": "texts/2026-12/8488e874f3c27a61ef52ae275f02fc3f4a2b818b3e475a31fbac7f2af0341402.txt",
    "url": "https://ecopower.be/groene-stroom/dynamische-burgerstroom",
    "variant": "text"
   },
   {
-   "pdf": "d5d66fad9a83b02c9fa81cd0b6caa7f03fabfbd168fae0430cb0e213856f8fab",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
-   "text": "texts/2026-11/f0fb2ae69b1ecce92929e0011cc4a617ab2d33628cd5b8ae4a49d6edc520701c.txt",
-   "url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/3sc3hbx/files/1793613200987/20261101_dbs_tariefkaart.pdf?td1s7td=&dl=1",
+   "pdf": "397065ee71bddc8e5d8f41e9f2b980bf5a29028493d8563640b5c76850d48b1a",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/58483d15df3224467eb043236be9f10b958a5c6375fb1e2ae676ed11cd8231a6.txt",
+   "url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/3sc3hbx/files/1796053242756/20261101-1231_dbs_tariefkaart.pdf?71qudjr=&dl=1",
    "variant": "layout"
   }
  ],
@@ -182,7 +182,7 @@
  },
  "network_year": null,
  "publication_label": "2026-11",
- "source_url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/3sc3hbx/files/1793613200987/20261101_dbs_tariefkaart.pdf?td1s7td=&dl=1",
+ "source_url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/3sc3hbx/files/1796053242756/20261101-1231_dbs_tariefkaart.pdf?71qudjr=&dl=1",
  "supplier": "ecopower",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "f110cef2a9e8cb0a0eb99570af1c211ee1951056f6f4676e1cc2fc2cb72d47b2",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/aab2e043fa02e42e5d92f1e4fb3fefd017619f86a0fd3c69a7741969d36a6d35.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_4_MYESSENTIAL-FIXED_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "3d7f66002c0955f584d4fefddf06c04e4be6e71808ef51a427450c937fa8cfa8",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/b9681b2b778c768a026f78fc7714a971d05ddfad77b4a0e9f2400f09c147312e.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-032026-Smart0103-Fixed.pdf",
    "variant": "plain"

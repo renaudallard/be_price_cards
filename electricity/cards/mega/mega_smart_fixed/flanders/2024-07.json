@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-11-04",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "4a4af272a628a4c7eb01ded3dc89ee704dfa06227d3eada0a051c2dfb3277be1",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/98577c0bb0a9cbd8b546074871841b071aecd81e675e1f440563a4233e17a076.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-072024-Smart0107-Fixed.pdf",
    "variant": "plain"

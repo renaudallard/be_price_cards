@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "text": "texts/2026-12/9d86f8ffb93c92129ebf3ff0db13bd2914633d06ff7611df151ab5d1078e2d98.txt",
+   "text": "texts/2026-12/97226df35e96d79cda320342aada0fca88778aaf569330af3252987428fed69d.txt",
    "url": "https://www.brusol.be/nl/schrijf-je-in-voor-groene-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "aa69331195700c93b1680ff4378bca30c07fedc21d8090c69fdf89e3feca8f8d",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/47c6a8d95ba1d29ad8f6c0e4d9fd779907b8ea71654cb0e3ea64214067213625.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GRS-BXL-nl.pdf",
    "variant": "layout"

@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-10-01",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "122f0b06bc0cde9c6b35f23d8ed398f785bb5c5442e625d09dac47cf18ac417a",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/e65f551cf118f86be551019327684d4176004f0e11672706c132984feda57c1a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-062026-Smart0106-Fixed.pdf",
    "variant": "plain"

@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-11-11",
  "_sources": [
   {
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "5f38aa1dfc65c66fa6fd9d0e5b8fa13da680ae366a25037d154e2afac09cf9ec",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/604609a9c5a897ff9a7e55a4b3e5aba426bea977a8701707effb554aacabf331.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-07/Tariefkaart_SmartPlus_EL.pdf",
    "variant": "plain"
   },
   {
    "pdf": "a448888f55db56b6d5152261943aff1f9aefb786085af42d660631b72df87a41",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/40d0c2773a3e8e27fb521df886f1548cfe1a9f7ee26e9b7d4a6b3dcbc1f0c874.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-08/Tariefkaart_SmartPlus_EL.pdf",
    "variant": "plain"

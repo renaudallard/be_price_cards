@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "dd9d9df1d70a33e83bb98d2b7c3b92f59c3670b06a504de2abbd3508661fae05",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/bea45435dc2e6051ce5d519e9dd0042bc2007cabfd4728485e6d0ce50ddba9a2.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_3_PROCOMFORT-FIXED_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "9ec39b73682d3ced16ba1558d99ff998a4b92c46650416473a429932e1ccf633",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/246a26d3e32cc1924e40e2bf06c41928a0a70cf236339bf9097eaad02570daf9.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_3_PROCOMFORT-FIXED_ELECTRICITY_WAL_NL.pdf",
    "variant": "layout"
@@ -114,7 +114,28 @@
  },
  "energy_kind": "fixed",
  "green_option_eur_per_kwh": null,
- "injection": null,
+ "injection": {
+  "base": -0.00625,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.011899999999999999,
+  "factor": 0.2132,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": false,
+  "floor_at_zero": false,
+  "formula": "0.02132 * BELPEXM -0.625",
+  "minimum": null,
+  "month_indexed": true,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": false,
+  "transition": null,
+  "vat_applies": false
+ },
  "network_year": null,
  "publication_label": "mars 2026",
  "source_url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_3_PROCOMFORT-FIXED_ELECTRICITY_WAL_NL.pdf",

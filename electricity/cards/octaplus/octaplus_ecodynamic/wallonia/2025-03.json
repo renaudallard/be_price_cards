@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "26816c6b058b524c03e7ce26ea35bad38fe0fe309333050738725fae806ada36",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/7b60f0633b717fe766735ae9ae54c28a0378e04a56f7f65304429cc3dab48f0a.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-03 E OCTA+ECODYNAMIC RE WL FR.pdf",
    "variant": "aligned"
   },
   {
    "pdf": "26816c6b058b524c03e7ce26ea35bad38fe0fe309333050738725fae806ada36",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/193b9bcc072b35a3d854f0cac899865a326e763dff2aa01222e9b7d5d751ae9c.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-03 E OCTA+ECODYNAMIC RE WL FR.pdf",
    "variant": "plain"

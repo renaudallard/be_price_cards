@@ -1,4 +1,102 @@
 {
+  "ebem/ebem_dynamic/flanders/2025-03": [
+    {
+      "url": "https://www.ebem.be/media/0azodxrk/ebem_tariefkaart-dynamic_03-2025.pdf",
+      "pdf": "8156e4626b190f370784a1210e41fb0167359c821c4921847aa5275943ff27a0",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-04": [
+    {
+      "url": "https://www.ebem.be/media/ulqpcpkm/ebem_tariefkaart-dynamic_04-2025.pdf",
+      "pdf": "acfb312c0e584e883784c5fa4be6839ce9f61bc7d17be004660bfd037644ff42",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-05": [
+    {
+      "url": "https://www.ebem.be/media/szxofenf/ebem_tariefkaart-dynamic_05-2025.pdf",
+      "pdf": "257a3d64401a2bc4793461d0cecd8bc0f2396d73d03426e09c2bcb260a321a81",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-06": [
+    {
+      "url": "https://www.ebem.be/media/ffcjnapt/ebem_tariefkaart-dynamic_06-2025.pdf",
+      "pdf": "a85c580c14c3b8496a7b3cde716a5ccaffdeccc87683184b45c4d8d174d55185",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-07": [
+    {
+      "url": "https://www.ebem.be/media/ognp2g2q/ebem_tariefkaart-dynamic_07-2025.pdf",
+      "pdf": "739e9cebfdd899483b6fd9de06a57af5807a83b255234af7f5b598b7ccc21541",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-08": [
+    {
+      "url": "https://www.ebem.be/media/kionybzv/ebem_tariefkaart-dynamic_08-2025.pdf",
+      "pdf": "4e44d313d95512c6e41cb84bb4d9c95fbc77d18557df3f38a28e5393db613bde",
+      "via": "archive"
+    }
+  ],
+  "ebem/ebem_dynamic/flanders/2025-09": [
+    {
+      "url": "https://www.ebem.be/media/avcndgw2/ebem_tariefkaart-dynamic_09-2025.pdf",
+      "pdf": "43758334748178b9647ab65e95ced0ae22b7724e683141f91823c2c6fb8ba9f0",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-03": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Maart_Tariefkaart_Energie_be_Dynamisch_EL_Res_d82fa69c88.pdf",
+      "pdf": "a09560c3f09835080d62e574c54661f5952cbb3a25a7df605b8fa99260fd6257",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-04": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/April_Tariefkaart_Energie_be_Dynamisch_Res_9679d8f6bf.pdf",
+      "pdf": "f578b8c7596b317df304ab3927353a158c22e54fa465695d2e8466d7248813a6",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-05": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Mei_Tariefkaart_Energie_be_Dynamisch_Res_8cda737a0c.pdf",
+      "pdf": "5e0a3da6fb7ea119db45c7238ca8a69e0b9b1960d528da4c4de70a52fa5707ac",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-06": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juni_Tariefkaart_Energie_be_Dynamisch_res_871aebdcb9.pdf",
+      "pdf": "dbebf8568b57e2bb77fb50bae0e6b2385930ebf60c8d199c5f23daabc02bd75d",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-07": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juli_Tariefkaart_Energie_be_Dynamisch_Res_6ce58cf1c7.pdf",
+      "pdf": "f5ed546b6685185711aa0acc67b6610ffc120d1d4922e3ee85802046bcb98e70",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-08": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Augustus_Tariefkaart_Energie_be_Dynamisch_res_b8f7e0a978.pdf",
+      "pdf": "f1d82c92c522377fee292f0247dc6f385e4925e4b8850e19bc01ba0c94005c46",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_dynamic/flanders/2025-09": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/September_Tariefkaart_Energie_be_Dynamisch_Res_2fd504d658.pdf",
+      "pdf": "be2a67ded65b4402b2eac083db337002212fc1496e575e8bdfa46b65e9c180d8",
+      "via": "archive"
+    }
+  ],
   "energiebe/energiebe_dynamic/flanders/2025-10": [
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/Oktober_Tariefkaart_Energie_be_Dynamisch_Res_3b059ccb8c.pdf",
@@ -10,6 +108,55 @@
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Dynamisch_aangepast_wkk_Res_43803a2f3c.pdf",
       "pdf": "40220e230f7ed1c697bb25ae48c35404a64ac594214cf7b8e5bfcc7147428e06",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-03": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Maart_Tariefkaart_Energie_be_Vast_EL_Res_V2_bdbcc6325d.pdf",
+      "pdf": "172016b66210de1440f8cbac775de802aab59ad526b438d50e0267861f93f791",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-04": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/April_Tariefkaart_Energie_be_Vast_EL_Res_72a314b2f6.pdf",
+      "pdf": "a4b8fb68be9a2c7666dcabe62e35bd57c39cea7bd5f8ac3736aafd09d8f14cb2",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-05": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Mei_Tariefkaart_Energie_be_Vast_EL_RES_946648dbc9.pdf",
+      "pdf": "6332bc312b1cce17ec05489410ce647b69498294be79990c64b602eb9f2cf196",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-06": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juni_Tariefkaart_Energie_be_Vast_EL_Res_dfd115060c.pdf",
+      "pdf": "69a4596a7ca741d61b99076bb1c8eea6c958135a4244a7eed1edbe37fa852a2f",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-07": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juli_Tariefkaart_Energie_be_Vast_EL_Res_506d7b83c5.pdf",
+      "pdf": "c3b399bfcb063768a2cd64de62669980ac09641582e4b11e1df064ac7a0fcad5",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-08": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Augustus_Tariefkaart_Energie_be_Vast_El_RES_fa7eaa70cf.pdf",
+      "pdf": "4be97ddab0114c9103ec4452b465e6ce14dcf3838d84086c4a9dcf5f166206c4",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_fixed/flanders/2025-09": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/September_Tariefkaart_Energie_be_Vast_EL_Res_dedcc4498e.pdf",
+      "pdf": "d252c63d5ab57a9de304d7ca9ec38217992f53573f3652dffde216ae13fc4a75",
       "via": "archive"
     }
   ],
@@ -27,6 +174,55 @@
       "via": "archive"
     }
   ],
+  "energiebe/energiebe_variable/flanders/2025-03": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Maart_Tariefkaart_Energie_be_Variabel_EL_Res_V2_09cb3e3721.pdf",
+      "pdf": "3f8107292012334e73de27ce56d231bb7277550a8e80881cf535a9712c296f4a",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-04": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/April_Tariefkaart_Energie_be_Variabel_EL_RES_b1511976ed.pdf",
+      "pdf": "95862fac7ebf4bcbfb70fe07e7aa861b4bc362645ca82e088617bdc4bbc1ebea",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-05": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Mei_Tariefkaart_Energie_be_Variabel_EL_Res_3440ad8c9d.pdf",
+      "pdf": "f1c517cfe061647788d6523e07cf5ad46fb57b097149050ce1f34cc6e80b821d",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-06": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juni_Tariefkaart_Energie_be_Variabel_EL_Res_23de28870d.pdf",
+      "pdf": "2c2c5bb0eb212a9df9588e19a153d20b14d72fa9261921063ca57c25272ef57d",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-07": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Juli_Tariefkaart_Energie_be_Variabel_El_Res_221960a1fa.pdf",
+      "pdf": "dd3414992fbd134f857cfef6d974958f183255b2f62ce15e39fb9af032ccae88",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-08": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/Augustus_Tariefkaart_Energie_be_Variabel_EL_Res_257a7fb841.pdf",
+      "pdf": "478ce57681c08e5de2875e6dd9bd661599096c5bd3aeb57a271950de239f3fb9",
+      "via": "archive"
+    }
+  ],
+  "energiebe/energiebe_variable/flanders/2025-09": [
+    {
+      "url": "https://energie.blob.core.windows.net/cms/assets/September_Tariefkaart_Energie_be_Variabel_El_Res_0275110921.pdf",
+      "pdf": "717af400d8dd5365a75fe157b019c9ddac6f0b3d1ab34850d4c22ef25571f5ac",
+      "via": "archive"
+    }
+  ],
   "energiebe/energiebe_variable/flanders/2025-10": [
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/Oktober_Tariefkaart_Energie_be_Variabel_EL_Res_bd17b5f20c.pdf",
@@ -38,6 +234,167 @@
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Variabel_aangepast_wkk_res_d27627ab7e.pdf",
       "pdf": "a25be2c7e574a8e20e383146c04b926e644daffb5fed901e5511e2845441b2c0",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_empower_variable/flanders/2025-06": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_I_00_V_F&monthOffset=18&segment=R&language=F",
+      "pdf": "c17b2a55942e069901e459a1cc7b11d53a5e2b04632a9d3b64d414243482f1f8",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-03": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=21&segment=P&language=F",
+      "pdf": "0d6536de3f9128888b237939ab089cd6575854261e370f75a150a89eab55821a",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-04": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=20&segment=P&language=F",
+      "pdf": "ac0257f2e35fd24b7e361d1e88718648e2da8bf282a771eb6d1af7e0c50293de",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-05": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=19&segment=P&language=F",
+      "pdf": "a1a15ab4a5ef1fcab1e166116135ee401c47d03528c3499c467d4fd279296316",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-06": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=18&segment=P&language=F",
+      "pdf": "5a8d25e81e819459ce60d7a9f5dc883f495c4b5ecc0a087ad37410ad0e419fdb",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-07": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=17&segment=P&language=F",
+      "pdf": "b4346d81f236ede10fce8e36adde0d8461e79140c15a7fa3f56f861f2b72213d",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-08": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=16&segment=P&language=F",
+      "pdf": "e4b53a5c4653aeb405270b374cd7cd762bfef4b5a13cae55a87bb5c9868b4c5c",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/brussels/2025-09": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_B_F&monthOffset=15&segment=P&language=F",
+      "pdf": "2090cd044da2a9bb3e5ec4e71c437b3a27f97c21fc0d838c050e2ac40d009726",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-03": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=21&segment=P&language=F",
+      "pdf": "4fcbbc22371de888870a598af2cea1596b966eb679e6e1552c63b86b903462bd",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-04": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=20&segment=P&language=F",
+      "pdf": "450ac2a6bb76b334ead12a32d230e2740387c46562d2ab9c2040c53e07cd07e7",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-05": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=19&segment=P&language=F",
+      "pdf": "012c21599c21c266636c10c01e439d9c34edb48c7814f700afa5f2b5892f76fe",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-06": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=18&segment=P&language=F",
+      "pdf": "5704e1329883b980b6f9469863a6d36d73987e1337798ac348a36406ab4e9f4c",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-07": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=17&segment=P&language=F",
+      "pdf": "99833efabfff1674d4c84c246e54943b6536aa0f09852a9dc66665bd43dd9ffa",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-08": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=16&segment=P&language=F",
+      "pdf": "938bd9d3bcef82ca99e4bd8f43841c74a0ff49e2819709fba4df4c65f096aef3",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/flanders/2025-09": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_V_F&monthOffset=15&segment=P&language=F",
+      "pdf": "b89fe195c193c3da007beba65bd9312efff27005c7e69b5266a2a58202a6495f",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-03": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=21&segment=P&language=F",
+      "pdf": "6bf97aba884f33262b09460393f0de378c8dfeb01e9761ab3a6773f60a208683",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-04": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=20&segment=P&language=F",
+      "pdf": "bf8dc5cff8077d8be913bc3400b2959bfd2e8732ae35e2a5718c0be55537f66f",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-05": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=19&segment=P&language=F",
+      "pdf": "96bb1a94b21818cb49fc08b159a09c70cd05e52f8ab03b377b6434643155c09f",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-06": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=18&segment=P&language=F",
+      "pdf": "cd408594c0a9be84ad62dfa7e629bd2ab0b47156e51442380fcc86fa798d6873",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-07": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=17&segment=P&language=F",
+      "pdf": "e24b376668f269d1cee571981de9e4c75312a2dc9bce8885f1065f32bee59452",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-08": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=16&segment=P&language=F",
+      "pdf": "6e1f8700577ffe39ed46d4e2130574310068aecceabbaf527f151cb8f18e946a",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_easy_fixed/wallonia/2025-09": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_P_GREEN_C_F_12_W_F&monthOffset=15&segment=P&language=F",
+      "pdf": "01188fdf08100bc124612faf4ea6d9b44a9339b7f4e79890e98b9806ac36aecf",
+      "via": "archive"
+    }
+  ],
+  "engie/engie_pro_empower_variable/flanders/2025-06": [
+    {
+      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_P_GREEN_C_I_00_V_F&monthOffset=18&segment=P&language=F",
+      "pdf": "a7187b5df967d4b5715e83ba26cba294dfbeb0f9a79bab27cfba8bbc9a06d58e",
       "via": "archive"
     }
   ],
@@ -136,6 +493,20 @@
     {
       "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-062026-Dynamic0106.pdf",
       "pdf": "8e97d54b6116580a837405c4191efe0d138a6865c4d9e758a08edd0076aee7ee",
+      "via": "archive"
+    }
+  ],
+  "octaplus/octaplus_smartvariable/flanders/2025-08": [
+    {
+      "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-08 E OCTA+SMARTVARIABLE RE VL FR.pdf",
+      "pdf": "590a53d26db1301605149b64ad01bb72d4bdb0e5d0bec26b1489418531674819",
+      "via": "archive"
+    }
+  ],
+  "octaplus/octaplus_smartvariable/wallonia/2025-08": [
+    {
+      "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-08 E OCTA+SMARTVARIABLE RE WL FR.pdf",
+      "pdf": "bd8a3611fcb46e0409e73f240d832bbed721de38bc14fcba1ec75f0a0be44456",
       "via": "archive"
     }
   ],

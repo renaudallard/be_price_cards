@@ -21,7 +21,7 @@ month the archive does not hold.
 - [ecopower](coverage/ecopower.md): 2 rows, 2025-01 to 2026-11
 - [elegant](coverage/elegant.md): 3 rows, 2025-11 to 2026-12
 - [eneco](coverage/eneco.md): 10 rows, 2023-12 to 2026-12
-- [energiebe](coverage/energiebe.md): 3 rows, 2025-10 to 2026-12
+- [energiebe](coverage/energiebe.md): 3 rows, 2025-03 to 2026-12
 - [energyknights](coverage/energyknights.md): 8 rows, 2025-01 to 2026-12
 - [energyvision](coverage/energyvision.md): 14 rows, 2025-09 to 2026-12
 - [engie](coverage/engie.md): 53 rows, 2023-12 to 2026-12

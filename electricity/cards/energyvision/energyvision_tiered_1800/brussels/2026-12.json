@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "text": "texts/2026-12/60f350c2309e1ca78f62cacdbf06e08436d0ea2aface8499a3eb7e1254e25b55.txt",
+   "text": "texts/2026-12/794dacd2d96309ed3ea8305fe360dd247b65ca253c8048b67fb8fff58dd0a6e3.txt",
    "url": "https://www.brusol.be/nl/%C3%A9lectricit%C3%A9-et-gaz/schrijf-je-in-voor-goedkope-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "a96aef2e081414144d73cb74e918409d2823f94cf9e3c9a5d7f2f7524fbf1669",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/063b59ccc2dee3f2b74aa13a5c3e56e0d0716a15166a4801cdaead97392286d6.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GS1800V-BXL-nl.pdf",
    "variant": "layout"

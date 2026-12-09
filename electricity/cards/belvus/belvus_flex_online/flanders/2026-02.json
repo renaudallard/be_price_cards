@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-11-11",
  "_sources": [
   {
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "1c0e1c65559e01796788095e3907bae5bd9d7ce2be8ebcb9807ae0efc67c220c",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/9349d76bd6451a1c5df97f11322cf95d8043fa6f3e666d09375ad0b5bd19ff28.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-02/Tariefkaart_FlexOnline_EL.pdf",
    "variant": "plain"
   },
   {
    "pdf": "4851e7257f938ef44621d14c3835fd0314f2d50e3e271a12a3dbe936da4d8879",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/2b8fb4f4c104f9026dd909f9b83055572962bd4253394e3ade60819ea737017d.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-03/Tariefkaart_FlexOnline_EL.pdf",
    "variant": "plain"

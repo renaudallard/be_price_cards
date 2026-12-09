@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
-   "text": "texts/2026-12/b26a696d8d68b29823cfd7bcf881511f44dbd2b66c41aefebf317326af7efd4f.txt",
+   "text": "texts/2026-12/65cd4d18022a5a566fe8d85d670d1f18181aead50577f0fde0670372c353d6a1.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
    "pdf": "b5dec3560fbc2bde634defd13d4707524dcf71eb8b9b30f4f98fc26bcc4e3940",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/af2bbc9d4acafd6628c526006376c5b8de21d2397ae49cbf2da18ac721515c13.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Online0112-Green.pdf",
    "variant": "plain"

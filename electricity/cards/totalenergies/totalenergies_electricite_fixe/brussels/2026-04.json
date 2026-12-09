@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
+ "_schema_version": 100,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "f25a09a5e121cba45decffea1257383eac82efbb448757d71afd742412281f86",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/e1d8b5f04279e0c2fece7f6aa8995df00b565914ed6187155883b7f8ced11a6b.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_4_ELECTRICITE-FIXE_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

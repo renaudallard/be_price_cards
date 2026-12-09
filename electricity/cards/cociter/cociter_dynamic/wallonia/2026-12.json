@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-08T17:11:35.348750+00:00",
+ "_cached_at": "2026-12-08T23:07:16.789395+00:00",
  "_probe_key": null,
- "_schema_version": 99,
- "_seen_on": "2026-12-08",
+ "_schema_version": 100,
+ "_seen_on": "2026-12-09",
  "_sources": [
   {
    "text": "texts/2026-12/2f8ecc5d6a40a7e8c810c01c7df42091c206bd3d08e7b5ceb7903277387d36da.txt",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "a716ec0bd5c1e6c339bd545d8511216f6657c8b4d0f33e093457930e89977996",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=5738d0a9587023d4",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/6a35d0ab8bef9669b14a833e067971e642436e4ea27bf73f61b4cda7441f5c40.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCDyn_SM3_Coop-2612-fr.pdf",
    "variant": "plain"
