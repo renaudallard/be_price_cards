@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-10T21:21:48.735211+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-09",
+ "_seen_on": "2026-12-10",
  "_sources": [
   {
-   "text": "texts/2026-12/8c2541ecab89b5827160ed3b82411f27c8d188c550c68a63558a63178fa82dad.txt",
+   "text": "texts/2026-12/8bbfa5ce907d2560892678ce9109bbbf62f7614ae9ec4e97032289dfccd51dda.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "3acac9a8ff9448f366a524d79b870ffc972013f81a88e35b5e45ab27c1362757",
+   "pdf": "8c743b1c1b35a514c9859087f601302e5f1ee0b7bd271e0d8ea70f3839ac3fc7",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
-   "text": "texts/2026-12/cf6f0ff83dfeaf00c6258e32ea13d1094256c8110c6fd1714d1144c32b036db4.txt",
+   "text": "texts/2026-12/72e0410e4a8a36af435162fd9b08f5ad3fd7123f6a6de4cccb8d3df7dd037efe.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Cosy0112.pdf",
    "variant": "plain"
   }

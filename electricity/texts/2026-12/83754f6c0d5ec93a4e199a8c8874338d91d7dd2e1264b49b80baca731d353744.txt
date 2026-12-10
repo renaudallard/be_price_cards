@@ -1,31 +1,33 @@
  Electricité
  Energie (c€/kWh)
 Electricité 100% verte
-Smart
-Fixed
-(Fixe)
+Cosy
+Flex
+(Variable)
 Injection
-(Fixe)
-Compteur mono-horaire 27.76 5.9
+(Variable)
+Compteur mono-horaire 23.38 4.94
 Compteur
 bi-horaire
-Tarif jour 31.91 5.9
-Tarif nuit 25.03 5.9
-Exclusif nuit 25.03 0
-Redevance fixe (€/an) 110 0
+Tarif jour 27.28 4.94
+Tarif nuit 20.36 4.94
+Exclusif nuit 20.36 0
+Redevance fixe (€/an) 105 0
 Forfait panneaux solaires
 (€/kVA par mois) 9.7 0
 Forfait partage d'énergie
 (€/an) 90,75 0
-- Le produit Smart comprend un service dédié en ligne ou par
-téléphone. Vous recevez vos factures par e-mail uniquement.
-- En souscrivant au produit Smart Fixed, vous bénéficiez d'une
-ristourne (*) de 10.865 c€/kWh (TVA de 6 % incluse) sur le prix
-unitaire de l'énergie consommée mentionné sur cette carte
-tarifaire. Si vous injectez de l'énergie dans le cadre du régime de
-commercialisation contrainte, vous pouvez également bénéficier
-d'un bonus (**) de 0.53 c€/kWh (TVA de 6 % incluse) sur le prix
-unitaire de l'énergie injectée mentionné sur cette carte tarifaire.
+- Le produit Cosy comprend un service dédié en ligne ou par
+téléphone chez Mega.
+- En souscrivant au produit Cosy Flex, vous bénéficiez d'une
+ristourne (*) comprenant un avantage de 6.89 c€/kWh (TVA de 6
+% incluse) sur le prix unitaire de l'énergie consommée mentionné
+sur cette carte tarifaire et d'une réduction fixe (*) de 105 € (TVA de
+6 % incluse). Si vous injectez de l'énergie dans le cadre du régime
+de commercialisation contrainte, vous pouvez également
+bénéficier d'un bonus (**) de 0.53 c€/kWh (TVA de 6 % incluse)
+sur le prix unitaire de l'énergie injectée mentionné sur cette carte
+tarifaire.
 Carte tarifaire
 Client résidentiel - Wallonie
 Votre contrat de fourniture d’électricité 100% verte à durée indéterminée comprend les présentes conditions tarifaires ainsi que
@@ -43,50 +45,59 @@ Taxes et Surcharges
 Coûts énergie verte
 TVA
 Coût de l'énergie, redevance annuelle (1)
-- Les prix d’injection sont exemptés de TVA.
 - Si vous êtes éligible au Tarif Social, vous trouverez plus d'informations sur le montant et le tarif social en tant que tel sur le site web de la CREG.
+- Si le contrat est résilié durant les 6 premiers mois à compter du début de la fourniture en vertu du contrat, une redevance fixe équivalent à 6
+mois de livraison sera intégralement facturée. Si le contrat est résilié après les 6 premiers mois à compter du début de la fourniture au titre du
+contrat, une redevance au prorata du nombre de jours de livraison effective sera facturée.
 - Le forfait panneaux solaires est facturé pour un point de raccordement avec une installation photovoltaïque et sous le régime de la compensation
 (énergie injectée soustraite de l’énergie consommée). Le nombre de kVA correspond à la puissance de votre onduleur, communiquée par votre
 gestionnaire de réseau.
-- La redevance fixe est payée par année de contrat entamée, quelle que soit la durée de la livraison en énergie par Mega (le contrat étant à durée
-indéterminée).
-- Vous bénéficiez des tarifs Smart à condition que vous respectiez les conditions de service de ce produit telles que mentionnées sur cette carte
-tarifaire. Si une ou plusieurs de ces conditions ne sont pas respectées, Mega se réserve le droit de facturer les tarifs ci-dessous à partir du premier jour
-du mois suivant le non-respect des conditions du produit : Les tarifs Cosy dans le cas où vous choisissez de recevoir vos factures par courrier. Les tarifs
-Cosy sont consultables sur le site via le lien suivant : https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy0112-Fixed.pdf. Si Mega
-décide de vous facturer les tarifs Cosy, vous en serez averti(e) préalablement.
 - Le forfait partage d’énergie est un coût annuel par point d’accès faisant l’objet d'un partage d’énergie. Celui-ci est facturé au prorata du nombre de
 jours pendant lesquels le partage de l’énergie est actif sur ce point d’accès quelle que soit la durée de votre contrat. Il est soumis à 21% de TVA.
-- Tarif d'injection : dans le cas où vous avez souscrit au tarif fixe pour votre consommation, le prix de rachat de votre énergie injectée sur le réseau sera
-fixé également pour une durée d'un an.
 - Si vous optez pour la structure tarifaire incitative à trois niveaux (éco / medium / pic) mise en place par le gestionnaire de réseau à partir du 1er
 janvier 2026 et qu’aucun prix d’énergie spécifique n’est prévu dans votre contrat pour ces tranches horaires, vos consommations seront facturées
 comme suit : 
 - plages “medium” et “pic”: tarif bi-horaire heures pleines ; 
 - plage “éco” : tarif bi-horaire heures creuses. 
 Cette option est réservée aux clients Basse Tension(<= 56 kVA) équipés d’un compteur digital communicant activé.
+- Les prix affichés dans le tableau ci-dessus et utilisés pour réaliser une simulation tarifaire sont calculés sur base d’une prévision des prix de l’énergie
+pour une livraison les 12 prochains mois. Les derniers prix constatés et utilisés pour le calcul de votre facture de régularisation pour le mois de
+novembre 2026 (basés sur les dernières valeurs connues des paramètres de la formule tarifaire de ce produit) sont les suivants (c€/kWh) : Compteur
+mono-horaire : 31.52; Jour : 37.02; Nuit : 27.25; Exclusif nuit : 27.25 ; Injection : 16.38. Pour plus de renseignements sur la mise à jour de nos tarifs variables:
+https://www.mega.be/fr/energie/indexation-de-nos-produits-variables.
+- Selon le type de compteur, la formule tarifaire est la suivante (HTVA); Compteur mono-horaire : Epex * 1,1095 + 3,35 c€/kWh; Compteur bi-horaire
+heures pleines : Epex * 1,3275 + 3,35 c€/kWh; Compteur bi-horaire heures creuses : Epex * 0,94 + 3,35 c€/kWh; Compteur exclusif nuit : Epex * 0,94 +
+3,35 c€/kWh. Cette formule tarifaire est garantie 1 an pour votre contrat à durée indéterminée.
 Si vous disposez d'un compteur bihoraire, votre consommation de jour et de nuit est comptabilisée différemment selon l'heure de la journée et de la
 nuit : Heures pleines (tarif jour) : 7h–11h & 17h–22h ; Heures creuses (tarif nuit) : 11h–17h & 22h–7h. Cet horaire est applicable tous les jours sans
 distinction (jours ouvrables, weekend et jours fériés).
-(**) Le bonus est accordé, durant la première année du contrat, dès la première facture d'acompte, à tout client qui choisit le produit Smart Fixed.
-(*) Cette ristourne est accordée, durant la première année du contrat, dès la première facture d'acompte, à tout client qui choisit le produit Smart Fixed.
-La ristourne est calculée sur la base de la consommation indiquée lors de la souscription et est ajustée, si nécessaire, en fonction de la consommation
-réelle du client.
-- Le prix de l'électricité fixe, est fixe pour la durée du prix garanti selon vos conditions contractuelles. Ce prix est garanti pour une durée d'un an.
-Coût énergie verte (2)
-Cotisation Verte (c€/kWh) Certificat vert
-Wallonie 3.266
-(1) Ces prix sont d’application pour les contrats de fourniture d’électricité de clients résidentiels dont la consommation annuelle est inférieure à < 100
+(*) Cette ristourne est accordée dès la première facture d'acompte durant la première année du contrat à tout client qui choisit le produit Cosy Flex. La
+ristourne est calculée sur la base de la consommation indiquée lors de la souscription et est ajustée, si nécessaire, en fonction de la consommation
+réelle du client. La réduction fixe est octroyée au prorata des jours de fourniture d'énergie.
+(**) Le bonus est accordé, durant la première année du contrat, dès la première facture d'acompte, à tout client qui choisit le produit Cosy Flex.
+Le prix de l’électricité variable est indexé mensuellement selon la formule tarifaire. Il est basé sur la moyenne des valeurs quart-horaires Day-Ahead
+EPEX SPOT Belgium, pondérée par le RLP (publié par Synergrid), sur le mois de fourniture. Source : EPEX SPOT Belgium – Day-Ahead (QH). Si certaines
+données QH ne sont pas encore disponibles à la date de calcul, la facture est établie sur base des données disponibles et régularisée
+automatiquement dès réception des données manquantes.
+- Tarif d’injection : pour un contrat variable, le prix de rachat de votre énergie injectée est indexé mensuellement selon la formule tarifaire. Il est basé
+sur la moyenne des valeurs quart-horaires Day-Ahead EPEX SPOT Belgium, pondérée par le SPP (publié par Synergrid), sur le mois de fourniture, et
+déterminé selon la formule suivante (HTVA) : Epex SPP * 0,80 – 2 c€/kWh. Cette formule tarifaire est garantie 1 an pour votre contrat à durée
+indéterminée. Source : EPEX SPOT Belgium – Day-Ahead (QH). En cas d’indisponibilité partielle des données QH, la facture est établie provisoirement
+sur base des données disponibles et régularisée dès réception des données manquantes.
 Sources d'énergie pour :
 votre produit :  100% verte
 la région wallonne (telles qu’approuvées par la CWaPE) : 89,5% verte
 et 10,5% grise
-Prix du mois 12/2026 - TVA 6% incluse - Publié le 04-12-2026
+Prix du mois 12/2026 - TVA 6% incluse - Publié le 10-12-2026
 1/3
 Power Online SA | Rue Natalis, 2 - 4020 Liège | TVA BE0535.615.192 | IBAN BE96 3631 2058 6905 | info@mega.be | 04 268
 20 00
 www.mega.be
  
+Coût énergie verte (2)
+Cotisation Verte (c€/kWh) Certificat vert
+Wallonie 3.266
+(1) Ces prix sont d’application pour les contrats de fourniture d’électricité de clients résidentiels dont la consommation annuelle est inférieure à < 100
 MWh. Les prix affichés sont d’application pour les compteurs avec relevé annuel ou mensuel et avec un raccordement basse tension en dessous de
 56 kVA . Ils sont valables pour tout contrat signé en 12/2026.
 (2) Le coût énergie verte et le coût cogénération (pour la Flandre) sont calculés de la manière suivante: Q x Pc. Q correspond au pourcentage
@@ -169,7 +180,7 @@ Pour plus de renseignements sur l’ensemble de nos produits actifs, rendez-vous
 https://www.mega.be/fr/energie/cartes-tarifaires. Pour vérifier la compétitivité de nos tarifs, rendez-vous sur le
 comparateur régional de votre région (https://www.compacwape.be) et sur le comparateur fédéral
 (https://www.creg.be/fr/cregscan)
-Prix du mois 12/2026 - TVA 6% incluse - Publié le 04-12-2026
+Prix du mois 12/2026 - TVA 6% incluse - Publié le 10-12-2026
 3/3
 Power Online SA | Rue Natalis, 2 - 4020 Liège | TVA BE0535.615.192 | IBAN BE96 3631 2058 6905 | info@mega.be | 04 268
 20 00

@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-10T21:21:48.735211+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-09",
+ "_seen_on": "2026-12-10",
  "_sources": [
   {
-   "text": "texts/2026-12/8c2541ecab89b5827160ed3b82411f27c8d188c550c68a63558a63178fa82dad.txt",
+   "text": "texts/2026-12/8bbfa5ce907d2560892678ce9109bbbf62f7614ae9ec4e97032289dfccd51dda.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "048a49fae3091fad8aa41701709fc57d12888b5956c5073873dd62e82331a3d7",
+   "pdf": "922230e1aceae6adca842313f8d9537d26f9dc63c8b4895877576d35c90a1357",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
-   "text": "texts/2026-12/798fcfe126e55fac21201f1721ac40222f8271b16875e4991b4e4132d17479c5.txt",
+   "text": "texts/2026-12/fc5607073ab8d478f0bdd805d71d694da5d0a9514582c6416ade2c81509d7cf5.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart0512-Fixed.pdf",
    "variant": "plain"
   }
