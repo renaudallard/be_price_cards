@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-10T21:21:48.735211+00:00",
+ "_cached_at": "2026-12-11T22:25:07.498940+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-10",
+ "_seen_on": "2026-12-11",
  "_sources": [
   {
-   "text": "texts/2026-12/8bbfa5ce907d2560892678ce9109bbbf62f7614ae9ec4e97032289dfccd51dda.txt",
+   "text": "texts/2026-12/4bfaa59846c901abb3461c6e5909fbf71fab66ec1010a4e2329e258c6b42124c.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "df99e2d01cb02cacbde968959ad95cf66d3461c6a4bdbf6c46ce55f5aca998a2",
+   "pdf": "b917b7d9df2eb557aabfaa014218178c8c13805b502bdf0b3fdd0dadf2a6ebd4",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/30860b43fadcf7b8c3a680a1cb4f53e274c31953eb7a1ee78bbf493e894b5fda.txt",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy0112.pdf",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy1112.pdf",
    "variant": "plain"
   }
  ],
@@ -100,7 +100,7 @@
  },
  "network_year": null,
  "publication_label": "décembre 2026",
- "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy0112.pdf",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy1112.pdf",
  "supplier": "mega",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

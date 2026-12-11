@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-11T22:25:07.498940+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-09",
+ "_seen_on": "2026-12-11",
  "_sources": [
   {
-   "text": "texts/2026-12/4447e379f2b71b43e324ee5cc39c92ad56650faad4b9074110e88edc4f149fe2.txt",
+   "text": "texts/2026-12/5afa16231d85c608e9c949ec5408333783717f52f6ae7b8e2120d4cfe1322625.txt",
    "url": "https://www.cociter.be/electricite/cartes-tarifaires/",
    "variant": "text"
   },
@@ -13,7 +13,7 @@
    "pdf": "0b66b927fe0fba289bfee883babcd4d0e095e0381c154674707389583b8ba8bf",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/5fd1e1a4f1585ba0ec5368bc37dde8143fb13f85cc405392e5e0d33f17c5db98.txt",
-   "url": "https://www.cociter.be/wp-content/uploads/RCVaI_YMR_Coop-2612-fr.pdf",
+   "url": "https://www.cociter.be/wp-content/uploads/RCVaI_SM3_Coop-2612-fr.pdf",
    "variant": "plain"
   }
  ],
@@ -145,7 +145,7 @@
  },
  "network_year": null,
  "publication_label": "2026-12",
- "source_url": "https://www.cociter.be/wp-content/uploads/RCVaI_YMR_Coop-2612-fr.pdf",
+ "source_url": "https://www.cociter.be/wp-content/uploads/RCVaI_SM3_Coop-2612-fr.pdf",
  "supplier": "cociter",
  "supplier_prosumer_eur_per_kva_year": 37.1,
  "taxes": {

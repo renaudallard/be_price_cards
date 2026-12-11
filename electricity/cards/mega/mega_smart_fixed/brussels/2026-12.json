@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-10T21:21:48.735211+00:00",
+ "_cached_at": "2026-12-11T22:25:07.498940+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-10",
+ "_seen_on": "2026-12-11",
  "_sources": [
   {
-   "text": "texts/2026-12/8bbfa5ce907d2560892678ce9109bbbf62f7614ae9ec4e97032289dfccd51dda.txt",
+   "text": "texts/2026-12/4bfaa59846c901abb3461c6e5909fbf71fab66ec1010a4e2329e258c6b42124c.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "715b05df7d0456cb41a58eb70a561af122bf65985511bb539bf6fa7233e7d010",
+   "pdf": "efbaba34000d88fc8b6c70e68739a9f31346c8a23a9dee4cd41e2e5280542a46",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/d103e8fb68f21c73ade45fd837849d2505fb2a9df057c8f621e068825896df3c.txt",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart0512-Fixed.pdf",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart1112-Fixed.pdf",
    "variant": "plain"
   }
  ],
@@ -81,7 +81,7 @@
  },
  "network_year": null,
  "publication_label": "décembre 2026",
- "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart0512-Fixed.pdf",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart1112-Fixed.pdf",
  "supplier": "mega",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {
