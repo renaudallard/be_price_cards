@@ -1,16 +1,16 @@
 {
- "_seen_on": "2026-12-10",
+ "_seen_on": "2026-12-11",
  "_sources": [
   {
-   "text": "texts/2026-12/3d8ffc3fa31193f653ea8bceb83a5b59c97150d5d3f04a7ed215f2b2d58ca591.txt",
+   "text": "texts/2026-12/e4c75aa4160a72a31a010147d43d363373c4e9baa4af003e53995c3eb3a3cb3e.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "71cc011990d905ca84618d72445133f804a5bd03dc23570368d8b47f30c7603d",
+   "pdf": "58d98cb2759ecf30697c160eb092a2619cc99d86765bd70b042bb96193fabc6e",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
-   "text": "texts/2026-12/184ca9bf972ae9bb4ac24d8372605c4c17d0afbeed5782df3220a6540236dda3.txt",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart0512-Fixed.pdf",
+   "text": "texts/2026-12/f5d96b93e7222804b10e2749dc926c81f27e23049aabc85602265c127e1f3d49.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart1112-Fixed.pdf",
    "variant": "plain"
   }
  ],
@@ -61,7 +61,7 @@
  },
  "publication_label": "2026-12",
  "schema": 3,
- "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart0512-Fixed.pdf",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart1112-Fixed.pdf",
  "supplier": "mega",
  "taxes": {
   "card_vat_rate": 0.06,

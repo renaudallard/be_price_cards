@@ -1,16 +1,16 @@
 {
- "_seen_on": "2026-12-10",
+ "_seen_on": "2026-12-11",
  "_sources": [
   {
-   "text": "texts/2026-12/3d8ffc3fa31193f653ea8bceb83a5b59c97150d5d3f04a7ed215f2b2d58ca591.txt",
+   "text": "texts/2026-12/e4c75aa4160a72a31a010147d43d363373c4e9baa4af003e53995c3eb3a3cb3e.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
-   "pdf": "532eac59af1a3732553020e65100e940c91b0f9d61a3cad985a763d56e4902df",
+   "pdf": "deceac747a7dfd6e3bd689909f377fb2a1411106a9846cbb2a85564e0c6e3cb8",
    "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=adfcba74d0e72c39",
-   "text": "texts/2026-12/a952f406666929a61424b5bac2392be75e35e67172ac715fe76c4bad2cc90810.txt",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy0112.pdf",
+   "text": "texts/2026-12/0d7a5226796bb7b9b43846fd10d77f61bc5ebdbd5efd1b5262cfc44bf2552b67.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy1112.pdf",
    "variant": "plain"
   }
  ],
@@ -176,7 +176,7 @@
  },
  "publication_label": "2026-12",
  "schema": 3,
- "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy0112.pdf",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy1112.pdf",
  "supplier": "mega",
  "taxes": {
   "card_vat_rate": 0.06,

@@ -1465,8 +1465,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="76f1b76c" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="76f1b76c">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="ae79c39c" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="ae79c39c">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1479,8 +1479,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="76f1b76c1" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="76f1b76c1">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="ae79c39c1" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="ae79c39c1">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1497,12 +1497,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="76f1b76c" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="76f1b76c" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="ae79c39c" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="ae79c39c" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='76f1b76c' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='ae79c39c' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1510,8 +1510,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="76f1b76c2" type="checkbox" />
-								<label class="cbx rounded-xs flex gap-1" for="76f1b76c2">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="ae79c39c2" type="checkbox" />
+								<label class="cbx rounded-xs flex gap-1" for="ae79c39c2">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1673,8 +1673,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0dcb74c" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="d0dcb74c">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0d7f104" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="d0d7f104">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1687,8 +1687,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0dcb74c1" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="d0dcb74c1">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0d7f1041" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="d0d7f1041">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1705,12 +1705,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="d0dcb74c" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="d0dcb74c" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="d0d7f104" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="d0d7f104" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='d0dcb74c' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='d0d7f104' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1718,8 +1718,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0dcb74c2" type="checkbox" checked />
-								<label class="cbx rounded-xs flex gap-1" for="d0dcb74c2">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="d0d7f1042" type="checkbox" checked />
+								<label class="cbx rounded-xs flex gap-1" for="d0d7f1042">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1878,8 +1878,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 	<label class="block italic" for="">Type d’énergie</label>
 	<div class="flex flex-col sm:flex-row gap-2 sm:gap-5 mb-2">
 		<div class="flex-1 relative">
-			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="41c11e08" type="checkbox" checked />
-			<label class="cbx border-2 border-grey bg-greyLight  p-4 pr-0 rounded-xs flex" for="41c11e08">
+			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="168f0ae1" type="checkbox" checked />
+			<label class="cbx border-2 border-grey bg-greyLight  p-4 pr-0 rounded-xs flex" for="168f0ae1">
 				<span class="min-w-[22px] ml-[-27px] bg-white outline outline-2 outline-white outline-offset-0">
 					<svg width="18px" height="15px" viewbox="0 0 12 10">
 						<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1890,8 +1890,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			</label>
 		</div>
 		<div class="flex-1 relative">
-			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="41c11e081" type="checkbox" />
-			<label class="cbx border-2 border-grey bg-greyLight p-4 pr-0 rounded-xs flex" for="41c11e081">
+			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="168f0ae11" type="checkbox" />
+			<label class="cbx border-2 border-grey bg-greyLight p-4 pr-0 rounded-xs flex" for="168f0ae11">
 				<span class="min-w-[22px] ml-[-27px] bg-white outline outline-2 outline-white outline-offset-0">
 					<svg width="18px" height="15px" viewbox="0 0 12 10">
 						<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1927,8 +1927,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="9f153e5b" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="9f153e5b">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="69818dd3" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="69818dd3">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1941,8 +1941,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="9f153e5b1" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="9f153e5b1">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="69818dd31" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="69818dd31">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1959,12 +1959,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="9f153e5b" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="9f153e5b" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="69818dd3" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="69818dd3" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='9f153e5b' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='69818dd3' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1972,8 +1972,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="9f153e5b2" type="checkbox" />
-								<label class="cbx rounded-xs flex gap-1" for="9f153e5b2">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="69818dd32" type="checkbox" />
+								<label class="cbx rounded-xs flex gap-1" for="69818dd32">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -2249,12 +2249,12 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                 <form data-check='form' action="" method="post">
                     <label class="block h4 mb-4" for="contact-zipCode">
                         Code postal                    </label>
-                    <input data-zipCode="9d0deb73" data-check='zipCode' data-input-card="tarifCard" class="h-11 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
-                    <div data-zipcodelist="9d0deb73" class="input rounded-xs px-0 hidden max-w-[400px]">
+                    <input data-zipCode="65f0b722" data-check='zipCode' data-input-card="tarifCard" class="h-11 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
+                    <div data-zipcodelist="65f0b722" class="input rounded-xs px-0 hidden max-w-[400px]">
                         <ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
                         </ul>
                     </div>
-                    <p data-zipcode-badnumber='9d0deb73' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+                    <p data-zipcode-badnumber='65f0b722' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
                     <div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
                         <img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
                         <div>
@@ -2345,7 +2345,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2353,7 +2353,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2361,7 +2361,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2379,7 +2379,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -2387,7 +2387,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -2395,7 +2395,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart0512-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -2423,7 +2423,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                                     <!-- Rajout de la ligne avantages avec la réduction annuelle 
                                     exception pour modal Smart Fixed   -->
                                     <button data-modal-trigger="20-cond" class="rounded py-2 px-4 bg-pink text-white font-bold modal-trigger">
-                                        En moyenne 777 € de réduction                                    </button>
+                                        En moyenne 943 € de réduction                                    </button>
                                                             </div>
                             <div class="content">
                                 <p>Accompagnement en ligne ou par téléphone, facturation par e‑mail ou par courrier : avec le contrat variable Cosy Flex, c'est vous qui décidez !</p>                            </div>
@@ -2444,7 +2444,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2452,7 +2452,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2460,7 +2460,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
@@ -2478,7 +2478,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -2486,7 +2486,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -2494,7 +2494,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
             <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
-            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Cosy0112.pdf" target="_blank" class="link text-base font-medium m-0">
+            <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
     </h3>
@@ -3347,12 +3347,12 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
             <div>
                 Avec <span class="font-bold">Smart Fixed</span>, vous profitez de :
 <ul class="checkList pl-0 mt-4">
-<li><span class="font-bold">10.865 c€/kWh TVAC (6%) </span>sur votre consommation d’électricité ;</li>
-<li><span class="font-bold">3.498 c€/kWh TVAC (6%)</span>sur votre consommation de gaz ;</li>
+<li><span class="font-bold">13.886 c€/kWh TVAC (6%) </span>sur votre consommation d’électricité ;</li>
+<li><span class="font-bold">4.24  c€/kWh TVAC (6%)</span>sur votre consommation de gaz ;</li>
 </ul>
 <p>
 <br/>
-Offre valable du 05/12/2026 au 31/12/2026. La réduction correspond à une ristourne non conditionnelle d’environ 25% appliquée directement sur le prix unitaire de l’énergie (c€/kWh, TVA de 6 % comprise, hors redevance fixe, coûts de réseau, taxes, cotisations, prélèvements et autres surcharges).
+Offre valable du 11/12/2026 au 31/12/2026. La réduction correspond à une ristourne non conditionnelle d’environ 25% appliquée directement sur le prix unitaire de l’énergie (c€/kWh, TVA de 6 % comprise, hors redevance fixe, coûts de réseau, taxes, cotisations, prélèvements et autres surcharges).
             </div>
         </article>
     </div>
@@ -3387,17 +3387,17 @@ Offre valable du 05/12/2026 au 31/12/2026. La réduction correspond à une risto
 
 <ul class="checkList">
 <li>
-<span class="font-bold">  6,89 c€/kWh TVAC (6%)</span> sur votre consommation d’électricité
+<span class="font-bold"> 7.42 c€/kWh TVAC (6%)</span> sur votre consommation d’électricité
 </li>
 <li>
-<span class="font-bold">2,12 c€/kWh TVAC (6%)</span> sur votre consommation de gaz
+<span class="font-bold">3.18  c€/kWh TVAC (6%)</span> sur votre consommation de gaz
 </li>
-<li><span class="font-bold">105 € TVAC (6%)</span> de réduction fixe</li>
-<li><span class="font-bold">105 € TVAC (6%)</span> de réduction fixe</li>
+<li><span class="font-bold">96.46 € TVAC (6%)</span> de réduction fixe sur l'électricité</li>
+<li><span class="font-bold">83.74 € TVAC (6%)</span> de réduction fixe sur le gaz</li>
 </ul>
 <p>Ces ristournes sont accordées directement sur le prix unitaire de l’énergie (c€/kWh, TVA de 6 % comprise, hors redevance fixe, coûts de réseau, taxes, cotisations, prélèvements et autres surcharges) à tout client qui choisit ce produit, dès la première facture d'acompte et pendant la première année du contrat. 
 <br />
-Offre valable du 01/12/2026 au 31/12/2026. La réduction moyenne de 777 € correspond aux ristournes appliquées calculées pour une consommation moyenne de 3000 kWh mono-horaire, 17000 kWh gaz pour le code postal 4020 le 01/12/26.
+Offre valable du 11/12/2026 au 31/12/2026. La réduction moyenne de 943 € correspond aux ristournes appliquées calculées pour une consommation moyenne de 3000 kWh mono-horaire, 17000 kWh gaz pour le code postal 4020 le 11/12/26.
             </div>
         </article>
     </div>
@@ -3659,12 +3659,12 @@ Offre valable du 01/12/2026 au 31/12/2026. La réduction moyenne de 315€ corre
 		<span class="h-[1px] w-full bg-grey block mb-4"></span>
 		<div>
                         <form data-check='form' action="" method="post">
-                <input data-zipCode="443d1aad" data-check='zipCode' data-input-card="tarifCard" data-modal-close="postcode_modal" class="h-8 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
-                <div data-zipcodelist="443d1aad" class="input rounded-xs px-0 hidden max-w-[400px]">
+                <input data-zipCode="6d5e4c39" data-check='zipCode' data-input-card="tarifCard" data-modal-close="postcode_modal" class="h-8 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
+                <div data-zipcodelist="6d5e4c39" class="input rounded-xs px-0 hidden max-w-[400px]">
                     <ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
                     </ul>
                 </div>
-                <p data-zipcode-badnumber='443d1aad' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+                <p data-zipcode-badnumber='6d5e4c39' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
                 <div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
                     <img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
                     <div>
