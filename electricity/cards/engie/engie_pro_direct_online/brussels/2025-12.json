@@ -1,0 +1,152 @@
+{
+ "_cached_at": "2026-12-12T21:02:57.218771+00:00",
+ "_probe_key": null,
+ "_schema_version": 101,
+ "_seen_on": "2026-12-12",
+ "_sources": [
+  {
+   "pdf": "d6fb441b853483957df1b1fb3abc2d900e5c8d5e994190792b2cc19a3e1cd3d5",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/e269c0f9eac5b0b85f328f06a0dad9e4014bd68bf9b0c8a447d0c126fed1782b.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_P_GREY_C_I_12_B_F&monthOffset=11&segment=P&language=F",
+   "variant": "plain"
+  },
+  {
+   "pdf": "9bf3b55a97de064a3229420d43cc286b8be2d4c7a8be884ba7b86887a73480fa",
+   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "text": "texts/2026-12/dd3ae05616dad57abade73b3b7e0e2dab9ce54b95f66bd064a94fb39e6aa6002.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_P_GREY_C_I_12_B_F&monthOffset=12&segment=P&language=F",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "engie_pro_direct_online",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "sibelga": {
+   "brussels_osp_by_tier": {
+    "gt56": 160.44,
+    "le13": 24.72,
+    "le18": 36.96,
+    "le1_44": 0.0,
+    "le36": 49.32,
+    "le56": 98.76,
+    "le6": 12.36,
+    "le9_6": 19.8
+   },
+   "brussels_power_term_above_13kva": 95.61,
+   "capacity_eur_per_kw_year": null,
+   "data_management_per_year": 54.19,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.0666,
+   "distribution_medium": null,
+   "distribution_offpeak": 0.0666,
+   "distribution_peak": 0.08869999999999999,
+   "distribution_pic": null,
+   "distribution_single": 0.08869999999999999,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0212
+  }
+ },
+ "energy": {
+  "ceiling_exclusive_night": null,
+  "ceiling_offpeak": null,
+  "ceiling_peak": null,
+  "ceiling_single": null,
+  "current": 0.12013595,
+  "exclusive_night": 0.10221595,
+  "formula": null,
+  "formula_base": 0.017972,
+  "formula_base_exclusive_night": 0.017122,
+  "formula_base_offpeak": 0.017122,
+  "formula_base_peak": 0.018312,
+  "formula_factor": 1.197,
+  "formula_factor_exclusive_night": 0.997,
+  "formula_factor_offpeak": 0.997,
+  "formula_factor_peak": 1.2570000000000001,
+  "impact_eco": null,
+  "impact_medium": null,
+  "impact_pic": null,
+  "index_realised": 0.08535,
+  "month_indexed": true,
+  "offpeak": 0.10221595,
+  "peak": 0.12559695,
+  "rlp_blend": "distinct",
+  "rlp_indexed": false,
+  "yearly_fixed_fee": 30.0,
+  "yearly_fixed_fee_exclusive_night": null
+ },
+ "energy_kind": "variable",
+ "green_option_eur_per_kwh": 0.01,
+ "injection": {
+  "base": -0.003,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.0284088,
+  "factor": 0.368,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": false,
+  "floor_at_zero": false,
+  "formula": "-0.3000 + (0.0368 x EPEXDAM)",
+  "index_realised": 0.08535,
+  "minimum": null,
+  "month_indexed": true,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": false,
+  "transition": null,
+  "vat_applies": true
+ },
+ "network_year": null,
+ "publication_label": "Décembre 2025",
+ "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_P_GREY_C_I_12_B_F&monthOffset=12&segment=P&language=F",
+ "supplier": "engie",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.02595,
+  "energy_contribution": 0.0019261,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.01421,
+  "federal_excise_bands": [
+   [
+    20000.0,
+    0.01421
+   ],
+   [
+    50000.0,
+    0.01209
+   ],
+   [
+    1000000.0,
+    0.01139
+   ]
+  ],
+  "flanders_renewables": 0.0,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.21,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2025-12-31",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": null,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "pro_rata",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_signing_month": null
+}

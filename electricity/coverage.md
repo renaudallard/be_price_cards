@@ -24,7 +24,7 @@ month the archive does not hold.
 - [energiebe](coverage/energiebe.md): 3 rows, 2023-12 to 2026-12
 - [energyknights](coverage/energyknights.md): 8 rows, 2025-01 to 2026-12
 - [energyvision](coverage/energyvision.md): 14 rows, 2025-09 to 2026-12
-- [engie](coverage/engie.md): 53 rows, 2023-12 to 2026-12
+- [engie](coverage/engie.md): 56 rows, 2023-12 to 2026-12
 - [frank](coverage/frank.md): 12 rows, 2025-01 to 2026-12
 - [luminus](coverage/luminus.md): 20 rows, 2023-12 to 2026-12
 - [mega](coverage/mega.md): 61 rows, 2023-12 to 2026-12
