@@ -26,7 +26,7 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/69/d6da4ef/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "01062d242b31dfbd8cc8805bef50d550fa10764co1828304670",
+                csrf_token: "86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376",
                 debug: "",
             };
         </script>
@@ -492,7 +492,7 @@ ondersteuning </p><p><br></p><p><i><strong>=&gt; Laat je energie voor jou verdi
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="01062d242b31dfbd8cc8805bef50d550fa10764co1828304670"/>
+                <input type="hidden" name="csrf_token" value="86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -514,7 +514,7 @@ ondersteuning </p><p><br></p><p><i><strong>=&gt; Laat je energie voor jou verdi
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="01062d242b31dfbd8cc8805bef50d550fa10764co1828304670"/>
+                <input type="hidden" name="csrf_token" value="86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
