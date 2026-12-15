@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "bb9a594b7afb89d6bdbb8ae752955ea9b9bc16295f1dc7617d481d0543e47088",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/709841c55044e746661423b55e35a4caa8a45eb81e415e7ffabba2d07eee76ff.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_8_MYESSENTIAL_ELECTRICITY_BXL_FR.pdf",
    "variant": "layout"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "7b69996c3db583b388e16cae5105c8c30ebd921f96695a5d76d22d540a94ec11",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/e24f67b6141e35a4c96795473bdfba1b6d5167c3ef606f9aa50e2b23ab9ace9c.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_5_PRODRIVE_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

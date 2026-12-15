@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-12",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "ad16344e735347515bca7b71dfd382b623dcc9f351e1d09e94c40d9792bfc4b6",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/ab9deb9b36a0324da393fd1ec5111964aa6cca54d511c60e09bd4daf289bd8b6.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-042026-Online0104-Fixed.pdf",
    "variant": "plain"

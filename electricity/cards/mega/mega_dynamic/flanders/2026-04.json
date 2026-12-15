@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-12",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "8504673572358c6fbcaa9cfe98c74ab350ec5187eaaa0c16c0a40ebc54f15d32",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/e3e69d9f103f395ffb0aae8a26db6d81745aea7a4a9454489bb40492f2e3edfb.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-042026-Dynamic0104.pdf",
    "variant": "plain"

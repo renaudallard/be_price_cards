@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-04",
@@ -96,7 +96,7 @@
   },
   {
    "pdf": "8d854172f4c16d7b2e86c36a8671efb13f6944fe8135381adf828b4e1907e283",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/d0069b8247d1d7b34be3011056cdbc25573597d807b58977aed304678a0a9417.txt",
    "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/2026-10/Tariefkaart%20WW-VV-HH-2610.pdf",
    "variant": "layout:min480"

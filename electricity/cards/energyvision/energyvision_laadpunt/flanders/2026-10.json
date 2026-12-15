@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-10-29",
  "_sources": [
   {
    "pdf": "75e5ed507ff81de38c6bb22135b12b927ada5e6cee4f2a316bf9d60ddec8937e",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/9c38ae2436a68b7b4500cfa6b3cf53f7010e7e759fec2f3baa723e2efb244f0a.txt",
    "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-1026-GSLP-nl.pdf",
    "variant": "layout"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "9a42673f9c37c93197c614f971f8f2e84080e168727a0c48a53d14958ea596f9",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/6ffa4c663985d568241c85be818635599d2d17fe9287f450d20f3db1697cd8d4.txt",
    "url": "https://www.dotsenergy.be/api/tariefkaarten/dots-dynamic",
    "variant": "aligned:1.0"

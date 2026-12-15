@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "b3763dcf1452b020ae3baf58aaf8e576ed154b674fee27418f70b2f7e3c936ac",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/14d9a1e8d1057c976b858f135d1503d795f616b7e31b40a7c2d5927496544c71.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_el_fr_202603.pdf",
    "variant": "layout"
   },
   {
    "pdf": "55d743c62d6f19f429b6738c99f24d755c701e840285dd050a5bf2aed1fd1f38",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/378464450d064db935cab33f4697dcd36e4f12d4a981a12891cb7fa9694129fd.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_el_fr_202603_2.pdf",
    "variant": "layout"

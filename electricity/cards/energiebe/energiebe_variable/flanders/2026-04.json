@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-12",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "445476aa23ca427599b6cc992df067213f2c8ddf1e7c5dfb97c924abebb7393c",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/8a6b08f646fead8f4e965ddc2e117a29f432178f24754d50d67ea346525582e2.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/April_Tariefkaart_Energie_be_Variabel_EL_Res_9adddb875b.pdf",
    "variant": "layout"

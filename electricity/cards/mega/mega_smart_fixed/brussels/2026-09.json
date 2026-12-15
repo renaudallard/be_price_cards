@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-28",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "9b4c95410d37b7f07ac404f61d1d88281ee2f7301e41c2fc023d7d61f24b5131",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/735d13206794c525a9fc7901164b5ac8eeeb69bdda634f368d80107e2e192f1f.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-092026-Smart0809-Fixed.pdf",
    "variant": "plain"

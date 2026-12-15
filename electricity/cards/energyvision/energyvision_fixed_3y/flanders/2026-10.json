@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "efd74f20dade8597b4ee7eaff1244d72ac9915c59f0e6797cafdd6d65bca94ad",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/1054ba81f36c766e1af4f8dcbe3dbd7b55d65f056c50f2ab7bd2a08546adb0c2.txt",
    "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-1026-GS3JV-nl.pdf",
    "variant": "layout"

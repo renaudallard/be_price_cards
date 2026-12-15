@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-29",
  "_sources": [
   {
    "pdf": "f3943727545004d859d6ee3fe6cd58522472d795c7658470ea262b2ca3989416",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/56a52a2c0a93f86676ae5ae1fdf07de4bd6c32c9ba3b3b78425eca41d522bdef.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/fix_res_el_fr_202511.pdf",
    "variant": "layout"

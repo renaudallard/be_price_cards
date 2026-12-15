@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "1b250306c0d57641f7b95f7f1dcaf7e3e5c2f3a2dc13bb7de4189b1342f10e7e",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/334f3bc811a1f6cd0cd4729a0badbff91c91032376a363ebe15246e8621513bb.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_6_MYDRIVE_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

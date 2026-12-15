@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-04",
@@ -96,7 +96,7 @@
   },
   {
    "pdf": "da61bb5a668a28fbca88d02de5f57cf0eaabdcbd93974a9d8d225e317fb89168",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/4890b75a8bf2ca8a6143768b8cba64c3111a1d6271f518d08b68d558fd4faa01.txt",
    "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/2026-09/Tariefkaart%20WW-DY-HH-2609.pdf",
    "variant": "layout:min480"

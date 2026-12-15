@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-09",
+ "_seen_on": "2026-12-15",
  "_sources": [
   {
    "pdf": "74450fec5e6864cf15b9bb8139fbd4b849c96bf36d9db55bccb9e69b3257b50e",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/273d46cd69551415a03fa4e3f7eacbff3e2c6102a6d3bc3d919ccd6948ce9a81.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOBOOSTFIX_RE_WL_FR.pdf",
    "variant": "aligned:1.0"

@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-12",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "d000829ba9fafc811045311c61742b954dcb2f9fb04f1d381d6d3b0165b2f221",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/958173491b408bc6b8c2b57d6f17349790850e855948e5fcc3c638c5e1833bca.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-072026-Offpeak-Bi-Var.pdf",
    "variant": "plain"
   },
   {
    "pdf": "8da3f54e15a372980b94b1d7ac1770581f0e63a04f0e0d7d6a60d0b55253abd9",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/cfce8ff85f6f06a1854fdc055e64bd7b953095178c264f3bfb75ba0616e7dbcc.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-082026-Offpeak-Bi-Var.pdf",
    "variant": "plain"

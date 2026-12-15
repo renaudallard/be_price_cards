@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-10-20",
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "8a82e29369d9516d571a7938a436be2da60cbe9a7daf03a0ba4e6a2a1a28f1f4",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/daf594e0ee46c1b90caaf83e049c90b95d18084ab51545bd23040d3d52ae9ce9.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2024-03 E OCTA+FIXED RE WL FR.pdf",
    "variant": "aligned"
   },
   {
    "pdf": "8a82e29369d9516d571a7938a436be2da60cbe9a7daf03a0ba4e6a2a1a28f1f4",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/9e5ba6ab034a91e0503b284bf931434e6fd304b32aef77e6d02454ecab9c9b51.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2024-03 E OCTA+FIXED RE WL FR.pdf",
    "variant": "plain"

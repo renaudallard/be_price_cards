@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "bbfec121ba75ba0b448c996fc70a5525b15bdee767f512152d16b84e7876832c",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/11b0e4bbe95dc74f8319f161d113c6729df524a9910d2f15abe5ce87a94795cf.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_3_ELECTRICITE-VARIABLE_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

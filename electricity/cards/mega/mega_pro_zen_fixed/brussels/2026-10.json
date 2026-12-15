@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-10-29",
  "_sources": [
   {
    "pdf": "a56c6a3daba9ccb72525c57fac87e6953e02ae3a77c8c50fca678250527915c7",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/5f38a8b7991515389882bda738f59541858963dac9d6769ca025e4bee65d4c5b.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-102026-Zen0110-Fix.pdf",
    "variant": "plain"

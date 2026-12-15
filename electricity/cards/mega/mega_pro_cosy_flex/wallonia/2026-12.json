@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-10T21:21:48.735211+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-10",
+ "_seen_on": "2026-12-15",
  "_sources": [
   {
    "pdf": "dd63521d3199a3bf6b752a4ab51bf36f3b73c8c08688018591c063e220219f41",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/1c02b74b5dbe9ed767e2259a49d999961191caf05aef43192f0f815d9130e415.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-Cosy0112.pdf",
    "variant": "plain"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "e30cb694ea2be6bd576acac0f424d2e8234d9bdbb24939fda9776279327bf9ed",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/6ab6108f615ba58204fa563f7c01152a4cb9187c4f7bd396599da5a51d87d059.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_7_PROESSENTIAL_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
    "pdf": "eb62d9dc57bed3cb2564780e849f724242ff86288cddd6e205ddd9d8fdbc99e9",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-10/1be9e71c4fe946f8821615aa4935e56bbcf849400cf8793f3f021a410a115dfb.txt",
    "url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_pro_el_fr_202509.pdf",
    "variant": "layout"

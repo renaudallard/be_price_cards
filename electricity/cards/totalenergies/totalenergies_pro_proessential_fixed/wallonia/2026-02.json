@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "e9b8a8197aacef5b794ff67a3f72fc81cc1e38436d0719f0da4cee9d620407d6",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/b08c098b6f769216f013f55ce6e4f4bca00a61fcec425784d52ccc805592ab30.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_2_PROESSENTIAL-FIXED_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"

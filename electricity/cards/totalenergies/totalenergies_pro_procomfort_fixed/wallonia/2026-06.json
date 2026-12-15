@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "1d353739c371a48411d2efb2819113da2200a818c926b3a7cb11bb4d392db4f2",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/e290c034bcf7f4b520321ae5be7fb404166078f85ae7dfbfcdd3852d5759f3d9.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_6_PROCOMFORT-FIXED_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "42ab30d0f92801666df57adc37c9c57ed9448b8ba9d5ccccad74374f281283a7",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/129ccde32bab4d2016ad83c470911687e353ee15a5c5482a95e91d69720ee840.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_6_PROCOMFORT-FIXED_ELECTRICITY_WAL_NL.pdf",
    "variant": "layout"

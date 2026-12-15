@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "8026e435ca5c6615e6108071f4782c6a2507a5d769dffa06b43eaf09f5bb2cac",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-09/02c58d3afd4d6d3bd22455e42bc847acc7e9a39b0841a38d9ceaa1836d45f7dc.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-062026-Cosy0106-Fixed.pdf",
    "variant": "plain"

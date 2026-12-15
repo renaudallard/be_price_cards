@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "1c4ccd32a142c2e0b62e51eeb8b18589c1f1b85b6346fb6fe4c45fa5bd5eadbf",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/b177090a5d446208f31359a6e9baf6b7b2e8a5aeee9056286b92eb8df357066d.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_4_PROCOMFORT_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

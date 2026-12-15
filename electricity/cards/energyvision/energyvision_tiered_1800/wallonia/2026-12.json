@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-09",
+ "_seen_on": "2026-12-15",
  "_sources": [
   {
    "pdf": "b1b82254f96f9e50d583bb7731c9d39e078677d79c0e63dd1668813554cfb7f7",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/f9d1b526f5314c9c5a90ca012bcdec0d97e34b0977d3b466e8dcb89289e8bd43.txt",
    "url": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS1800V-WAL-fr.pdf",
    "variant": "layout"

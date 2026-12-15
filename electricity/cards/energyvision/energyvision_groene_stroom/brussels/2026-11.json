@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-09T09:28:58.985217+00:00",
+ "_cached_at": "2026-12-14T23:26:33.709936+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-11-29",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "3652579d568949d1a25975e15fcd6ef731b50599f7eb0fa6e10c1916c39e5bc4",
-   "readers": "pypdf==7.3.1 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-11/b69a0c478e716defdb4367f4e0fef22d9ac1ee642a9b58baaba01597570d6a90.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-10/EV-1126-GRS-BXL-nl.pdf",
    "variant": "layout"
