@@ -31,5 +31,5 @@ there is no JSON to link; a blank cell is a month the archive does not hold.
 - [smappee_smiles](coverage/smappee_smiles.md): 1 row, 2024-10 to 2026-12
 - [social](coverage/social.md): 3 rows, 2023-12 to 2026-12
 - [sparki](coverage/sparki.md): 6 rows, 2026-04 to 2026-12
-- [totalenergies](coverage/totalenergies.md): 19 rows, 2025-10 to 2026-12
+- [totalenergies](coverage/totalenergies.md): 25 rows, 2025-10 to 2026-12
 - [trevion](coverage/trevion.md): 1 row, 2024-08 to 2026-12
