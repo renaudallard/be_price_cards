@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-14T23:26:33.709936+00:00",
+ "_cached_at": "2026-12-16T16:19:54.957698+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-16",
  "_sources": [
   {
    "text": "texts/2026-12/9a6781bc985a5b24eb7377bb9aef2e24fda3d9a681078a5d7685c62b4f11c932.txt",
@@ -17,7 +17,7 @@
    "variant": "plain"
   },
   {
-   "pdf": "001d3538ead78f2ef4432373c531167919be083cb9f597b7401f1d1165a50cf4",
+   "pdf": "11e55900a0fea3d17de59ce3347da0247f13124465e864e83857bbf63ca864bb",
    "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
    "text": "texts/2026-12/35f0d5455abe46f65744c304cafc3bc544f23b7cfa2f506e0402599cf5bbace3.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p24000000MuG4AAK&date=2026-12&region=Wallonia&inline=true",
