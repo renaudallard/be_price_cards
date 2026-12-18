@@ -459,8 +459,8 @@
                 <tr><th class="center" style="text-align: center;"><h3>Algemene voorwaarden</h3></th></tr>
                 <tr>
                     <td>
-                            <a href="/media/gq1jjtws/ebem_algemene-voorwaarden_2026.pdf">November 2023</a><br />
                             <a href="/media/eywgk3eq/ebem_algemene-voorwaarden_2026.pdf">Juli 2026</a><br />
+                            <a href="/media/gq1jjtws/ebem_algemene-voorwaarden_2026.pdf">November 2023</a><br />
                             <a href="/media/fipdr3jm/ebem_algemene-voorwaarden_07-2023_v3.pdf">Juli 2023</a><br />
                             <a href="/media/qofjlp1k/ebem_algemene-voorwaarden_01012023.pdf">Januari 2023</a><br />
                     </td>
@@ -494,7 +494,7 @@
 					function resetNewsSubscribe(obj) { if (obj.value == "") { obj.value = "Geef hier uw emailadres in"; } }
                     function submitNewsSubscribe() {
                         var mail = $("#txtMailNewsSubscribe").val();
-						var check = "8e333589c3922c14cd5ce158562da87ef11ac2e7";
+						var check = "30b5fd248d2438f65d33d47a428e892d23a4a4e7";
 						window.location.href = "https://mijn.ebem.be/Subscribe.aspx?mail=" + mail + "&check=" + encodeURIComponent(check);
                     }
                             </script>

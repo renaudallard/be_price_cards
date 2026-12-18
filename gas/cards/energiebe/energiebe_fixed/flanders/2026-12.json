@@ -1,23 +1,23 @@
 {
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
-   "text": "texts/2026-12/38770dbb94ef1fd551a4378c678075fb427fbff7e63e1291d260ee9c743b4f83.txt",
+   "text": "texts/2026-12/9f244ee41023dc3af0fd7189de31f37b031c556339a001e2d6acfffec5e6369f.txt",
    "url": "https://www.energie.be/api/v1/data/contracts",
    "variant": "text"
   },
   {
    "pdf": "b18466962744650b1d0ef1e643ffaf5d77e9e36f557e6a72dab51da62ca0a43d",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/f13fbb281d3b84b9fc3512157a1ed18df4f7780364178a3248b309c0ae0ed57e.txt",
-   "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",
+   "url": "https://energie.blob.core.windows.net/cms/assets/gas_fixed_residential_24f1c74b24_25af161f74.pdf",
    "variant": "layout"
   },
   {
    "pdf": "b18466962744650b1d0ef1e643ffaf5d77e9e36f557e6a72dab51da62ca0a43d",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/94dc9fa5b7f143065b362ae91e0f52f5801100eaef07c33d517abe27b3a13ada.txt",
-   "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",
+   "url": "https://energie.blob.core.windows.net/cms/assets/gas_fixed_residential_24f1c74b24_25af161f74.pdf",
    "variant": "plain"
   }
  ],
@@ -144,7 +144,7 @@
  },
  "publication_label": "2026-12",
  "schema": 3,
- "source_url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",
+ "source_url": "https://energie.blob.core.windows.net/cms/assets/gas_fixed_residential_24f1c74b24_25af161f74.pdf",
  "supplier": "energiebe",
  "taxes": {
   "card_vat_rate": null,

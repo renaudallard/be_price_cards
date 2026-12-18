@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
-   "text": "texts/2026-12/637d59e801c0600dcf7a6be739c471da0f0dbd042da0eba339adc4d293c1b19c.txt",
+   "text": "texts/2026-12/77d96d257fd1311374ffb84181a146b29c3b6bccc01209a2723e4c7787637d96.txt",
    "url": "https://www.hoa.energy/products",
    "variant": "text"
   },
   {
    "pdf": "2ded43c3b38df258907fadddbf8da4df14af466d2b5a0003111d61da6a919a9e",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/f443198024bea8d3435017780b025d634851075a006c9799686f5f60093d78f1.txt",
    "url": "https://www.hoa.energy/web/content/xx.product.group.tariff.card/2027/file",
    "variant": "plain"

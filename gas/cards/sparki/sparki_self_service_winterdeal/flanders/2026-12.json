@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-08",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
-   "text": "texts/2026-12/4ba26e404f4ed27982551603f263039449fc6b9734c1f5b03b817c660d5cf3f4.txt",
+   "text": "texts/2026-12/301aa33772d31672587b461640b30783a924d8e1378e2a2a2fdca8ec6850ff1b.txt",
    "url": "https://sparki.be/elektriciteit-gas/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "31eeda75ccbb099ca6761165c298f3cd0b13e12126c78333c7400e76a6c75762",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/1ac73f0c71a01b14517f3f0aad0b1d74c1ec03e602882a28db3d64b3941d7ef8.txt",
    "url": "https://sparki.be/wp-content/uploads/2026/12/Sparki_Tariefkaart_december_Particulier_SelfServiceWinterdeal_Gas_NL.pdf",
    "variant": "layout"

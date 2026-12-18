@@ -3,7 +3,7 @@
  "_sources": [
   {
    "pdf": "c7a209c67c9dd2938a3dd9017c19c7326a6ef587b853ede8c11da04f6783ad68",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/24456d3583d24084196877bff21f4e92bae9957ba9c6e630d93de40b3a7f8424.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_W_F&monthOffset=28&segment=R&language=F",
    "variant": "plain"

@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
-   "text": "texts/2026-12/8d2ea8eb947e7381a88d957bf3f3b63347f0cb0b6824faddb21f65a030021c18.txt",
+   "text": "texts/2026-12/b3530807aa5efb8513a6938969313acfcc6b37ae59d9bd5cbf2a2a1f2f677899.txt",
    "url": "https://www.prijspuntenenergie.be/products",
    "variant": "text"
   },
   {
    "pdf": "5446714417ffb3771b52087de7564dcbb5df915e17366950e4764ef1b1a381c0",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/f57e98609616dad106943457667481e94196844f1f924c96dc7a7d8d18d6b4f0.txt",
    "url": "https://www.prijspuntenenergie.be/web/content/xx.product.group.tariff.card/2055/file",
    "variant": "plain"

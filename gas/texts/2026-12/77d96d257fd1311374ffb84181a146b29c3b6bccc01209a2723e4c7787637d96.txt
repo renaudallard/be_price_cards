@@ -23,15 +23,15 @@
         <title>Onze producten | HOA Energy</title>
         <link type="image/x-icon" rel="shortcut icon" href="/web/image/website/69/favicon?unique=22f558a"/>
         <link rel="preload" href="/web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="/web/assets/69/d6da4ef/web.assets_frontend.min.css"/>
+        <link type="text/css" rel="stylesheet" href="/web/assets/69/ad37764/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376",
+                csrf_token: "d6307b9707b8ff8bde9d2f26e019551e10d42627o1829130115",
                 debug: "",
             };
         </script>
         <script type="text/javascript">
-            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 69}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 69}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "4d4954408d0c8bde42c1b35bb5b3456382d1c10c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
             if (!/(^|;\s)tz=/.test(document.cookie)) {
                 const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
                 document.cookie = `tz=${userTZ}; path=/`;
@@ -43,8 +43,8 @@
                     window.klaroDefault.domainPath = '/';
                     window.klaroDefault.domain = 'hoa.energy';
             </script>
-        <script type="text/javascript" defer="defer" src="/web/assets/69/c07e4da/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" defer="defer" data-src="/web/assets/69/421b589/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="/web/assets/69/e9187e4/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" data-src="/web/assets/69/dca1769/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
         
         
     </head>
@@ -276,13 +276,13 @@
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2018/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_VOLT_EL</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2019/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_NOVA_NG</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2018/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_VOLT_EL</span>
                                         </a>
             
                                 </div>
@@ -492,7 +492,7 @@ ondersteuning </p><p><br></p><p><i><strong>=&gt; Laat je energie voor jou verdi
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376"/>
+                <input type="hidden" name="csrf_token" value="d6307b9707b8ff8bde9d2f26e019551e10d42627o1829130115"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -514,7 +514,7 @@ ondersteuning </p><p><br></p><p><i><strong>=&gt; Laat je energie voor jou verdi
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="86699987cfcf3c901aa08bac7c3ca9bd474d2155o1828827376"/>
+                <input type="hidden" name="csrf_token" value="d6307b9707b8ff8bde9d2f26e019551e10d42627o1829130115"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>

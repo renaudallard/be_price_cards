@@ -23,15 +23,15 @@
         <title>Evident energie - Elektriciteit &amp; gas</title>
         <link type="image/x-icon" rel="shortcut icon" href="/web/image/website/43/favicon?unique=8f5f248"/>
         <link rel="preload" href="/web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="/web/assets/43/f4a22ad/web.assets_frontend.min.css"/>
+        <link type="text/css" rel="stylesheet" href="/web/assets/43/e624090/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "3c0d92591e51b53151824949f96205df52e9b952o1828827380",
+                csrf_token: "f72605bac2386b65ad633e84f7e0866bf70a178co1829130119",
                 debug: "",
             };
         </script>
         <script type="text/javascript">
-            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 43}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 43}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "4d4954408d0c8bde42c1b35bb5b3456382d1c10c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
             if (!/(^|;\s)tz=/.test(document.cookie)) {
                 const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
                 document.cookie = `tz=${userTZ}; path=/`;
@@ -43,8 +43,8 @@
                     window.klaroDefault.domainPath = '/';
                     window.klaroDefault.domain = 'evidentenergie.be';
             </script>
-        <script type="text/javascript" defer="defer" src="/web/assets/43/c07e4da/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" defer="defer" data-src="/web/assets/43/421b589/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="/web/assets/43/e9187e4/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" data-src="/web/assets/43/dca1769/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
         
         
     </head>
@@ -288,7 +288,7 @@ Top klantenservice
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="3c0d92591e51b53151824949f96205df52e9b952o1828827380"/>
+                <input type="hidden" name="csrf_token" value="f72605bac2386b65ad633e84f7e0866bf70a178co1829130119"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -310,7 +310,7 @@ Top klantenservice
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="3c0d92591e51b53151824949f96205df52e9b952o1828827380"/>
+                <input type="hidden" name="csrf_token" value="f72605bac2386b65ad633e84f7e0866bf70a178co1829130119"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
@@ -417,7 +417,7 @@ Top klantenservice
                             <p class="mb-2">
                                 <strong>evident energie</strong>
                             </p>
-                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c4adaaa2ab84a1b2ada0a1aab0a1aaa1b6a3ada1eaa6a1">[email&#160;protected]</a>
+                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="147d7a727b5471627d70717a60717a7166737d713a7671">[email&#160;protected]</a>
                                 <br/>
                             </p>
                         </div></div>

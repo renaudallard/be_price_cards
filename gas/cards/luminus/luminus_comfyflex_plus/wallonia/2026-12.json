@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
    "pdf": "a930d3245b1968f56286ef2b3fc308bdc70aa16ebe97cc886b6316853e74a5d7",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=54bc4e928afc7d7a",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
    "text": "texts/2026-12/270306abe0506ba5586ad0e8fccc712e14e88d50429cccdfc349ac069a3f63b1.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex-plus&energyType=gas&language=fr&tabValue=Wallonia",
    "variant": "plain"

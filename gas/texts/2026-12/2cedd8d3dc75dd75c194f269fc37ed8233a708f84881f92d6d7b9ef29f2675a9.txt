@@ -23,15 +23,15 @@
         <title>Onze producten | Power2You</title>
         <link type="image/x-icon" rel="shortcut icon" href="/web/image/website/4/favicon?unique=6e83875"/>
         <link rel="preload" href="/web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="/web/assets/4/acd4b5b/web.assets_frontend.min.css"/>
+        <link type="text/css" rel="stylesheet" href="/web/assets/4/01fe5b5/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "6cd706f5c9ec3fab72d24cfde59b81dfbccf12e1o1828827382",
+                csrf_token: "eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120",
                 debug: "",
             };
         </script>
         <script type="text/javascript">
-            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 4}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "b91e99597c9583f657428ee32fd5fb69959f439c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
+            odoo.__session_info__ = {"is_admin": false, "is_system": false, "is_public": true, "is_website_user": true, "user_id": false, "is_frontend": true, "profile_session": null, "profile_collectors": null, "profile_params": null, "show_effect": true, "currencies": {"125": {"symbol": "\u20ac", "position": "after", "digits": [69, 2]}, "1": {"symbol": "$", "position": "before", "digits": [69, 2]}}, "bundle_params": {"lang": "nl_BE", "website_id": 4}, "websocket_worker_version": "17.0-3", "translationURL": "/website/translations", "cache_hashes": {"translations": "4d4954408d0c8bde42c1b35bb5b3456382d1c10c"}, "geoip_country_code": "US", "geoip_phone_code": 1, "lang_url_code": "nl_BE"};
             if (!/(^|;\s)tz=/.test(document.cookie)) {
                 const userTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
                 document.cookie = `tz=${userTZ}; path=/`;
@@ -43,8 +43,8 @@
                     window.klaroDefault.domainPath = '/';
                     window.klaroDefault.domain = 'power2you.be';
             </script>
-        <script type="text/javascript" defer="defer" src="/web/assets/4/c07e4da/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" defer="defer" data-src="/web/assets/4/421b589/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="/web/assets/4/e9187e4/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" data-src="/web/assets/4/dca1769/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
         
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GM59HV7XBG"></script>
@@ -257,13 +257,13 @@ Geniet meteen van prijsdalingen
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2063/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_Variabel_Gas</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2062/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_Dynamic_EL</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2063/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_Variabel_Gas</span>
                                         </a>
             
                                 </div>
@@ -299,13 +299,13 @@ Geniet meteen van prijsdalingen
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2064/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_Flow_EL</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2065/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_Flex_Gas</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2064/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_Flow_EL</span>
                                         </a>
             
                                 </div>
@@ -334,13 +334,13 @@ Geniet meteen van prijsdalingen
                                 </div>
                                 <div class="xx_ratecard_footer 
             ">
-                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2067/file" class="xx-tariff-card-link">
-                                            <span class="fa fa-chevron-right"></span>
-                                            <span>Tariefkaart_Variabel_Gas</span>
-                                        </a>
                                         <a target="new" href="/web/content/xx.product.group.tariff.card/2066/file" class="xx-tariff-card-link">
                                             <span class="fa fa-chevron-right"></span>
                                             <span>Tariefkaart_Variabel_EL</span>
+                                        </a>
+                                        <a target="new" href="/web/content/xx.product.group.tariff.card/2067/file" class="xx-tariff-card-link">
+                                            <span class="fa fa-chevron-right"></span>
+                                            <span>Tariefkaart_Variabel_Gas</span>
                                         </a>
             
                                 </div>
@@ -384,7 +384,7 @@ Geniet meteen van prijsdalingen
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="6cd706f5c9ec3fab72d24cfde59b81dfbccf12e1o1828827382"/>
+                <input type="hidden" name="csrf_token" value="eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -406,7 +406,7 @@ Geniet meteen van prijsdalingen
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="6cd706f5c9ec3fab72d24cfde59b81dfbccf12e1o1828827382"/>
+                <input type="hidden" name="csrf_token" value="eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
