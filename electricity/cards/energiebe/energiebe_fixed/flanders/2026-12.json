@@ -1,27 +1,34 @@
 {
- "_cached_at": "2026-12-14T23:26:33.709936+00:00",
+ "_cached_at": "2026-12-18T11:38:18.324029+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-15",
+ "_seen_on": "2026-12-18",
  "_sources": [
   {
-   "text": "texts/2026-12/38770dbb94ef1fd551a4378c678075fb427fbff7e63e1291d260ee9c743b4f83.txt",
+   "text": "texts/2026-12/9f244ee41023dc3af0fd7189de31f37b031c556339a001e2d6acfffec5e6369f.txt",
    "url": "https://www.energie.be/api/v1/data/contracts",
    "variant": "text"
   },
   {
-   "pdf": "02bac6deb6267b6972a7fcb42f650df409e94c3bfea3a27c26547521ac6047b4",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
-   "text": "texts/2026-12/90baa383cd39f54f09f6a5d4a8eb6e72d10dab8a18a803f9f95a39c97d25bbf7.txt",
-   "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_ELEK_pdf_f716a0f366.pdf",
+   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/3064978abd7c8a0a108456c0e1046461cb40ba53360b26f33489c739fe905230.txt",
+   "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
    "variant": "layout"
   },
   {
-   "pdf": "02bac6deb6267b6972a7fcb42f650df409e94c3bfea3a27c26547521ac6047b4",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
-   "text": "texts/2026-12/fdca35a7d0ccadc25adbdcc2c03032f5b96a12f1e12cc78fd56a175185eb21f9.txt",
-   "url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_ELEK_pdf_f716a0f366.pdf",
+   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/b69bdc50d3b67ca923c590967498bc6d44ac8f0ddb9fa8d02316ab43defebbf1.txt",
+   "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
    "variant": "plain"
+  },
+  {
+   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/a0fe4711f4d10da84dedbaa1a2d88c4f8ac78e1e79964a71d5ef8a169c852f86.txt",
+   "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
+   "variant": "words"
   }
  ],
  "_via": "live",
@@ -191,7 +198,7 @@
  },
  "network_year": null,
  "publication_label": "december 2026",
- "source_url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_ELEK_pdf_f716a0f366.pdf",
+ "source_url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
  "supplier": "energiebe",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

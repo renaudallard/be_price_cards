@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-14T23:26:33.709936+00:00",
+ "_cached_at": "2026-12-18T11:38:18.324029+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-12",
  "_sources": [
   {
    "pdf": "0147a40ae204bb09854c774d08f601e13a9769a8e248d0d0135014e6e913a019",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/c4d74904ad1fa303c15b3704647daffc7cfb3380e3eee54abf39200df72cf1b2.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_P_GREY_C_I_12_W_F&monthOffset=3&segment=P&language=F",
    "variant": "plain"
   },
   {
    "pdf": "9845cb2e0fcb5bb5b33f138b213e2773ff93637526992b207d8bcf35081e97b2",
-   "readers": "pypdf==7.4.0 pdfplumber==0.11.9 render=bc8420d603b6683e",
+   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/61cb8437c1f9b184f799fcb95d858e30baf922d54809ee51eca7052df943a688.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_P_GREY_C_I_12_W_F&monthOffset=4&segment=P&language=F",
    "variant": "plain"
