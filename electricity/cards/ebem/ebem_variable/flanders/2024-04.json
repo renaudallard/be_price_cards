@@ -1,5 +1,5 @@
 {
- "_cached_at": "2026-12-18T11:38:18.324029+00:00",
+ "_cached_at": "2026-12-19T11:00:27.226615+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-09",
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "2d3692b818db86057a97efa8ac32a84f4ba88a7699d2a5b67dfce830dfb1061b",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/9f9b039196a9f4ccf8d3a9d71e0a8bb176f02ff95d397040fe8a022b89caa2c8.txt",
    "url": "https://www.ebem.be/media/3gkmp4ze/ebem_tariefkaart-elek-05-2024_web.pdf",
    "variant": "layout"
   },
   {
    "pdf": "b441b23676ddbb81b4503bee952a549489ae80eb498df7bd524524cc577b2a6b",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/29b047f8b9f46af7ffd1723ddbea308d0538234881aea8f611f0e6f0aa6d1380.txt",
    "url": "https://www.ebem.be/media/xqxpjhcw/ebem_tariefkaart-elek-04-2024_web.pdf",
    "variant": "layout"

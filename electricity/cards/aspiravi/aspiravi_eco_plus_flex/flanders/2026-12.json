@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-18T11:38:18.324029+00:00",
+ "_cached_at": "2026-12-19T11:00:27.226615+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-19",
  "_sources": [
   {
    "text": "texts/2026-12/8318cf8f05c2c0682fe2f36a293eb86982f905427e8a9dbf2e8d9f1faa6209fc.txt",
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "65384f3b89c03c32a941dcc0ad90a2497f015fc6020b1d3ab0759793c8c8776a",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/8b32ad22595c4ecca60fdfccf0307147816aad86c9d9287f180e8e178f825fab.txt",
    "url": "https://aspiravi-energy.be/wp-content/uploads/2026/12/900027_Eco_Plus_flex_huishoudelijk-formule-2026-12.pdf",
    "variant": "plain"

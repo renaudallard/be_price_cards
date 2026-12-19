@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-18T11:38:18.324029+00:00",
+ "_cached_at": "2026-12-19T11:00:27.226615+00:00",
  "_probe_key": null,
  "_schema_version": 101,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "365c0e6826b9c6a167d952264ba8c50b95e76d63092c72c59ba7d14eb098580b",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
    "text": "texts/2026-12/0ac1c08d1a1ce03bd7c5aef98154c95589b87eeccd4552c9e3d69c33851de7fb.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-102026-Offpeak-Bi0110-Fix.pdf",
    "variant": "plain"

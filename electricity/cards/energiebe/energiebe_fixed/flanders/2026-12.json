@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-18T11:38:18.324029+00:00",
+ "_cached_at": "2026-12-19T11:00:27.226615+00:00",
  "_probe_key": null,
  "_schema_version": 101,
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-19",
  "_sources": [
   {
    "text": "texts/2026-12/9f244ee41023dc3af0fd7189de31f37b031c556339a001e2d6acfffec5e6369f.txt",
@@ -10,23 +10,23 @@
    "variant": "text"
   },
   {
-   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
-   "text": "texts/2026-12/3064978abd7c8a0a108456c0e1046461cb40ba53360b26f33489c739fe905230.txt",
+   "pdf": "04b40de83c9ed4e51ce8289bb164fb8d1d347cf4a045e608f088bf5840160f2e",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/ffc55222153a8713be764fa40f0b12f66e8058c4e4c5b41d26ec0f5113db1230.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
    "variant": "layout"
   },
   {
-   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
-   "text": "texts/2026-12/b69bdc50d3b67ca923c590967498bc6d44ac8f0ddb9fa8d02316ab43defebbf1.txt",
+   "pdf": "04b40de83c9ed4e51ce8289bb164fb8d1d347cf4a045e608f088bf5840160f2e",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/8ddde5426e45ad82f2dbe6a1011f7c5d765a7e8cb350825454484551cad2bd72.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
    "variant": "plain"
   },
   {
-   "pdf": "ed7148916501a567a6d2da0ebaeb2c282312388be32f0eba7b5c5cf5e94caea3",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
-   "text": "texts/2026-12/a0fe4711f4d10da84dedbaa1a2d88c4f8ac78e1e79964a71d5ef8a169c852f86.txt",
+   "pdf": "04b40de83c9ed4e51ce8289bb164fb8d1d347cf4a045e608f088bf5840160f2e",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/1b9a34cd60f2dcd121f5c3c48da8225367f8745254d51cc35eb28a036fe3a93b.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_fixed_residential_9935f46e17_482b8e3a93.pdf",
    "variant": "words"
   }
