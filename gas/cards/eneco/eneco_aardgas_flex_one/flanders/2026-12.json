@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-19",
  "_sources": [
   {
-   "text": "texts/2026-12/71965434639e3926781ae1bc21ea5138eb3697d9ded105167b139d1e500ef338.txt",
+   "text": "texts/2026-12/25d22971392b1e1a4bf3cc410869acacefaffa70268927d71c1edb61624dbb20.txt",
    "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "f11440ca12d06890e10e60ce77e976b895376bd4cead9efa30687709e0d012b3",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
    "text": "texts/2026-12/7b4a81d442eb548fa56b362f4bb8f0916f943c186557ac4daaebc08a5af44c6c.txt",
    "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012612_NL_ENECO_GAS_FLEX_ONE.pdf",
    "variant": "plain"

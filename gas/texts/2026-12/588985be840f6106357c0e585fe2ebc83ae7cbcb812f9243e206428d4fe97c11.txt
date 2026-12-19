@@ -26,7 +26,7 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/4/01fe5b5/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120",
+                csrf_token: "6750bd81c9da0cfd335f3a25db735afe98f9a847o1829214849",
                 debug: "",
             };
         </script>
@@ -384,7 +384,7 @@ Geniet meteen van prijsdalingen
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120"/>
+                <input type="hidden" name="csrf_token" value="6750bd81c9da0cfd335f3a25db735afe98f9a847o1829214849"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -406,7 +406,7 @@ Geniet meteen van prijsdalingen
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="eed17d3f0d7d07ebb4845a081ef468697a33e066o1829130120"/>
+                <input type="hidden" name="csrf_token" value="6750bd81c9da0cfd335f3a25db735afe98f9a847o1829214849"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>

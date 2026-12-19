@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-19",
  "_sources": [
   {
    "pdf": "8f7982e8ad94145354bdc204c0b49ff37e54b52560dd1a2b50729ac71d101cce",
-   "readers": "pypdf==7.4.1 pdfplumber==0.11.9 render=40624b0db975174e",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
    "text": "texts/2026-12/51f07d6ef5dfae206afb2d6e2e5575bec005e39325b728c767d5797d5ad640ad.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT-SMART-FIXED_GAS_WAL_FR.pdf",
    "variant": "layout"
