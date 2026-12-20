@@ -1,0 +1,312 @@
+{
+ "_cached_at": "2026-12-20T11:09:22.350281+00:00",
+ "_probe_key": null,
+ "_schema_version": 101,
+ "_seen_on": "2026-12-20",
+ "_sources": [
+  {
+   "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
+   "url": "https://www.fluvius.be/nl/factuur-en-tarieven/netkosten/netkosten-afname-elektriciteit",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/6c8725a78632d8ea6b0c5855ee8a6745c9e48eb3b85d70ea726164778afc1ea5.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-antwerpen-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/703f305782caf4a669f188626525030e1e5ece901d55a4e2ca93f79ed262c544.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-halle-vilvoorde-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/13acf1a915b1170c37692a216b85f3b7915a66a633ddd80e20e9689a8ef786dc.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-imewo-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/5f6fae0e8b89c80e06646e7b76c7091b908903508bf14dcf0301f1edce2cbc2a.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-kempen-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/2b8bf1fe9348829d4fcfcf7f3fcf3ca177b025016d782b94a382b42821da9c93.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-limburg-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/5647ac326a7b6e1f4a61af378adb5df85427353f9e2c0a907b477728ff8eb54f.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-midden-vlaanderen-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/5d29114bd878ee772f032f8fb4a16faf52def044607c3fdd2984b76989345b05.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-west-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/4ae6f2221352eb36dbdfb4a7403afeb1f9990cc4b91448aa53bf311e3a5b9f16.txt",
+   "url": "https://www.fluvius.be/nl/publicatie/distributienettarieven-elektriciteit-afname-fluvius-zenne-dijle-01012027-31122027",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/a87db6575b10baf4d2ce3b1d59294653fc39c6ecf758ee85ff39869a6378b1a5.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-antwerpen-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/2c8a32158357c66d1f3ddabf1cb002946ff9dc155561aa16c1f124d2a58283c4.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-halle-vilvoorde-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/ab9b42d9296f3be55cda4531d82a33fe95e183de3445edae57b03c11c6efd981.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-imewo-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/8d02d9bbf1386b924ccfb0be39d621bfff66bfdb9221c3455e43b96610dcdc86.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-kempen-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/73aa14112cae0e3e368c287688596d9d9c9ec214ed0017d6ec83f90323a50807.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-limburg-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/b4522533836b2d596e90056703ff24cc3aed7d1c054eb378355104060eec239a.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-midden-vlaanderen-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/85a807da2833e2f8fcd893a4f586d3635def9b12fc5c4d1c9ebf5c55ea447bf1.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-west-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/9067033efd13c327037b28cd747fcd91b1e42512bb81169c84d5a6f0c71e426a.txt",
+   "url": "https://www.fluvius.be/sites/fluvius/files/2026-12/distributienettarieven-elektriciteit-afname-fluvius-zenne-dijle-01012027-31122027.xlsx",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2026-12/3ff2b6506098a876910bd2d89952baab3105b0e7c5a8eb6fcb3e4d6dce690b22.txt",
+   "url": "https://www.wasewind.be/tariefkaarten-2027-incl.-btw-vol-dynamisch-energiedelen",
+   "variant": "text"
+  },
+  {
+   "pdf": "253eb22396f0059217ca75bc4642ced49f0bdce566c3f91e80093f431f693b89",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/4da3882b79978f47648f7f6a1d41a97e303283885d15f89d28f08f4a51e13024.txt",
+   "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaart%20WW-DYE-HH-I-2701.pdf",
+   "variant": "layout:min480"
+  },
+  {
+   "pdf": "b549d63438229fad7bcd67c3b2ffaa84900d01b81bf924bed639cfb6c8e2c06a",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "text": "texts/2026-12/f9a41ec69ac308c25a3c951dd117e5059c8fa14abbfe5b591cd1903092769565.txt",
+   "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202027/Tariefkaart%20WW-DYE-HH-A-2701.pdf",
+   "variant": "layout:min480"
+  }
+ ],
+ "_via": "live",
+ "contract": "wasewind_vol_dynamisch_energiedelen",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "fluvius_antwerpen": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 57.09691908,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.054007000000000006,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.056804552,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_halle_vilvoorde": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 63.356634070000005,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.056333488,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.059001508,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_imewo": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 61.015548068,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.055963018,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.058760146000000006,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_intergem": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 59.021938864000006,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.057182442,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.060115674,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_iveka": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 64.919191094,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.064870728,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.068515538,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_limburg": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 57.458759408000006,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.059381624,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.062454564,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_west": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 66.201221874,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.068402648,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.072153458,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  },
+  "fluvius_zenne_dijle": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 62.391093002000005,
+   "data_management_per_year": 19.588800000000003,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.05903564,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.062037454,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0
+  }
+ },
+ "energy": {
+  "base": 0.0215,
+  "factor": 1.06,
+  "quarter_hourly": true,
+  "yearly_fixed_fee": 185.0
+ },
+ "energy_kind": "dynamic",
+ "green_option_eur_per_kwh": null,
+ "injection": {
+  "base": -0.015,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": null,
+  "factor": 1.0,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": false,
+  "floor_at_zero": false,
+  "formula": "Alle meetmomenten 0,1 x Belpex kwartier - 1,5",
+  "minimum": null,
+  "month_indexed": false,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": false,
+  "transition": null,
+  "vat_applies": false
+ },
+ "network_year": null,
+ "publication_label": "januari 2027",
+ "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202027/Tariefkaart%20WW-DYE-HH-A-2701.pdf",
+ "supplier": "wasewind",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.0,
+  "card_vat_rate": 0.06,
+  "energy_contribution": 0.0,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.0,
+  "federal_excise_bands": null,
+  "federal_levies_unread": true,
+  "flanders_renewables": 0.0,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "renewables_in_energy": true,
+  "vat_rate": 0.0,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2027-01-31",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": null,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "pro_rata",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_signing_month": null
+}
