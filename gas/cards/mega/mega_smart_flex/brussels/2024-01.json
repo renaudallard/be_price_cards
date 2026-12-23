@@ -1,0 +1,83 @@
+{
+ "_seen_on": "2026-12-23",
+ "_sources": [
+  {
+   "text": "texts/2026-12/ee98faa4092a95aed82c354e685ad7085affb1f9e900862f458a2026149dac61.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "bf6ee636a469cd484eac24c25c7ae0698a806de799881f97360c1cd8b9396b5b",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/e41b8a4b95bcfb1afb21042f3e2b2e6ebd5ebf5e7e1f48415e888f6808e436c4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-012024-Smart0101.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_smart_flex",
+ "dsos": {
+  "sibelga": {
+   "metering": 16.38,
+   "tiers": {
+    "t1": [
+     6.36,
+     0.019299999999999998
+    ],
+    "t2": [
+     43.38,
+     0.012
+    ],
+    "t3": [
+     896.0,
+     0.0064
+    ]
+   },
+   "transport": 0.0016200000000000001
+  }
+ },
+ "energy": {
+  "base": 0.009540000000000002,
+  "factor": 0.0011660000000000002,
+  "fee": 58.3,
+  "formula": "TTF1 x 1,1 + 0,9 c€/kWh",
+  "index": "TTF1",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.051100000000000007,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2024-01",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-012024-Smart0101.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0095321
+   ]
+  ],
+  "osp": {
+   "gt160": 76.55,
+   "q100": 41.24,
+   "q10_gt5000": 0.99,
+   "q10_le5000": 0.29,
+   "q16": 2.41,
+   "q160": 52.97,
+   "q25": 5.94,
+   "q40": 11.86,
+   "q65": 29.66
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": "2024-01-31"
+}
