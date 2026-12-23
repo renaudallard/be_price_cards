@@ -1,5 +1,5 @@
 {
- "_seen_on": "2026-12-19",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
    "text": "texts/2026-12/9f244ee41023dc3af0fd7189de31f37b031c556339a001e2d6acfffec5e6369f.txt",
@@ -8,14 +8,14 @@
   },
   {
    "pdf": "30823f245d740ae5004d3b47b3d0854ac4c9059a6b0a1a990abce429dc0d3b31",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/dd10493ed0d00ace64477c45eb8b1500966f24f40750741c13a2dc45e6e5221f.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/gas_variable_residential_69c189a3eb_68f3c5efbd.pdf",
    "variant": "layout"
   },
   {
    "pdf": "30823f245d740ae5004d3b47b3d0854ac4c9059a6b0a1a990abce429dc0d3b31",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/d2bacd91112328e5693547fd683938238a2450b96830795da7b1f274b81c3fde.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/gas_variable_residential_69c189a3eb_68f3c5efbd.pdf",
    "variant": "plain"

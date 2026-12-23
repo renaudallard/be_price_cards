@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-19",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
-   "text": "texts/2026-12/7477eb635a26daffc84984b841a66f3e60089872cdfe9096e4650cd239399d06.txt",
+   "text": "texts/2026-12/2a9e4cef820b4e3bbcc863c944025542ce13946afde81ebb0a5cacbdee1f50ee.txt",
    "url": "https://www.ebem.be/tarieven/",
    "variant": "text"
   },
   {
    "pdf": "5de596cce1d97324b940fa5192e8b45422eded7e7aa48991cad63ea3abe5c747",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/fb68075209d9b6e26e1e00d847f19620c0a995b6554b3b1d8263ea92c2c6a9fe.txt",
    "url": "https://www.ebem.be/media/5f3pmmd0/ebem_tariefkaart-gas-12-2026.pdf",
    "variant": "layout"
@@ -58,7 +58,7 @@
    "tiers": {
     "t1": [
      18.61,
-     0.0262
+     0.026269999999999998
     ],
     "t2": [
      98.81,

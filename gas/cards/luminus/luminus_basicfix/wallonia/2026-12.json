@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-19",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
    "pdf": "16537c14c82482ee14158a440b9536839e5ab32989f926f4f6314fbf0f875b31",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/0b3224346bf6c2fb734f5b83390387328a37eb5c7020cd8136f964dd2ea0aeaa.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=basicfix&energyType=gas&language=fr&tabValue=Wallonia",
    "variant": "plain"

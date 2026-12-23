@@ -8,7 +8,7 @@
   },
   {
    "pdf": "0f703b310a26b15b09ec17fa564c6b57ba84ece475b4f24b128de44bbc60233c",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-10/f0df8a6baa7cf1f4d981b10aef9b4151f005698e500ea0294eedbd2539c1bde1.txt",
    "url": "https://www.ebem.be/media/1rlny0zq/ebem_tariefkaart-gas-03-2026.pdf",
    "variant": "layout"
@@ -58,7 +58,7 @@
    "tiers": {
     "t1": [
      18.61,
-     0.0262
+     0.026269999999999998
     ],
     "t2": [
      98.81,

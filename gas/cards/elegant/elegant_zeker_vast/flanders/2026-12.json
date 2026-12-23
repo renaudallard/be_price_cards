@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-19",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
-   "text": "texts/2026-12/724135560520d4a613da90c7091034b737c1317d42cf13709e528dc043c68481.txt",
+   "text": "texts/2026-12/1877005053146d6e27b30d09106c5f7bf1e1855f09ef7d7be74aa4ddc71ca940.txt",
    "url": "https://www.elegant.be/tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "35b76dcab76da5887f862e104d8f57b1eb9c433d7871ad025549c912b2970a31",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/9495da520014e05d92e9f5f6abb50538d0a7bc80edf237f48d611770bc5fdd0d.txt",
    "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Zeker%20%26%20Vast%20Gas_Residential.pdf",
    "variant": "layout"

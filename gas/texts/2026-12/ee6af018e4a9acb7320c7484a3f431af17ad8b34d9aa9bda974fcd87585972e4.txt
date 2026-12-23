@@ -23,10 +23,10 @@
         <title>Evident energie - Elektriciteit &amp; gas</title>
         <link type="image/x-icon" rel="shortcut icon" href="/web/image/website/43/favicon?unique=8f5f248"/>
         <link rel="preload" href="/web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin=""/>
-        <link type="text/css" rel="stylesheet" href="/web/assets/43/e624090/web.assets_frontend.min.css"/>
+        <link type="text/css" rel="stylesheet" href="/web/assets/43/178dbc7/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "7a867b73aa0e2e0625a0a3721db8f4c7bcd3253ao1829214848",
+                csrf_token: "c4170984097805145121aaaa1ebf928f15ca44b6o1829552763",
                 debug: "",
             };
         </script>
@@ -43,8 +43,8 @@
                     window.klaroDefault.domainPath = '/';
                     window.klaroDefault.domain = 'evidentenergie.be';
             </script>
-        <script type="text/javascript" defer="defer" src="/web/assets/43/e9187e4/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
-        <script type="text/javascript" defer="defer" data-src="/web/assets/43/dca1769/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" src="/web/assets/43/11bcf72/web.assets_frontend_minimal.min.js" onerror="__odooAssetError=1"></script>
+        <script type="text/javascript" defer="defer" data-src="/web/assets/43/3ea5db4/web.assets_frontend_lazy.min.js" onerror="__odooAssetError=1"></script>
         
         
     </head>
@@ -288,7 +288,7 @@ Top klantenservice
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="7a867b73aa0e2e0625a0a3721db8f4c7bcd3253ao1829214848"/>
+                <input type="hidden" name="csrf_token" value="c4170984097805145121aaaa1ebf928f15ca44b6o1829552763"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -310,7 +310,7 @@ Top klantenservice
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="7a867b73aa0e2e0625a0a3721db8f4c7bcd3253ao1829214848"/>
+                <input type="hidden" name="csrf_token" value="c4170984097805145121aaaa1ebf928f15ca44b6o1829552763"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
@@ -417,7 +417,7 @@ Top klantenservice
                             <p class="mb-2">
                                 <strong>evident energie</strong>
                             </p>
-                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1e777078715e7b68777a7b706a7b707b6c79777b307c7b">[email&#160;protected]</a>
+                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3e575058517e5b48575a5b504a5b505b4c59575b105c5b">[email&#160;protected]</a>
                                 <br/>
                             </p>
                         </div></div>

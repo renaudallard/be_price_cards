@@ -8,7 +8,7 @@
   },
   {
    "pdf": "932d6eef5fa52ecc31eb2d07284a173a4e826a36f3db5bdc40ee4c13cf738beb",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/b5c2c38f7f3ba26a3133b200a04d3651ed855bdb9baa9223281295072acbbc6b.txt",
    "url": "https://sparki.be/wp-content/uploads/2026/11/Sparki_Tariefkaart_november_Particulier_SelfServiceWinterdeal_Gas_FR.pdf",
    "variant": "layout"
@@ -55,10 +55,16 @@
   }
  },
  "energy": {
+  "base": 0.004770000000000001,
+  "factor": 0.0010706000000000001,
   "fee": 10.0,
   "formula": "((0,101* TTF EGSI EEX DA)+0,45)*1,06",
-  "kind": "variable",
-  "price": 0.1003
+  "index": "TTF EGSI EEX DA",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.1003,
+  "settled": false,
+  "vat_grossed": []
  },
  "publication_label": "2026-11",
  "schema": 3,

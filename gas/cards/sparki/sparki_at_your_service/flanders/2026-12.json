@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
-   "text": "texts/2026-12/301aa33772d31672587b461640b30783a924d8e1378e2a2a2fdca8ec6850ff1b.txt",
+   "text": "texts/2026-12/3165f23c6430350624aaa2517420739d654f53f717d44f6d7ec343805b4c095e.txt",
    "url": "https://sparki.be/elektriciteit-gas/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "dfb671ccae41dbb867113dd5b63fbb700944a5d08ba618520b2f5186eec016d1",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/efc672a6255f364d0a4834853685e3e934d4fd0967535feca05ec297e4f29fc2.txt",
    "url": "https://sparki.be/wp-content/uploads/2026/12/Sparki_Tariefkaart_december_Particulier_AtYourService_Gas_NL.pdf",
    "variant": "layout"
@@ -163,10 +163,16 @@
   }
  },
  "energy": {
+  "base": 0.008480000000000001,
+  "factor": 0.001113,
   "fee": 89.04,
   "formula": "((0,105* TTF EGSI EEX DA)+0,8)*1,06",
-  "kind": "variable",
-  "price": 0.09609999999999999
+  "index": "TTF EGSI EEX DA",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.09609999999999999,
+  "settled": false,
+  "vat_grossed": []
  },
  "publication_label": "2026-12",
  "schema": 3,

@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-18",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
-   "text": "texts/2026-12/0d06ea777d8121d293efe933d82f831ec271b256983da7c77feddb9e111bfe4d.txt",
+   "text": "texts/2026-12/e5d3175b5a9f7d35e814f3a19cb5c7aab63e701063bee412dcdc384313624992.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "0a680c562f2c05cbc5599aed8787d0fe7a15c155d3317bd6ccd52907fc0003aa",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/6adc555b429776ff75510fec7c445f321f4e992f313f5416f27d25f2881f1bb6.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-Gas-Flex-Particulier-202612.pdf",
    "variant": "plain"

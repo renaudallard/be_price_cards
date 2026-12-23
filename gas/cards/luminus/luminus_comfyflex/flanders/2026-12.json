@@ -1,9 +1,9 @@
 {
- "_seen_on": "2026-12-19",
+ "_seen_on": "2026-12-23",
  "_sources": [
   {
    "pdf": "eda71cf7f668789e11ea1debed1a01c4e96c00dd58f9b745a68052449f8d708b",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8f71aca376f00d80",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
    "text": "texts/2026-12/26fc8c412de48173c038a65d8876f4e6350026e8abf0e0f2ab0c3959dfc915d8.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex&energyType=gas&language=fr&tabValue=Flanders",
    "variant": "plain"
