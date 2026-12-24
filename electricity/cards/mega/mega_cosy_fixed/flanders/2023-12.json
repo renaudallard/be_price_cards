@@ -1,0 +1,158 @@
+{
+ "_cached_at": "2026-12-24T18:33:21.492364+00:00",
+ "_probe_key": null,
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/7ead2a5e237cb90c8649f5adc8059c6c8792a39536879f79a453a374b9fb25e5.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "6dc5bf580e26affcd3500a0c0b99908c85232cd3ad4cf3a90d07c301a1806c4f",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-12/bfe1ce98b8fe7a4c17449843f5b0faff45d13c2325abf2b5f9af725cf00a6471.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122023-Cosy-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_cosy_fixed",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "fluvius_antwerpen": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 40.03,
+   "data_management_per_year": 13.39,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.026019184,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.037419272,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": 38.56,
+   "transport": 0.0
+  },
+  "fluvius_limburg": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 37.65,
+   "data_management_per_year": 13.39,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.028151586000000003,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.039447476,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": 41.11,
+   "transport": 0.0
+  },
+  "fluvius_west": {
+   "brussels_osp_by_tier": null,
+   "brussels_power_term_above_13kva": null,
+   "capacity_eur_per_kw_year": 41.09,
+   "data_management_per_year": 13.39,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.027246663999999997,
+   "distribution_medium": null,
+   "distribution_offpeak": null,
+   "distribution_peak": null,
+   "distribution_pic": null,
+   "distribution_single": 0.038183108,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": 41.28,
+   "transport": 0.0
+  }
+ },
+ "energy": {
+  "exclusive_night": 0.18510000000000001,
+  "offpeak": 0.18510000000000001,
+  "peak": 0.21760000000000002,
+  "single": 0.1996,
+  "yearly_fixed_fee": 121.9,
+  "yearly_fixed_fee_exclusive_night": null
+ },
+ "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
+ "injection": {
+  "base": null,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.0582,
+  "factor": null,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": true,
+  "floor_at_zero": false,
+  "formula": null,
+  "minimum": null,
+  "month_indexed": false,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": false,
+  "transition": null,
+  "vat_applies": false
+ },
+ "network_year": null,
+ "publication_label": "décembre 2023",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122023-Cosy-Fixed.pdf",
+ "supplier": "mega",
+ "supplier_prosumer_eur_per_kva_year": 42.0,
+ "taxes": {
+  "brussels_renewables": 0.0,
+  "card_vat_rate": 0.06,
+  "energy_contribution": 0.0020417,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.05032879999999999,
+  "federal_excise_bands": [
+   [
+    3000.0,
+    0.05032879999999999
+   ],
+   [
+    20000.0,
+    0.05032879999999999
+   ],
+   [
+    50000.0,
+    0.048187600000000004
+   ],
+   [
+    1000000.0,
+    0.047466799999999996
+   ]
+  ],
+  "flanders_renewables": 0.022770000000000002,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.0,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2023-12-31",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": 63.6,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "anniversary",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_signing_month": null
+}

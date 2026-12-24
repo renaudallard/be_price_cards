@@ -1,0 +1,165 @@
+{
+ "_cached_at": "2026-12-24T18:33:21.492364+00:00",
+ "_probe_key": null,
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/7ead2a5e237cb90c8649f5adc8059c6c8792a39536879f79a453a374b9fb25e5.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "0fa5dc9342beebf620869f90e01512f143e46b6a8d1dc3a8fd1643784ae6f893",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-12/a26b51036777a6021e5ef3d1dceb69d249ca838c623b123444bd2ce4ddbc2aa4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-022024-Online-Green.pdf",
+   "variant": "plain"
+  },
+  {
+   "pdf": "f7679084d513f1227580d8e83b8cfc9e26532189196890613fadbc3a6d7bd172",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-12/ea1f5e8bf0e96cabdb4046a1570b9aa1671527064ec63ef3b9060557a9ab6ea4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-032024-Online-Green.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_online_flex",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "sibelga": {
+   "brussels_osp_by_tier": {
+    "gt56": 164.04,
+    "le13": 25.2,
+    "le18": 37.92,
+    "le1_44": 0.0,
+    "le36": 50.52,
+    "le56": 101.04,
+    "le6": 12.6,
+    "le9_6": 20.28
+   },
+   "brussels_power_term_above_13kva": 68.77,
+   "capacity_eur_per_kw_year": null,
+   "data_management_per_year": 39.74,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.0672,
+   "distribution_medium": null,
+   "distribution_offpeak": 0.0672,
+   "distribution_peak": 0.0898,
+   "distribution_pic": null,
+   "distribution_single": 0.0898,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0138
+  }
+ },
+ "energy": {
+  "ceiling_exclusive_night": null,
+  "ceiling_offpeak": null,
+  "ceiling_peak": null,
+  "ceiling_single": null,
+  "current": 0.09970000000000001,
+  "exclusive_night": 0.0904,
+  "formula": null,
+  "formula_base": 0.022789999999999998,
+  "formula_base_exclusive_night": null,
+  "formula_base_offpeak": null,
+  "formula_base_peak": null,
+  "formula_factor": 1.2189999999999999,
+  "formula_factor_exclusive_night": null,
+  "formula_factor_offpeak": null,
+  "formula_factor_peak": null,
+  "impact_eco": null,
+  "impact_medium": null,
+  "impact_pic": null,
+  "index_realised": 0.0630926989335521,
+  "month_indexed": true,
+  "offpeak": 0.0904,
+  "peak": 0.10980000000000001,
+  "rlp_blend": "columns",
+  "rlp_indexed": true,
+  "settled_as_stated": true,
+  "yearly_fixed_fee": 15.9,
+  "yearly_fixed_fee_exclusive_night": null
+ },
+ "energy_kind": "variable",
+ "green_option_eur_per_kwh": null,
+ "injection": {
+  "base": -0.01,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.036000000000000004,
+  "factor": 0.75,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": false,
+  "floor_at_zero": false,
+  "formula": "Epex SPP * 0.75 – 1 c€/kWh",
+  "index_realised": 0.061333333333333344,
+  "minimum": null,
+  "month_indexed": false,
+  "offpeak": null,
+  "peak": null,
+  "settled_as_stated": true,
+  "slot_indexed": false,
+  "spp_indexed": true,
+  "transition": null,
+  "vat_applies": false
+ },
+ "network_year": null,
+ "publication_label": "février 2024",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-022024-Online-Green.pdf",
+ "supplier": "mega",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.02952,
+  "card_vat_rate": 0.06,
+  "energy_contribution": 0.0020417,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.05032879999999999,
+  "federal_excise_bands": [
+   [
+    3000.0,
+    0.05032879999999999
+   ],
+   [
+    20000.0,
+    0.05032879999999999
+   ],
+   [
+    50000.0,
+    0.048187600000000004
+   ],
+   [
+    1000000.0,
+    0.047466799999999996
+   ]
+  ],
+  "flanders_renewables": 0.0,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.0,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2024-02-29",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": 5.3,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "anniversary",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_signing_month": null
+}
