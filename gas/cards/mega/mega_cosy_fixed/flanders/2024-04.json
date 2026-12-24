@@ -1,0 +1,47 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/ac2574b10078f9e71ab5be4d7f2d8d575472409e4d082a1cb22dd57c4553c13f.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "a97bf2d561042f3ad745eb388aad20aebda6c2281264658acd5e9b02a151f16b",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/b6e64b198171404d3ab0de1e6e8a30790c1c0040e9ce0bfacb58a071eb7c31d8.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-042024-Cosy-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_cosy_fixed",
+ "dsos": {},
+ "energy": {
+  "fee": 143.1,
+  "kind": "fixed",
+  "price": 0.0575
+ },
+ "publication_label": "2024-04",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-042024-Cosy-Fixed.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.008957699999999999
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2024-04-30"
+}

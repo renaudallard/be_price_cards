@@ -1,0 +1,79 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "pdf": "5cccec25d376e9e60d72165fdb10e7181611b04a7190a0179969af878b420827",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/2e82ded828da09ee13589ffcb6133ae1e2e7359753391044c87a59d4505bb826.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-022026-Offpeak-Bi-Fix.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_offpeak_fixed",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.0429
+    ],
+    "t2": [
+     140.93,
+     0.022099999999999998
+    ],
+    "t3": [
+     889.48,
+     0.016399999999999998
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0464
+    ],
+    "t2": [
+     122.05,
+     0.0253
+    ],
+    "t3": [
+     962.74,
+     0.022400000000000003
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 74.2,
+  "kind": "fixed",
+  "price": 0.0434
+ },
+ "publication_label": "2026-02",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-022026-Offpeak-Bi-Fix.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0096229
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-02-28"
+}

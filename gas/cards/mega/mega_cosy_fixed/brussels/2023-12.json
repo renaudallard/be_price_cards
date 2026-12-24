@@ -1,0 +1,76 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/ac2574b10078f9e71ab5be4d7f2d8d575472409e4d082a1cb22dd57c4553c13f.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "e2cb07ecc1797cd285a2f00a3bf1e1486f4528e71368c08d2f5fb4eb0b777a83",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/af820a2791b462ecf30f0d22e4046d57688a0ac0b70676649ad82715ce24007b.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Cosy-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_cosy_fixed",
+ "dsos": {
+  "sibelga": {
+   "metering": 16.53,
+   "tiers": {
+    "t1": [
+     5.72,
+     0.019299999999999998
+    ],
+    "t2": [
+     41.47,
+     0.0121
+    ],
+    "t3": [
+     869.54,
+     0.006500000000000001
+    ]
+   },
+   "transport": 0.00153
+  }
+ },
+ "energy": {
+  "fee": 121.9,
+  "kind": "fixed",
+  "price": 0.0735
+ },
+ "publication_label": "2023-12",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Cosy-Fixed.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0090839
+   ]
+  ],
+  "osp": {
+   "gt160": 882.1200000000001,
+   "q100": 475.20000000000005,
+   "q10_gt5000": 11.399999999999999,
+   "q10_le5000": 3.3600000000000003,
+   "q16": 27.72,
+   "q160": 610.3199999999999,
+   "q25": 68.28,
+   "q40": 136.68,
+   "q65": 341.76
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": "2023-12-31"
+}

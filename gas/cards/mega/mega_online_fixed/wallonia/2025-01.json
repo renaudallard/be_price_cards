@@ -1,0 +1,84 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/ac2574b10078f9e71ab5be4d7f2d8d575472409e4d082a1cb22dd57c4553c13f.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "416ec83ca410d3613f96fcbcf5832f6ddb2ac34c4417431a1f413799ebb7e038",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/81bb7d292b7bec7ec2ecaeb4333e29045f7707b87e2219017b70d62ef51efdb9.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012025-Online-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_online_fixed",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     30.86,
+     0.0404
+    ],
+    "t2": [
+     135.41,
+     0.0204
+    ],
+    "t3": [
+     853.33,
+     0.015
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     33.98,
+     0.048600000000000004
+    ],
+    "t2": [
+     119.89,
+     0.029300000000000003
+    ],
+    "t3": [
+     945.72,
+     0.026699999999999998
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 63.6,
+  "kind": "fixed",
+  "price": 0.066
+ },
+ "publication_label": "2025-01",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012025-Online-Fixed.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0094757
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2025-01-31"
+}

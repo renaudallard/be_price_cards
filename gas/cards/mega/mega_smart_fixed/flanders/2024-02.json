@@ -1,0 +1,47 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "text": "texts/2026-12/ac2574b10078f9e71ab5be4d7f2d8d575472409e4d082a1cb22dd57c4553c13f.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "4fe51d9db3b0c7c5b526621f89d62becfd989e45514cf9f00de6e8b4b8a44080",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/bc46343a0e2ca44a5bc3261e90e9bcb94aad8239ed8aab36bee32b63c62aa134.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-022024-Smart-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_smart_fixed",
+ "dsos": {},
+ "energy": {
+  "fee": 111.3,
+  "kind": "fixed",
+  "price": 0.061200000000000004
+ },
+ "publication_label": "2024-02",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-022024-Smart-Fixed.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0095321
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2024-02-29"
+}

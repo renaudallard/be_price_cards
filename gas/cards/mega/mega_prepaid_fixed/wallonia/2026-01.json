@@ -1,0 +1,79 @@
+{
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "pdf": "b8b8a4cff688d062f503a0d60baf66c46e53f18b2a6a8a469c02af6e213fcea7",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "text": "texts/2026-12/7f210df21c35afaabff105e6c9eb60c19ab4fb80cfa69909a0dfb3df007d7c97.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012026-Prepaid-Fix.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_prepaid_fixed",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.0429
+    ],
+    "t2": [
+     140.93,
+     0.022099999999999998
+    ],
+    "t3": [
+     889.48,
+     0.016399999999999998
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0525
+    ],
+    "t2": [
+     122.05,
+     0.031400000000000004
+    ],
+    "t3": [
+     962.74,
+     0.0286
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "fee": 47.7,
+  "kind": "fixed",
+  "price": 0.0364
+ },
+ "publication_label": "2026-01",
+ "schema": 3,
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012026-Prepaid-Fix.pdf",
+ "supplier": "mega",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0096229
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2026-01-31"
+}

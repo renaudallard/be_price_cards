@@ -727,6 +727,42 @@
    "url": "https://cdn.sanity.io/files/8navd656/production-be/d8f499f16596c527dfad2c4a8c0c82b58e11d9b5.pdf"
   }
  ],
+ "mega/mega_cosy_flex/brussels/2023-12": [
+  {
+   "pdf": "43b3609977249927d4f2732b9299a03ff9386647242bce19a829980732a93342",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Cosy.pdf"
+  }
+ ],
+ "mega/mega_cosy_flex/flanders/2023-12": [
+  {
+   "pdf": "1cafb6fe2b406f9d35123cd0cbe8a00848b607d24b40f1ec3801af48598f9f0a",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Cosy.pdf"
+  }
+ ],
+ "mega/mega_cosy_flex/wallonia/2023-12": [
+  {
+   "pdf": "3ea6635c36333dbfc066973f794abcac2d6e01895f65a58cd5aeebf16068b4af",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Cosy.pdf"
+  }
+ ],
+ "mega/mega_online_flex/brussels/2023-12": [
+  {
+   "pdf": "2b8d386db0becf38ddb56251637aef15397204c4d79fb824c560e64ddcff51ce",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Online.pdf"
+  }
+ ],
+ "mega/mega_online_flex/flanders/2023-12": [
+  {
+   "pdf": "e839bd165532c89e06d56765c8a1eb873ca740cb4077505afe025c56b29c93d5",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Online.pdf"
+  }
+ ],
+ "mega/mega_online_flex/wallonia/2023-12": [
+  {
+   "pdf": "6f0de15e16877d94f9e36ece129b986bbecb8c00a90e643c0197d513e626156f",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Online.pdf"
+  }
+ ],
  "mega/mega_prepaid_flex/brussels/2023-12": [
   {
    "pdf": "9d239cdaf984fec7f1a4e85cae5d35350d24c0085563ed4e6cfbd199ce531f34",
@@ -765,20 +801,38 @@
  ],
  "mega/mega_smart_flex/brussels/2023-12": [
   {
-   "pdf": "653979706f0d09dcd21cabed2ae597c92ab018d28ff67ce9f772837e6e33f0bf",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Smart0112.pdf"
+   "pdf": "bef996b92be39236f10754f774e60fc14c6635c397bc39046d9b9e7521dd67c5",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Smart0612.pdf"
   }
  ],
  "mega/mega_smart_flex/flanders/2023-12": [
   {
-   "pdf": "0f3d0ed7fd4f531ab6d4e7fbf3f28a29a2e51f62ae521fe5a41d12ac31fc03d2",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Smart0112.pdf"
+   "pdf": "b3c97f219363b23191412ed75e27620987b76443c7b21579a066644427e5a0ca",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Smart0612.pdf"
   }
  ],
  "mega/mega_smart_flex/wallonia/2023-12": [
   {
-   "pdf": "e7584ca0314cd480f2dd73315e7c876f7c24ab4ee22004c8d1f711a135bf5f31",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Smart0112.pdf"
+   "pdf": "ed1d28b18b8b9cadfe02624ac63a15f8ab351ab736fd249418515f450d4cb563",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Smart0612.pdf"
+  }
+ ],
+ "mega/mega_zen_fixed/brussels/2026-01": [
+  {
+   "pdf": "904cc49b74ac529fe3002f398c2f8370f8253bb8945092fb62fbd2e2d275e19f",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-012026-Zen-Fix.pdf"
+  }
+ ],
+ "mega/mega_zen_fixed/flanders/2026-01": [
+  {
+   "pdf": "dc25d941f6986d0b25cf0e26326666f540b049b30e19490a8a980624fccf3ae7",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-012026-Zen-Fix.pdf"
+  }
+ ],
+ "mega/mega_zen_fixed/wallonia/2026-01": [
+  {
+   "pdf": "78b2b3ed216908e66ca4c28e2634c85f9a4c4860b9bb47a6f53e57071d2603d4",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012026-Zen-Fix.pdf"
   }
  ],
  "power2you/power2you_flex/flanders/2024-06": [
