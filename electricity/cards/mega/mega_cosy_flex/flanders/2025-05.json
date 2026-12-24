@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-04",
  "_sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "7f792fbaa639a21e5778e03f2b0b851c756448b3610f20f563610585d2cbee1f",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/a4b3947fc56a776fbc205b172361792f4b5336bcdf21d4a2677a022994dc81bb.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-052025-Cosy0105.pdf",
    "variant": "plain"
   },
   {
    "pdf": "6693b90b48b70c8023784d7f67992b97692605fdaa42a59a63399a913c52d61a",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/3df87d47f0cd6daf4fdd6ebd27f437138c9280a027b988dfeced98899e5e0f73.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-062025-Cosy0106.pdf",
    "variant": "plain"
@@ -167,12 +167,12 @@
   "formula": null,
   "formula_base": 0.03816,
   "formula_base_exclusive_night": 0.03816,
-  "formula_base_offpeak": null,
-  "formula_base_peak": null,
+  "formula_base_offpeak": 0.03816,
+  "formula_base_peak": 0.03816,
   "formula_factor": 1.1713,
   "formula_factor_exclusive_night": 1.0176,
-  "formula_factor_offpeak": null,
-  "formula_factor_peak": null,
+  "formula_factor_offpeak": 1.0176,
+  "formula_factor_peak": 1.3409,
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
@@ -249,7 +249,7 @@
   "wallonia_renewables": 0.0
  },
  "valid_until": "2025-05-31",
- "welcome_credit_after_months": 12,
+ "welcome_credit_after_months": 13,
  "welcome_credit_cap_eur": 530.0,
  "welcome_credit_direct_debit_eur": null,
  "welcome_credit_eur": 121.9,
@@ -261,7 +261,8 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
- "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_requires_direct_debit": true,
  "welcome_credit_signing_month": null
 }

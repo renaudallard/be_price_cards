@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-09-29",
  "_sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "896d87152f947d89bfee67fecd04c444a227a3ee0519a16390da7641158f1e87",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/6a5840e28e5163d39fb4ef1cb192a47157a56a3c958dabf4a7595df45c497a7a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-012026-Online0101-Green.pdf",
    "variant": "plain"
   },
   {
    "pdf": "81999b17a0425466393e5b7bbc4790382bfea8e1808f8b6467446ad9a0384c71",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/99f7f413eaa7f3521032d1e19713f8e9d68e3c7eb734de73a95dcc407514735b.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122025-Online0112-Green.pdf",
    "variant": "plain"
@@ -158,6 +158,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

@@ -1,14 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
-   "pdf": "f8207fee4f56873354b7d171748f49000720192661a9ccbcd995a0584fba9fc4",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
-   "text": "texts/2026-12/8ec3ad595976d3fb39790dbea9bc066c18c3c0ee23993793bb835865d4e91d2e.txt",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-SME0112-ND.pdf",
+   "text": "texts/2026-12/710def34ea259b64422cc5daf22d922ac55ec7a36f5755cfc5dfd42ff1f17764.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "51de51be83f210bca1b66f19e22d7cda9b7f7faa876e527316c1c57aab05418f",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-12/30819db9d5de1b74dc5a95de4f9801ea859c41182e693aaba2f41172a55607e4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-SME0112.pdf",
    "variant": "plain"
   }
  ],
@@ -151,7 +156,7 @@
  },
  "network_year": null,
  "publication_label": "décembre 2026",
- "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-SME0112-ND.pdf",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-SME0112.pdf",
  "supplier": "mega",
  "supplier_prosumer_eur_per_kva_year": 109.80000000000001,
  "taxes": {
@@ -182,17 +187,18 @@
  },
  "valid_until": "2026-12-31",
  "welcome_credit_after_months": 12,
- "welcome_credit_cap_eur": null,
+ "welcome_credit_cap_eur": 1480.0,
  "welcome_credit_direct_debit_eur": null,
- "welcome_credit_eur": null,
- "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_eur": 180.0,
+ "welcome_credit_eur_per_kwh": 0.013000000000000001,
  "welcome_credit_excludes_night_meter": false,
- "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_eur_per_kwh": 0.01,
  "welcome_credit_injection_years": 1,
  "welcome_credit_kind": "anniversary",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

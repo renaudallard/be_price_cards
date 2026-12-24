@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "14d36818d7c1eafb72e2edee6709e18766d36e5856cf8b16589fdb4f99b9f640",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/546f6d28658793473a8d764e4f54144819a38e883880caab16e0cb6a8c211b20.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_7_PROCOMFORT-FIXED_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "fbebd0f72c7a1e71d9c92b5f5b8f0368f554a1fbe91ed0ea7cbce72a1661a6f9",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/e2f50e6412e270692196ae77ed69d959d50f6e26544d5791427de0a0aba4fece.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_7_PROCOMFORT-FIXED_ELECTRICITY_WAL_NL.pdf",
    "variant": "layout"
@@ -109,6 +109,7 @@
   "offpeak": 0.1424,
   "peak": 0.1643,
   "single": 0.1528,
+  "single_under_impact": true,
   "yearly_fixed_fee": 90.0,
   "yearly_fixed_fee_exclusive_night": null
  },
@@ -181,6 +182,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

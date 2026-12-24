@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "ac57bf345a4d9234b87f9a26b31a7bf0c0350fe97bd998e3748b358d8adfaa7d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/6174dbcd01074a905d6f65d783e347f7e82b18174c4ea6d4a6adae7cf9e4004e.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_4_PROESSENTIAL_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
@@ -122,6 +122,7 @@
   "peak": 0.11212859027145199,
   "rlp_blend": "columns",
   "rlp_indexed": true,
+  "single_under_impact": true,
   "yearly_fixed_fee": 35.0,
   "yearly_fixed_fee_exclusive_night": null
  },
@@ -194,6 +195,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

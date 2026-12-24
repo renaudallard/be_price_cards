@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
@@ -16,14 +16,14 @@
   },
   {
    "pdf": "56e429fa98dd0e3b01680b670fefc1a529bf7de951978a924662418d57b94d83",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/abc670ee3bf53157735154e8f76e78b06656e74ee28822bc308325016ac42fe3.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/287f92c73cfa065f4b639d7efdffae32a1dab497.pdf",
    "variant": "layout"
   },
   {
    "pdf": "e0ce99cbe1077e98f3d9a4198e4ac57e5e36945df3588b0f7f14a7c91484e7c7",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/7054f4468f6d86878ad5b3249c09db35a5a1c160118b3e3a997233cc6cc52155.txt",
    "url": "https://cdn.sanity.io/files/8navd656/production-be/6a750ad3a1bd9815750110a16cbff2872b92d1ac.pdf",
    "variant": "layout"
@@ -224,6 +224,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
-   "text": "texts/2026-12/e9ee6b34925c1675828f795eed35e3475444d041c238e4693964859924684091.txt",
+   "text": "texts/2026-12/7fa178729502b6bb568e06b29b22f4c11a36d27454c19095d19344d53af61cf2.txt",
    "url": "https://www.brusol.be/nl/schrijf-je-in-voor-groene-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "aa69331195700c93b1680ff4378bca30c07fedc21d8090c69fdf89e3feca8f8d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/47c6a8d95ba1d29ad8f6c0e4d9fd779907b8ea71654cb0e3ea64214067213625.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GRS-BXL-nl.pdf",
    "variant": "layout"
@@ -135,6 +135,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-12-07",
  "_sources": [
   {
    "pdf": "7d863e69321a3e5f5ea4ae539b9bd15f52a4da8e69dd3b5ff92883e663baecf6",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/1bd9d101e6ce72f232fc693f143d7375e79f21101f580f347fa5d327e51abbb4.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/2026_4_PROCOMFORT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
@@ -122,6 +122,7 @@
   "peak": 0.11660413283458021,
   "rlp_blend": "columns",
   "rlp_indexed": true,
+  "single_under_impact": true,
   "yearly_fixed_fee": 90.0,
   "yearly_fixed_fee_exclusive_night": null
  },
@@ -194,6 +195,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

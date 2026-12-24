@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,13 +90,13 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/99e04680631a3d9def296ebe4eb2d0406d1966b715917b8f910d55b9d46e6e30.txt",
+   "text": "texts/2026-12/1dc666113dc76fedcf4f0053dcce6f760434933f2780fca0def69347199c9833.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-dynamisch",
    "variant": "text"
   },
   {
    "pdf": "d5110abb0e61e38527d9586b7ff19631c47e1dbcf55dcf917f49ad34f254c73a",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/a903083400641a54c243977195ad86a50a066e4e3b34ac8430328e4323ff4970.txt",
    "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/Tariefkaart%20WW-VD-HH-2612.pdf",
    "variant": "layout:min480"
@@ -298,6 +298,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
-   "text": "texts/2026-12/4c68a12b5d500c5eb05be1ef113e1a033e409d3b6dfce2925334fb5c86663082.txt",
+   "text": "texts/2026-12/a50990e2da0d21a5ebaa4b130286e3f98638aed0b312a8d1df7c7d46409fbb2c.txt",
    "url": "https://trevion.be/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "f03be857babf90d1aaba9a214fa759bdae0e35f2ed736034d58f91f0f7657bb4",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/579353aaa78566b648a8fd93b5e5ea0b71f69c3785c5311f97d43b58ce18263f.txt",
    "url": "https://trevion.be/tariefkaarten/Tariefkaart-FlexiO-Max-by-Trevion-Particulier-202612.pdf",
    "variant": "layout"
@@ -238,6 +238,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

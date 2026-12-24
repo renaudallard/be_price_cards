@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "c55e6ff5adecf9b5ea15eb071a7278375ace97d3bc400d74464fc4a24ca9df91",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/56b68c08a42c1cf27736a1bf75bcc8ec2d7441f176d793fa5b1b1fae2f323fae.txt",
    "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-0426-GS1800V-nl.pdf",
    "variant": "layout"
@@ -250,6 +250,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": true,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

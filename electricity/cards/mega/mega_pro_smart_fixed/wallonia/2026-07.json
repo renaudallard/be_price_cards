@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "64de0c55227264d606edff7a8508d5055a4651bc1459eefbfd324d12aabbac07",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/5dd84337ef12f488f3ce9e8b2005e066af480b3bc4167ed438e86f0287a249c0.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-072026-Smart0107-Fixed.pdf",
    "variant": "plain"
@@ -174,6 +174,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": true,
  "welcome_credit_signing_month": null

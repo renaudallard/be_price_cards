@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-10-30",
  "_sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "3c94cd5d1a73a902c1a6a028c116fef109d3c5680a172412a92de3fe21c43bc8",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-10/4679b50eb940db546d46911729cc02e681ca867a210aa8c9d92aec1c31c37b63.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
   },
   {
    "pdf": "b678caaf4b49bc68f00e7a81b8c20b6d16a6149482ffd7edd841d4ede076412d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-10/aa78a66c53f9325833602122922375bfc0ef8c012635d21813864693d934aa48.txt",
    "url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1paa0000021qxtAAA&date=2026-10&region=Flanders&inline=true",
    "variant": "plain"
@@ -222,6 +222,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": true,
  "welcome_credit_pct_of_energy": 0.3,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": "2026-10-01"

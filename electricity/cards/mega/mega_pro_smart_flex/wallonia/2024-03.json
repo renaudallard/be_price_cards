@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-04",
  "_sources": [
   {
    "pdf": "697dedd5956884966b8c39ade113c5aaddd170689b7666505d0b14a2bfd8e375",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/39b413101a95354370910b8ddac9d5bafc4f9d8f8fbe7590c04f9aa2e8e19f1a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-032024-Smart0103.pdf",
    "variant": "plain"
   },
   {
    "pdf": "7625fb9379a2bd019c0c34fde461f6e4462f92cbedd8b50079b2504ff8d902a2",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/f9cb3e1ee87db515bc61579d9e222c882fb95261299c51521f6d15ebb4df8662.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-042024-Smart0104.pdf",
    "variant": "plain"
@@ -114,12 +114,12 @@
   "formula": null,
   "formula_base": 0.0245,
   "formula_base_exclusive_night": 0.0245,
-  "formula_base_offpeak": null,
-  "formula_base_peak": null,
+  "formula_base_offpeak": 0.0245,
+  "formula_base_peak": 0.0245,
   "formula_factor": 1.195,
   "formula_factor_exclusive_night": 1.065,
-  "formula_factor_offpeak": null,
-  "formula_factor_peak": null,
+  "formula_factor_offpeak": 1.065,
+  "formula_factor_peak": 1.425,
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
@@ -203,6 +203,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

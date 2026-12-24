@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
-   "text": "texts/2026-12/c37be2b73c7959f4cd8f71895aa721c728195d8bbd9ab666e9208c905106b134.txt",
+   "text": "texts/2026-12/2c65943867e2165ec621d4c8bbc2b81c1a8e3478a6819a8a947e44fcbceeff46.txt",
    "url": "https://www.brusol.be/nl/%C3%A9lectricit%C3%A9-et-gaz/schrijf-je-in-voor-goedkope-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "a96aef2e081414144d73cb74e918409d2823f94cf9e3c9a5d7f2f7524fbf1669",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/063b59ccc2dee3f2b74aa13a5c3e56e0d0716a15166a4801cdaead97392286d6.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GS1800V-BXL-nl.pdf",
    "variant": "layout"
@@ -135,6 +135,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

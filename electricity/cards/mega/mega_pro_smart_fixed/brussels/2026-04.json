@@ -1,0 +1,125 @@
+{
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_probe_key": null,
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
+ "_sources": [
+  {
+   "pdf": "3d9e28e9163c20a90ac7ca4f7caec21d7ca0874da3c3951d3ef4d3d835e19ae9",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-12/3ee38cc5709e2909e800e7bd5b16dd74afa7016697e897ca79ca45b0e1631dbf.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-042026-Smart2204-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "mega_pro_smart_fixed",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "sibelga": {
+   "brussels_osp_by_tier": {
+    "gt56": 163.44,
+    "le13": 25.2,
+    "le18": 37.68,
+    "le1_44": 0.0,
+    "le36": 50.28,
+    "le56": 100.56,
+    "le6": 12.6,
+    "le9_6": 20.16
+   },
+   "brussels_power_term_above_13kva": 108.38000000000001,
+   "capacity_eur_per_kw_year": null,
+   "data_management_per_year": 61.14,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.071,
+   "distribution_medium": null,
+   "distribution_offpeak": 0.071,
+   "distribution_peak": 0.09390000000000001,
+   "distribution_pic": null,
+   "distribution_single": 0.09390000000000001,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.021400000000000002
+  }
+ },
+ "energy": {
+  "exclusive_night": 0.145,
+  "offpeak": 0.145,
+  "peak": 0.1629,
+  "single": 0.154,
+  "yearly_fixed_fee": 105.0,
+  "yearly_fixed_fee_exclusive_night": null
+ },
+ "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
+ "injection": {
+  "base": null,
+  "base_offpeak": null,
+  "base_peak": null,
+  "base_transition": null,
+  "current": 0.0167,
+  "factor": null,
+  "factor_offpeak": null,
+  "factor_peak": null,
+  "factor_transition": null,
+  "fixed_for_term": true,
+  "floor_at_zero": false,
+  "formula": null,
+  "minimum": null,
+  "month_indexed": false,
+  "offpeak": null,
+  "peak": null,
+  "slot_indexed": false,
+  "spp_indexed": false,
+  "transition": null,
+  "vat_applies": true
+ },
+ "network_year": null,
+ "publication_label": "2 avril 2026",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-042026-Smart2204-Fixed.pdf",
+ "supplier": "mega",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.02342,
+  "energy_contribution": 0.0019261,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.01421,
+  "federal_excise_bands": [
+   [
+    20000.0,
+    0.01421
+   ],
+   [
+    50000.0,
+    0.01209
+   ],
+   [
+    1000000.0,
+    0.01139
+   ]
+  ],
+  "flanders_renewables": 0.0,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.21,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2026-04-30",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": 800.0,
+ "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_eur": 135.0,
+ "welcome_credit_eur_per_kwh": 0.07200000000000001,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": 0.01,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "anniversary",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": true,
+ "welcome_credit_signing_month": null
+}

@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-04",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "16b26e85aa415203c9be51f7c8def222a89e6bb46b943533bf4cd96862e0f338",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/203e31fbb4ae68bb0c9a081b2d22d328362743df825f31c33b88d4adb8554fd2.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-082024-Smart0108-Fixed.pdf",
    "variant": "plain"
@@ -118,7 +118,7 @@
  "valid_until": "2024-08-31",
  "welcome_credit_after_months": 12,
  "welcome_credit_cap_eur": 371.0,
- "welcome_credit_direct_debit_eur": null,
+ "welcome_credit_direct_debit_eur": 10.6,
  "welcome_credit_eur": 100.7,
  "welcome_credit_eur_per_kwh": 0.0159,
  "welcome_credit_excludes_night_meter": false,
@@ -128,6 +128,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

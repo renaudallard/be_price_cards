@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "62acf275887f69724e6c6a1b0787d84368dcf5e83a5c8fb26153f05eb585244c",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/aa024ae915d69335ec4633f826e485b21620002033f90af66af5fc7f2546b67a.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/INJECTION_MYCOMFORT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "b56bbca5a8c310e5788c37465fa0a60cd69bcdcb028ba008ca274c65796ba51d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/1e9417eadf45087844c65b9045c4f79d08fb510d7d92d870b003c491dafe733e.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT_ELECTRICITY_WAL_FR.pdf",
    "variant": "layout"
@@ -191,6 +191,7 @@
   "published_vat_rate": 0.0,
   "region_connection_fee": 0.0007000000000000001,
   "region_connection_fee_unavailable": false,
+  "renewables_signed": true,
   "vat_rate": 0.0,
   "wallonia_renewables": 0.0336
  },
@@ -207,6 +208,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

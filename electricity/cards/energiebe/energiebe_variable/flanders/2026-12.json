@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
    "text": "texts/2026-12/9f244ee41023dc3af0fd7189de31f37b031c556339a001e2d6acfffec5e6369f.txt",
@@ -11,21 +11,21 @@
   },
   {
    "pdf": "81a9d1cf9c84abde0d17073d560d7524295743002c15a3ab43771a17a5121d42",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/495c5b8bcdb139224c38a1fbeb32240ef31f778fa9a5a279a623e11704638c9e.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_variable_residential_653aaf132d_cfab6c1b95.pdf",
    "variant": "layout"
   },
   {
    "pdf": "81a9d1cf9c84abde0d17073d560d7524295743002c15a3ab43771a17a5121d42",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/c29870a3a299fc7c2e151b28d6dd6de474e1ae33d00899d182597fb0f7ca795a.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_variable_residential_653aaf132d_cfab6c1b95.pdf",
    "variant": "plain"
   },
   {
    "pdf": "81a9d1cf9c84abde0d17073d560d7524295743002c15a3ab43771a17a5121d42",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/b051f346a73f51691550db177c8c6d6880828ca1624ed4187d9f5fd043125555.txt",
    "url": "https://energie.blob.core.windows.net/cms/assets/elec_plus_injection_variable_residential_653aaf132d_cfab6c1b95.pdf",
    "variant": "words"
@@ -252,6 +252,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

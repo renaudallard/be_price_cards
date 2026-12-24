@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "pdf": "7fc326f182a8bfb3bf4d6c5e2c1e1efc7a6c8edb5346c23837b7c9301eaa33fc",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/3fd9c3562799c31ce0f61ed736b6350900b3ae1110ce6b1eb20401c576a71d7b.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2405-fr.pdf",
    "variant": "plain"
   },
   {
    "pdf": "526b9f078e90137ead750f9df76b7f6aa5bf4ea042520fa1af7ac109f8ab92cb",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/86e5bec7928e28cdf7565d3ef2fb6e0e79e11b9aff2332aad536ec1200afbcd7.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2406-fr.pdf",
    "variant": "plain"
@@ -193,6 +193,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

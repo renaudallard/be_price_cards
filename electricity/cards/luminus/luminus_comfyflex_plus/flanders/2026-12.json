@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
- "_seen_on": "2026-12-19",
+ "_schema_version": 102,
+ "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "db82e2e3e8b71251d1ab25be1bfe79b603ef870aaf70e92d14845c8132e1c3cb",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/6f9c8f6b6039dca1d28b306e4355261fe98849a7c6b4fa17629fe428933a6cbe.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex-plus&energyType=electricity&language=fr&tabValue=Flanders",
    "variant": "plain"
@@ -230,6 +230,7 @@
  "welcome_credit_kwh": 675.0,
  "welcome_credit_kwh_rate": 0.26899999999999996,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": true,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": "2026-12-01"

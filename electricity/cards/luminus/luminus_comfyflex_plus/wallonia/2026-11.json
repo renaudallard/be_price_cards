@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
    "pdf": "a748b285ac86e9f872783f8926266e4f003957672949e74d2325cd2dbc9d8ce0",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/1665fe455e68a86f3a424c9e4a10b5be83ab2a494551147b67f5d12389e475c6.txt",
    "url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfyflex-plus&energyType=electricity&language=fr&tabValue=Wallonia",
    "variant": "plain"
@@ -182,6 +182,7 @@
  "welcome_credit_kwh": 675.0,
  "welcome_credit_kwh_rate": 0.3029,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": true,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": "2026-11-01"

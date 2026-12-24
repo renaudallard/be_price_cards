@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-09-12",
  "_sources": [
   {
    "pdf": "9ecad998c31b067fd2eeac8881b0a47c5425c374b45336758d6b76db3553435f",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/23793f3b63a56bc2d59e935a99b076c02101b3c96fadc542998c3f64614817c2.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-052026-Offpeak-Bi0105-Fix.pdf",
    "variant": "plain"
@@ -174,6 +174,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

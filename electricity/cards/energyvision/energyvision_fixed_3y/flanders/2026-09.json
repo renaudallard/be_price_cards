@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-09-28",
  "_sources": [
   {
    "pdf": "2d835895945494953fb734928d5114ecd517648671f22589f3fd58dda69842e8",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-09/a343ef1870087abc819e4f82a03bb89f619d9cce17743af1e46bbd30875181b0.txt",
    "url": "https://www.energyvision.be/sites/default/files/inline-files/EV-0926-GS3JV-nl.pdf",
    "variant": "layout"
@@ -208,7 +208,8 @@
  "welcome_credit_kind": "pro_rata",
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
- "welcome_credit_lump_capped": false,
+ "welcome_credit_lump_capped": true,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

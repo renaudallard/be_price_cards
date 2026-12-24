@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-12-09",
  "_sources": [
   {
    "pdf": "7fcbb7328edf4d075ce3899ed842ee3064c8111257d9330fb8fe17bb4d3c46d4",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/9cd2c2cd3dc573508acab606d75e20e5b5b62fd3cafaafc98b87edef9aa15924.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_FLOW_R_GREEN_C_I_12_W_F&monthOffset=33&segment=R&language=F",
    "variant": "plain"
   },
   {
    "pdf": "623f9136d4408054f45edaff16a2f2a600c767de324830fb6c39d65e874f8564",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-12/edfd7253db0da5debc37411a2274f1f46eb54d3acc8013739107e121ed409b54.txt",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_FLOW_R_GREEN_C_I_12_W_F&monthOffset=34&segment=R&language=F",
    "variant": "plain"
@@ -207,6 +207,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
  "welcome_credit_signing_month": null

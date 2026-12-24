@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-19T11:00:27.226615+00:00",
+ "_cached_at": "2026-12-24T16:43:32.186243+00:00",
  "_probe_key": null,
- "_schema_version": 101,
+ "_schema_version": 102,
  "_seen_on": "2026-11-01",
  "_sources": [
   {
    "pdf": "fba8c5e0c9015388d52c273efca9e846ab943ed19cc01ab88d556887a6cb267f",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/d831f2fca4897dcff2f6231c0cdd52eae2cdca59971cdaa80d067941dc4edeb5.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-102026-Cosy0110.pdf",
    "variant": "plain"
   },
   {
    "pdf": "98c411f2076ab00444fe56faebd50fc55eeadc6cc1a2c84316128ae46608310d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=9ac55eaace26fcb8",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/55d5640a2f0dfeba51c897c44a55d92a3bcb3b327ef14ba22456f1c92b2c8131.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-112026-Cosy0111.pdf",
    "variant": "plain"
@@ -251,6 +251,7 @@
  "welcome_credit_kwh": null,
  "welcome_credit_kwh_rate": null,
  "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": true,
  "welcome_credit_signing_month": null
