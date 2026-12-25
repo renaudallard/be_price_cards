@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-25T13:22:34.429324+00:00",
+ "_cached_at": "2026-12-25T14:16:04.629675+00:00",
  "_probe_key": null,
- "_schema_version": 103,
+ "_schema_version": 104,
  "_seen_on": "2026-12-25",
  "_sources": [
   {
@@ -90,7 +90,7 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/62cdd738921f83e39f186f8eba308f76dad6e6631151822dcd49c53b1723a2cc.txt",
+   "text": "texts/2026-12/265777edecd611f72f0a5799e2de7132a71965841724007a9bcd52c74126b5f8.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-dynamisch",
    "variant": "text"
   },
@@ -266,6 +266,7 @@
   "vat_applies": false
  },
  "loyalty_discounts": [],
+ "minimum_fee": null,
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/Tariefkaart%20WW-VD-HH-2612.pdf",
@@ -302,5 +303,6 @@
  "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_rest_on_leaving": false,
  "welcome_credit_signing_month": null
 }

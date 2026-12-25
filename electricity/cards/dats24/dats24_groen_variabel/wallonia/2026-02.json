@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-25T13:22:34.429324+00:00",
+ "_cached_at": "2026-12-25T14:16:04.629675+00:00",
  "_probe_key": null,
- "_schema_version": 103,
+ "_schema_version": 104,
  "_seen_on": "2026-11-08",
  "_sources": [
   {
@@ -128,6 +128,7 @@
  "green_option_eur_per_kwh": null,
  "injection": null,
  "loyalty_discounts": [],
+ "minimum_fee": null,
  "network_year": null,
  "publication_label": "februari 2026",
  "source_url": "https://api.colruytgroup.com/api/static/dats24/parameters/site/2026/ELEK/NL/Elektriciteit%20Groen%20Variabel%20-%20Versie%2002%202026.pdf",
@@ -179,5 +180,6 @@
  "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_rest_on_leaving": false,
  "welcome_credit_signing_month": "2026-02-01"
 }

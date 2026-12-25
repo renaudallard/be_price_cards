@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-25T13:22:34.429324+00:00",
+ "_cached_at": "2026-12-25T14:16:04.629675+00:00",
  "_probe_key": null,
- "_schema_version": 103,
+ "_schema_version": 104,
  "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/938bfed4e98848efa724f41f71fd41e7edda5fd5d5ae0cf9cd87d67543021129.txt",
+   "text": "texts/2026-12/30f36ea206d77b2d5b98078ef46583584db43aaab5085d6a85f207243176cbe7.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\")]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..29]')]",
    "variant": "text"
   },
@@ -181,6 +181,7 @@
   "vat_applies": false
  },
  "loyalty_discounts": [],
+ "minimum_fee": null,
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://cdn.sanity.io/files/8navd656/production-be/dee201beb78e52297b41eef741a1edea3b62a1f6.pdf",
@@ -216,5 +217,6 @@
  "welcome_credit_new_customers": false,
  "welcome_credit_pct_of_energy": null,
  "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_rest_on_leaving": false,
  "welcome_credit_signing_month": null
 }
