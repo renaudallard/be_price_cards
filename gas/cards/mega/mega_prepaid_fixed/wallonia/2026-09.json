@@ -54,6 +54,12 @@
   "kind": "fixed",
   "price": 0.0782
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2026-09",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-092026-Prepaid0109-Fix.pdf",

@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/3d944236ec0a0ac12f8454f9fd3cd6ad89cca8cb9eed4f556d9e4df7f8cf5ab3.txt",
+   "text": "texts/2026-12/398cc7c763c4a2f1b29b6455f7cb86a3a01ffe2fae63c5bf3ce92d6a83f6a19e.txt",
    "url": "https://www.power2you.be/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

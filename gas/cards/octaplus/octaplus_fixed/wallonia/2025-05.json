@@ -34,6 +34,12 @@
   "kind": "fixed",
   "price": 0.053899999999999997
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2025-05",
  "schema": 3,
  "source_url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2025-05+G+OCTA%2BFIXED+RE+WL+FR.pdf",

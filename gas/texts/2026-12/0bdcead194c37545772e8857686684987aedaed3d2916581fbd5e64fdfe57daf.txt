@@ -26,7 +26,7 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/43/178dbc7/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "c4170984097805145121aaaa1ebf928f15ca44b6o1829552763",
+                csrf_token: "af4fed74f61683a9be39c1c78ce0fa2e1adeb193o1829755993",
                 debug: "",
             };
         </script>
@@ -288,7 +288,7 @@ Top klantenservice
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="c4170984097805145121aaaa1ebf928f15ca44b6o1829552763"/>
+                <input type="hidden" name="csrf_token" value="af4fed74f61683a9be39c1c78ce0fa2e1adeb193o1829755993"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -310,7 +310,7 @@ Top klantenservice
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="c4170984097805145121aaaa1ebf928f15ca44b6o1829552763"/>
+                <input type="hidden" name="csrf_token" value="af4fed74f61683a9be39c1c78ce0fa2e1adeb193o1829755993"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>
@@ -417,7 +417,7 @@ Top klantenservice
                             <p class="mb-2">
                                 <strong>evident energie</strong>
                             </p>
-                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3e575058517e5b48575a5b504a5b505b4c59575b105c5b">[email&#160;protected]</a>
+                            <p class="mb-2">015 64 49 49<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c1a8afa7ae81a4b7a8a5a4afb5a4afa4b3a6a8a4efa3a4">[email&#160;protected]</a>
                                 <br/>
                             </p>
                         </div></div>

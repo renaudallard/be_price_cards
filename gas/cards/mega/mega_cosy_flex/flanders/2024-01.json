@@ -29,6 +29,12 @@
   "settled": false,
   "vat_grossed": []
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2024-01",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-012024-Cosy.pdf",

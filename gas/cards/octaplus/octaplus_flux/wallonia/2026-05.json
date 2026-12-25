@@ -44,6 +44,12 @@
    "base"
   ]
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": false,
+  "on_change": false
+ },
  "publication_label": "2026-05",
  "schema": 3,
  "source_url": "https://srv.octaplus.be/websiterest/getTariffSheet?Canal=website&RequestedPDF=2026-05+G+OCTA%2BFLUX+RE+WL+FR.pdf",

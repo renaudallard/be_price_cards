@@ -36,6 +36,12 @@
   "kind": "fixed",
   "price": 0.056799999999999996
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2025-11",
  "schema": 3,
  "source_url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2025_11_MYCOMFORT-FIXED_GAS_BXL_FR.pdf",

@@ -145,6 +145,12 @@
    "base"
   ]
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-07",
  "schema": 3,
  "source_url": "https://energie.blob.core.windows.net/cms/assets/Juli_Tariefkaart_Energie_be_Variabel_NG_Res_ff6c605b76.pdf",

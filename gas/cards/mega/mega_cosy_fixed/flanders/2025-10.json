@@ -167,6 +167,12 @@
   "kind": "fixed",
   "price": 0.051399999999999994
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2025-10",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-102025-Cosy0110-Fixed.pdf",

@@ -135,6 +135,12 @@
   "kind": "fixed",
   "price": 0.043
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-01",
  "schema": 3,
  "source_url": "https://energie.blob.core.windows.net/cms/assets/Januari_Tariefkaart_Energie_be_Vast_Ng_Res_300ca017fc.pdf",

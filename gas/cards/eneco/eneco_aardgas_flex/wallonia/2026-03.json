@@ -53,6 +53,12 @@
   "settled": false,
   "vat_grossed": []
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-03",
  "schema": 3,
  "source_url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012603_NL_ENECO_GAS_FLEX.pdf",

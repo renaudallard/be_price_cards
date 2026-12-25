@@ -32,6 +32,12 @@
   "kind": "fixed",
   "price": 0.053200000000000004
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2025-06",
  "schema": 3,
  "source_url": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_ng_fr_202506.pdf",

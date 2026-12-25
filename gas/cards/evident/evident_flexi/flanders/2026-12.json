@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/ee6af018e4a9acb7320c7484a3f431af17ad8b34d9aa9bda974fcd87585972e4.txt",
+   "text": "texts/2026-12/0bdcead194c37545772e8857686684987aedaed3d2916581fbd5e64fdfe57daf.txt",
    "url": "https://www.evidentenergie.be/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

@@ -141,6 +141,12 @@
    "price"
   ]
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-07",
  "schema": 3,
  "source_url": "https://www.belvus.be/public/tariefkaarten/2026-07/Tariefkaart_SmartPlus_GAS.pdf",

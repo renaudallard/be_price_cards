@@ -54,6 +54,12 @@
   "kind": "fixed",
   "price": 0.1139
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-11",
  "schema": 3,
  "source_url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYESSENTIAL-FIXED_GAS_WAL_FR.pdf",

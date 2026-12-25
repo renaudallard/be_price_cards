@@ -146,6 +146,12 @@
    "price"
   ]
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-10",
  "schema": 3,
  "source_url": "https://www.smappeesmiles.be/web/content/xx.product.group.tariff.card/1907/file",

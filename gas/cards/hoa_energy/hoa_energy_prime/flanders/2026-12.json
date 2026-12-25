@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/6cee7262ae7434050eda65078220d1f5ec24bf0cb94cfdcc2d22bd789195d5be.txt",
+   "text": "texts/2026-12/c8a5698780e7bfc28239133edb36fc0e253c64ab6dcc86159a6712bf51a520bb.txt",
    "url": "https://www.hoa.energy/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

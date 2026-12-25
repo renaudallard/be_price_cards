@@ -41,6 +41,12 @@
   "kind": "fixed",
   "price": 0.063
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2026-05",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-052026-Cosy0105-Fixed.pdf",

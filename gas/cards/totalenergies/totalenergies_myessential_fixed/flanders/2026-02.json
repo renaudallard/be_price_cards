@@ -162,6 +162,12 @@
   "kind": "fixed",
   "price": 0.047400000000000005
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-02",
  "schema": 3,
  "source_url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_2_MYESSENTIAL-FIXED_GAS_VL_FR.pdf",

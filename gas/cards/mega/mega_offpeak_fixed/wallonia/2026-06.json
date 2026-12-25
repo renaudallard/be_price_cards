@@ -54,6 +54,12 @@
   "kind": "fixed",
   "price": 0.061900000000000004
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2026-06",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-062026-Offpeak-Bi0106-Fix.pdf",

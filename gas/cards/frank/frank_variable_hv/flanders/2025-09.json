@@ -142,6 +142,12 @@
   "settled": false,
   "vat_grossed": []
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2025-09",
  "schema": 3,
  "source_url": "https://cdn.sanity.io/files/8navd656/production-be/4b16ff33e16998c9d8ed2ef493badd9e89ca3b04.pdf",

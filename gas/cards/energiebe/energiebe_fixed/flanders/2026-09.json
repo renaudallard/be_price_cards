@@ -135,6 +135,12 @@
   "kind": "fixed",
   "price": 0.0806
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-09",
  "schema": 3,
  "source_url": "https://energie.blob.core.windows.net/cms/assets/VAST_Energie_be_RES_GAS_pdf_276e3f8ac3.pdf",

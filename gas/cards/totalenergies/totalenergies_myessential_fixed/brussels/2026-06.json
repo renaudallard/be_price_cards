@@ -36,6 +36,12 @@
   "kind": "fixed",
   "price": 0.0727
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-06",
  "schema": 3,
  "source_url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/2026_6_MYESSENTIAL-FIXED_GAS_BXL_FR.pdf",

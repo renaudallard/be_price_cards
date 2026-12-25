@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/51b673b99504477e491051ede2a9d4452464f3750aa777b549d393bae1e048e7.txt",
+   "text": "texts/2026-12/9d698067c8c122dca48c2e4038893af56ac2bfc1f1b8a73569ad2c73d7edfd5e.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
@@ -36,6 +36,12 @@
   "fee": 47.88,
   "kind": "fixed",
   "price": 0.10400000000000001
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

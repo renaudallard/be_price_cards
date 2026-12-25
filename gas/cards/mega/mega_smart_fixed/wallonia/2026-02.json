@@ -59,6 +59,12 @@
   "kind": "fixed",
   "price": 0.0487
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2026-02",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-022026-Smart0102-Fixed.pdf",

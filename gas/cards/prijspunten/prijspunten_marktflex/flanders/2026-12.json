@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/67f8468d5b5fb511662235f23e3e8f6edf6e9e954f58d7adea4c145c3030d8f5.txt",
+   "text": "texts/2026-12/76212bcccf49c6f904b7c182df58b236603b2bd85e6d543a4191ba0207332591.txt",
    "url": "https://www.prijspuntenenergie.be/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

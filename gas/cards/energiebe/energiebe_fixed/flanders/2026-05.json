@@ -135,6 +135,12 @@
   "kind": "fixed",
   "price": 0.0616
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-05",
  "schema": 3,
  "source_url": "https://energie.blob.core.windows.net/cms/assets/Mei_Tariefkaart_Energie_be_Vast_NG_Res_0bff1073a3.pdf",

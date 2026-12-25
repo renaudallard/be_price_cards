@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/1a8e8069d368f77bdde5da7601224c8fe2ac8ad58f0595b0e95a2b94d6ae808f.txt",
+   "text": "texts/2026-12/acc1429bee8dbe5971d36ecf7940522c2fdc3e6c983de6359c13c2b2bb92abca.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
@@ -166,6 +166,12 @@
   "fee": 145.0,
   "kind": "fixed",
   "price": 0.0933
+ },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
  },
  "publication_label": "2026-12",
  "schema": 3,

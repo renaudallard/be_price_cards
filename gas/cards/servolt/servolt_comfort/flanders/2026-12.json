@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/5c1cccb4e50841da31db0ea933cee7a91a5082da2c86a38a0dee503ca773466b.txt",
+   "text": "texts/2026-12/6988b7c80a8f4cb0115c673a2b413f450a84c96552485d814ea0bc3f799f8ab3.txt",
    "url": "https://www.servoltenergie.be/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

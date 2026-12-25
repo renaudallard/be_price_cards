@@ -1,13 +1,13 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/58b56704623597f55e5e6e28af301c75169b48f22c81ba3370b07bbcb1d0e9da.txt",
+   "text": "texts/2026-12/cef7c6baaac98aea15bc9ceb7a1996aafb2c3b14cb1a22ed23d01f85490c1a23.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Gas*\" && originalFilename match \"*Oktober*\" && originalFilename match \"*2026*\"]{originalFilename,url,_createdAt}')]",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/b33ba448ea05a95ef6c215bfe03429fa52578bbcc58de3479c4ce4cc1fb4d27e.txt",
+   "text": "texts/2026-12/615f06f39830512e84ffa6a03407c6101a472ebcf055df51e5d91513ab3e83f9.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Gas*\"]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..39]')]",
    "variant": "text"
   },
@@ -155,6 +155,12 @@
   "vat_grossed": []
  },
  "fee_waived_months": 12,
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-12",
  "schema": 3,
  "source_url": "https://cdn.sanity.io/files/8navd656/production-be/6fd1cc7de2715f9aabea39d19c9accb80a4f46fa.pdf",

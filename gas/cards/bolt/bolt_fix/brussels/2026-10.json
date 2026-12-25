@@ -37,6 +37,12 @@
   "kind": "fixed",
   "price": 0.08960000000000001
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-10",
  "schema": 3,
  "source_url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202610.pdf",

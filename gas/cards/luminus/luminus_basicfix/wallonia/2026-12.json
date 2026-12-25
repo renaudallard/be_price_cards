@@ -1,5 +1,5 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "pdf": "16537c14c82482ee14158a440b9536839e5ab32989f926f4f6314fbf0f875b31",
@@ -53,6 +53,12 @@
   "fee": 20.0,
   "kind": "fixed",
   "price": 0.0941
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

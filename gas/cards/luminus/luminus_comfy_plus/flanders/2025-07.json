@@ -167,6 +167,12 @@
   "kind": "fixed",
   "price": 0.07400000000000001
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2025-07",
  "schema": 3,
  "source_url": "https://www.luminus.be/api/pricelist/pdf?language=FR&productId=a1p0800000BygAwAAJ&date=2025-07&region=Flanders&inline=true",

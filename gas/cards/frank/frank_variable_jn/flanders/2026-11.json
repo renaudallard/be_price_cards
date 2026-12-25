@@ -155,6 +155,12 @@
   "vat_grossed": []
  },
  "fee_waived_months": 12,
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
+ },
  "publication_label": "2026-11",
  "schema": 3,
  "source_url": "https://cdn.sanity.io/files/8navd656/production-be/3c6ee02fddfc2954dc68aca1e5ca82d80217014c.pdf",

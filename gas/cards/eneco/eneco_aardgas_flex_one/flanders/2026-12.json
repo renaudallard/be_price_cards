@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/f02f6878e8314488ad6989312d4fc87016daf9d98c508b1505fb279c2850befb.txt",
+   "text": "texts/2026-12/16c10c1084f03fb3c3cea74b794d8270655e0b6edac8f9d945845e42105ec9f8.txt",
    "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten/",
    "variant": "text"
   },
@@ -141,6 +141,12 @@
   "price": 0.09939999999999999,
   "settled": false,
   "vat_grossed": []
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

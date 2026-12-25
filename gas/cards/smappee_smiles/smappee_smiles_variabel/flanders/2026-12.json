@@ -1,8 +1,8 @@
 {
- "_seen_on": "2026-12-23",
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/cd3a127f27d064349c0440a7ad11d87bb3aa1edd8c77a7a47d20e06c5c9d0825.txt",
+   "text": "texts/2026-12/4a18a5e93fa95f141007164755f5a90774b11e22019407d6cfbbeb8a2d16f6af.txt",
    "url": "https://www.smappeesmiles.be/products",
    "variant": "text"
   },
@@ -145,6 +145,12 @@
    "base",
    "price"
   ]
+ },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 6,
+  "new_customer": true,
+  "on_change": false
  },
  "publication_label": "2026-12",
  "schema": 3,

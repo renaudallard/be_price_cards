@@ -135,6 +135,12 @@
   "kind": "fixed",
   "price": 0.10490000000000001
  },
+ "minimum_fee": {
+  "each_year": false,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2026-11",
  "schema": 3,
  "source_url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Zeker%20%26%20Vast%20Gas_Residential.pdf",

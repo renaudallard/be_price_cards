@@ -54,6 +54,12 @@
   "kind": "fixed",
   "price": 0.0605
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2025-03",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-032025-Prepaid-Fix.pdf",

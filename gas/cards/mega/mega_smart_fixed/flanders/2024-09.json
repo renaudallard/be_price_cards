@@ -22,6 +22,12 @@
   "kind": "fixed",
   "price": 0.06309999999999999
  },
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
  "publication_label": "2024-09",
  "schema": 3,
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-092024-Smart0109-Fixed.pdf",
