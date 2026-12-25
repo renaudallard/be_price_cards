@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/1ed085b79331f66e845f8f700132fe5a61c047d4d0bb6db3b36ceb4b649c92e7.txt",
+   "text": "texts/2026-12/938bfed4e98848efa724f41f71fd41e7edda5fd5d5ae0cf9cd87d67543021129.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\")]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..29]')]",
    "variant": "text"
   },
@@ -180,6 +180,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://cdn.sanity.io/files/8navd656/production-be/dab9742faeb39651bc3799485b2f7de5b6810a46.pdf",

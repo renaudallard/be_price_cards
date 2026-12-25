@@ -635,7 +635,7 @@
         </div>
 <div class="js-form-item form-item js-form-type-date form-item-birth-date js-form-item-birth-date">
       <label for="edit-birth-date">Je geboortedatum</label>
-        <input max="2008-12-24" data-max-year="2008" type="date" data-drupal-selector="edit-birth-date" data-msg-max="The value in Je geboortedatum has to be less than 2008-12-24." data-msg-required="Je geboortedatum is een verplicht veld." id="edit-birth-date" name="birth_date" value="" class="form-date" data-drupal-states="{&quot;required&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022solar_panels\u0022]&quot;:{&quot;checked&quot;:true}}}" />
+        <input max="2008-12-25" data-max-year="2008" type="date" data-drupal-selector="edit-birth-date" data-msg-max="The value in Je geboortedatum has to be less than 2008-12-25." data-msg-required="Je geboortedatum is een verplicht veld." id="edit-birth-date" name="birth_date" value="" class="form-date" data-drupal-states="{&quot;required&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022solar_panels\u0022]&quot;:{&quot;checked&quot;:true}}}" />
 
         </div>
 <div class="js-form-item form-item js-form-type-email form-item-email js-form-item-email">
@@ -761,7 +761,7 @@
         </div>
 <div data-drupal-states="{&quot;visible&quot;:{&quot;:input[name=\u0022contract_reason\u0022]&quot;:{&quot;checked&quot;:true}}}" class="js-webform-states-hidden js-form-item form-item js-form-type-date form-item-contract-supplier-change-start-date js-form-item-contract-supplier-change-start-date">
       <label for="edit-contract-supplier-change-start-date">Startdatum</label>
-        <input min="2027-01-14" data-min-year="2027" type="date" data-drupal-selector="edit-contract-supplier-change-start-date" data-msg-min="The value in Startdatum has to be greater than 2027-01-14." data-msg-required="Startdatum is een verplicht veld." id="edit-contract-supplier-change-start-date" name="contract_supplier_change_start_date" value="" class="form-date" data-drupal-states="{&quot;visible&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022contract_reason\u0022]&quot;:{&quot;checked&quot;:true}},&quot;required&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022contract_reason\u0022]&quot;:{&quot;checked&quot;:true}}}" />
+        <input min="2027-01-15" data-min-year="2027" type="date" data-drupal-selector="edit-contract-supplier-change-start-date" data-msg-min="The value in Startdatum has to be greater than 2027-01-15." data-msg-required="Startdatum is een verplicht veld." id="edit-contract-supplier-change-start-date" name="contract_supplier_change_start_date" value="" class="form-date" data-drupal-states="{&quot;visible&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022contract_reason\u0022]&quot;:{&quot;checked&quot;:true}},&quot;required&quot;:{&quot;.webform-submission-subscribe-nrj-paragraph-7017-add-form :input[name=\u0022contract_reason\u0022]&quot;:{&quot;checked&quot;:true}}}" />
 
         </div>
 
@@ -783,15 +783,15 @@
 
 </div>
 <div class="recaptcha-v3-policy">This site is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank">Terms of Service</a> apply.</div><input data-drupal-selector="edit-antibot-key" type="hidden" name="antibot_key" value="" />
-<input data-drupal-selector="edit-honeypot-time" type="hidden" name="honeypot_time" value="A3d9WTGveG8zGOqX3m_B78y1MqLoO5ChOtABqLK82cY" />
-<input autocomplete="off" data-drupal-selector="form-cktsczx6ezug2rbhvr9smdlwx2pxeaj20lxfalfogu0" type="hidden" name="form_build_id" value="form-CktscZX6EzuG2RBhVr9SMDlwx2PXeAJ20lXfalFOgU0" />
+<input data-drupal-selector="edit-honeypot-time" type="hidden" name="honeypot_time" value="2PspfaRyNvIgymhvp0rjfVMaglrGxi8uw55KBj_sF6E" />
+<input autocomplete="off" data-drupal-selector="form-lvpb-abget-grtxfqsnpdpfguvcpljxwotg6t6cu-7g" type="hidden" name="form_build_id" value="form-LVPb_ABgET-grtxfqSnPdpFGUVCPLJXWotG6t6CU-7g" />
 <input data-drupal-selector="edit-webform-submission-subscribe-nrj-paragraph-7017-add-form" type="hidden" name="form_id" value="webform_submission_subscribe_nrj_paragraph_7017_add_form" />
 
 
                       <div  data-drupal-selector="edit-captcha" class="captcha captcha-type-challenge--recaptcha-v3">
                   <div class="captcha__element">
-            <input data-drupal-selector="edit-captcha-sid" type="hidden" name="captcha_sid" value="938706" />
-<input data-drupal-selector="edit-captcha-token" type="hidden" name="captcha_token" value="FV6ASP4ptSDeo0ZFCcXAj36jFsg0FR0kA3CRRKHpEt8" />
+            <input data-drupal-selector="edit-captcha-sid" type="hidden" name="captcha_sid" value="938969" />
+<input data-drupal-selector="edit-captcha-token" type="hidden" name="captcha_token" value="Iq4VgmKUJUaqyjQ2vmREPvT0Rq4Z_GC388omB9t03mA" />
 <input id="recaptcha-v3-token" class="recaptcha-v3-token" data-recaptcha-v3-action="recaptcha_v3" data-recaptcha-v3-site-key="6LfiUmIeAAAAAAe8Nisj2ME17FvtB_rBJ91n1DyL" data-drupal-selector="edit-captcha-response" type="hidden" name="captcha_response" value="" />
 <input data-drupal-selector="edit-is-recaptcha-v3" type="hidden" name="is_recaptcha_v3" value="1" />
 

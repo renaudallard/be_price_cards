@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-24T18:33:21.492364+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
+ "_schema_version": 103,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -212,6 +212,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "avril 2025",
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-042025-Cosy2304.pdf",

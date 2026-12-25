@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "pdf": "e64913ed9dd739722bcdf59168203d1c27b8b8e90dff63de15bb7de46a59746c",
@@ -129,6 +129,18 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [
+  {
+   "after_months": 12,
+   "excludes_night_meter": false,
+   "pct_of_energy": 0.05
+  },
+  {
+   "after_months": 24,
+   "excludes_night_meter": false,
+   "pct_of_energy": 0.1
+  }
+ ],
  "network_year": null,
  "publication_label": "décembre 2026",
  "source_url": "https://www.luminus.be/api-next/get-pricelist/?documentSlug=comfy-plus&energyType=electricity&language=fr&tabValue=Wallonia",

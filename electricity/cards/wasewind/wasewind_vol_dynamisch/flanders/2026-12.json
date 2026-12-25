@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,7 +90,7 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/403d8dff435fb994f17406d415b376f13aaacb6964f9e0b1091c69f25b8c366f.txt",
+   "text": "texts/2026-12/767ef441305738971d0836aa916331504d6fb6ef82ba5b276c84c8aef63f3ded.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vol-dynamisch",
    "variant": "text"
   },
@@ -265,6 +265,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/Tariefkaart%20WW-DY-HH-2612.pdf",

@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "pdf": "f618f7b746f1b9c5ecdbf234cc3144e283055edb498b249818b8033cfa4275b1",
@@ -182,6 +182,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://energie-production-api.azurewebsites.net/api/v1/data/document?key=DynamicTariffs",

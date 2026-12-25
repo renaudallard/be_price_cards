@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/710def34ea259b64422cc5daf22d922ac55ec7a36f5755cfc5dfd42ff1f17764.txt",
+   "text": "texts/2026-12/b7b071a5d87db82fc756a21cb423e08a3a054ee48182f185bfecb2d0aef2a68c.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
@@ -182,6 +182,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "décembre 2026",
  "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart1112-Fixed.pdf",

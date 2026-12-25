@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
-   "text": "texts/2026-12/2279d3f41c197f1c2acc30867242d696d756f23f148a82167b4f195bfe8fa03a.txt",
+   "text": "texts/2026-12/4efddff5c182e374747934e12affd6e579324e4104a7c079414451eb530982ef.txt",
    "url": "https://www.ebem.be/tarieven/",
    "variant": "text"
   },
@@ -180,6 +180,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "2026-12",
  "source_url": "https://www.ebem.be/media/kdefe2ul/ebem_tariefkaart-dynamic-12-2026.pdf",

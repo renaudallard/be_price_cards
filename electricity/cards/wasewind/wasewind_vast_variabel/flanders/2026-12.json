@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,7 +90,7 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/8897858fdc3563de6e03e66135b88faea71fe3ffee1c988b0d0d960c7147c423.txt",
+   "text": "texts/2026-12/57b5af2c50c5fa340e895ebf5eec0e84bf2fca4f73d6d15184efb995592bd314.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-variabel",
    "variant": "text"
   },
@@ -286,6 +286,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "december 2026",
  "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/Tariefkaart%20WW-VV-HH-2612.pdf",

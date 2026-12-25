@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,7 +90,7 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/2d9a176ff48f671cd064a8f38770ed5bc288720e651c964fa261c40cc0cc8f5c.txt",
+   "text": "texts/2026-12/ad34813e550409154ae6d48f6d8a50f3a1af1b0445dd2c10615cf576b770997b.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2027-incl.-btw-vast",
    "variant": "text"
   },
@@ -267,6 +267,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "januari 2027",
  "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202027/Tariefkaart%20WW-V-HH-2700.pdf",

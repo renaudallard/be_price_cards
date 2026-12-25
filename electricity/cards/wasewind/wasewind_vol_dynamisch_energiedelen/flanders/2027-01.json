@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-24T16:43:32.186243+00:00",
+ "_cached_at": "2026-12-25T13:22:34.429324+00:00",
  "_probe_key": null,
- "_schema_version": 102,
- "_seen_on": "2026-12-24",
+ "_schema_version": 103,
+ "_seen_on": "2026-12-25",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,7 +90,7 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/6b047a33ed8454691a49fe92bf34ba367d64e7f7f34cd14b42d103a749d7c1d0.txt",
+   "text": "texts/2026-12/6cae89250713d367fbdb00ec98b6d50e68661ad7d1b0b26d8f5c5c685b6ebe37.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2027-incl.-btw-vol-dynamisch-energiedelen",
    "variant": "text"
   },
@@ -272,6 +272,7 @@
   "transition": null,
   "vat_applies": false
  },
+ "loyalty_discounts": [],
  "network_year": null,
  "publication_label": "januari 2027",
  "source_url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202027/Tariefkaart%20WW-DYE-HH-A-2701.pdf",
