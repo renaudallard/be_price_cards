@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-25T14:16:04.629675+00:00",
+ "_cached_at": "2026-12-27T22:22:03.856078+00:00",
  "_probe_key": null,
- "_schema_version": 104,
+ "_schema_version": 105,
  "_seen_on": "2026-10-11",
  "_sources": [
   {
@@ -187,7 +187,7 @@
   "base_peak": 0.0005,
   "base_transition": null,
   "bi_hourly": true,
-  "current": 0.08223000000000001,
+  "current": 0.09935000000000001,
   "factor": 0.6320000000000001,
   "factor_offpeak": 0.306,
   "factor_peak": 0.744,
@@ -195,10 +195,11 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0.0500 + (0.0632 x EPEXDAM) c€/kWh",
+  "index_realised": 0.15640822784810124,
   "minimum": null,
   "month_indexed": true,
-  "offpeak": 0.040069999999999995,
-  "peak": 0.09670999999999999,
+  "offpeak": 0.04836091772151898,
+  "peak": 0.11686772151898732,
   "slot_indexed": false,
   "spp_indexed": false,
   "transition": null,

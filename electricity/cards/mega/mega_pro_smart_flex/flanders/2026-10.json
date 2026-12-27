@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-25T14:16:04.629675+00:00",
+ "_cached_at": "2026-12-27T22:22:03.856078+00:00",
  "_probe_key": null,
- "_schema_version": 104,
+ "_schema_version": 105,
  "_seen_on": "2026-11-01",
  "_sources": [
   {
@@ -16,6 +16,13 @@
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
    "text": "texts/2026-11/0366c54f2f1a37470445eb9e911d6f7549e612e44cc9c46d67705818240cb710.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-112026-Smart0111.pdf",
+   "variant": "plain"
+  },
+  {
+   "pdf": "011e9179fc5e1b4e06a69e55138dad520c7c1bba4309d54eff7bdbd2c9ff7fc6",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "text": "texts/2026-11/051db58471f09a68deae5ffc2fd3a7cd1ce04b466fa42dc4d18d52093024a72d.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-112026-Smart0111.pdf",
    "variant": "plain"
   }
  ],
@@ -171,6 +178,7 @@
   "impact_eco": null,
   "impact_medium": null,
   "impact_pic": null,
+  "index_realised": 0.1818837314105453,
   "month_indexed": false,
   "offpeak": 0.20920000000000002,
   "peak": 0.254,

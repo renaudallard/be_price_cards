@@ -895,13 +895,6 @@
       "via": "archive"
     }
   ],
-  "engie/engie_empower_variable/flanders/2025-06": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_I_00_V_F&monthOffset=18&segment=R&language=F",
-      "pdf": "c17b2a55942e069901e459a1cc7b11d53a5e2b04632a9d3b64d414243482f1f8",
-      "via": "archive"
-    }
-  ],
   "engie/engie_empty_house/brussels/2023-12": [
     {
       "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=36&segment=R&language=F",
@@ -920,13 +913,6 @@
     {
       "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=36&segment=R&language=F",
       "pdf": "e1670db920f8814a2eae8824484500967516a02494dbdd90638d431c9333a121",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_pro_empower_variable/flanders/2025-06": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_P_GREEN_C_I_00_V_F&monthOffset=18&segment=P&language=F",
-      "pdf": "a7187b5df967d4b5715e83ba26cba294dfbeb0f9a79bab27cfba8bbc9a06d58e",
       "via": "archive"
     }
   ],
