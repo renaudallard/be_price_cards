@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-25",
+ "_seen_on": "2026-12-28",
  "_sources": [
   {
-   "text": "texts/2026-12/6988b7c80a8f4cb0115c673a2b413f450a84c96552485d814ea0bc3f799f8ab3.txt",
+   "text": "texts/2026-12/a422fc5f46c183e4e06b22882afc8816d72594d37ee4688bcb3ae8fb263ad11a.txt",
    "url": "https://www.servoltenergie.be/products",
    "variant": "text"
   },
   {
    "pdf": "adb129cbd5a4319c0b9b8e86619057aee9b8e4b31e0e2af054472b649562c83a",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=252af442a8c19f0f",
    "text": "texts/2026-12/cef88988b7911ada120f9e44ff65457c4b07c5fa924336a5f9cbdbdb1ded21cd.txt",
    "url": "https://www.servoltenergie.be/web/content/xx.product.group.tariff.card/2039/file",
    "variant": "plain"

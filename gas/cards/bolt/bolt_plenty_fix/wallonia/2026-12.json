@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-25",
+ "_seen_on": "2026-12-28",
  "_sources": [
   {
-   "text": "texts/2026-12/9d698067c8c122dca48c2e4038893af56ac2bfc1f1b8a73569ad2c73d7edfd5e.txt",
+   "text": "texts/2026-12/d9aabf627f614e82481a77adbbc64adbfce501a2c0fd024b9e5467d37c6a8a7e.txt",
    "url": "https://www.boltenergie.be/fr/listes-des-prix",
    "variant": "text"
   },
   {
    "pdf": "9cb25d67bb70b28974bbd9a77e28ba1e8e42fe351d93549911c1307a1a9189c4",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=eb7335795783dc45",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=252af442a8c19f0f",
    "text": "texts/2026-12/0a8f8aa736972ac03c982e6fd5c49ee440fb75dbf7a14a5047945b8dc7affc4f.txt",
    "url": "https://cdn.prod.backend.boltenergie.be/pdf/bolt/pricelists/2026/plenty_fix_res_ng_fr_wal_20261201.pdf",
    "variant": "layout"

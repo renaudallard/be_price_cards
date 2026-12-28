@@ -1,0 +1,77 @@
+{
+ "_seen_on": "2026-12-28",
+ "_sources": [
+  {
+   "pdf": "6386ba907faff54fa7c11a33402505e525a92a888bf6c890118fda85add440a9",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=252af442a8c19f0f",
+   "text": "texts/2026-12/9f1304e35297e6cdc501dd24d027a7283aafa3473eb8a3b6f069f09c44369441.txt",
+   "url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_12.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "archive",
+ "contract": "bolt_variable",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     31.91,
+     0.04198
+    ],
+    "t2": [
+     140.93,
+     0.021150000000000002
+    ]
+   },
+   "transport": 0.0016539999999999999
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     34.59,
+     0.0464
+    ],
+    "t2": [
+     122.05,
+     0.02259
+    ]
+   },
+   "transport": 0.0016539999999999999
+  }
+ },
+ "energy": {
+  "base": 0.011554,
+  "factor": 0.0011554,
+  "fee": 131.88,
+  "formula": "TTF * 1,09 + 10,90",
+  "index": "TTF",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.0516,
+  "settled": false,
+  "vat_grossed": [
+   "factor",
+   "base"
+  ]
+ },
+ "publication_label": "2026-07",
+ "schema": 3,
+ "source_url": "https://files.boltenergie.be/pricelists/var/bolt_res_ng_fr_12.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010580000000000001,
+  "excise": [
+   [
+    null,
+    0.008723999999999999
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": null
+}
