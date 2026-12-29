@@ -1,11 +1,11 @@
 {
- "_cached_at": "2026-12-27T22:22:03.856078+00:00",
+ "_cached_at": "2026-12-29T13:58:49.453692+00:00",
  "_probe_key": null,
- "_schema_version": 105,
- "_seen_on": "2026-12-27",
+ "_schema_version": 106,
+ "_seen_on": "2026-12-29",
  "_sources": [
   {
-   "text": "texts/2026-12/1ed085b79331f66e845f8f700132fe5a61c047d4d0bb6db3b36ceb4b649c92e7.txt",
+   "text": "texts/2026-12/938bfed4e98848efa724f41f71fd41e7edda5fd5d5ae0cf9cd87d67543021129.txt",
    "url": "https://8navd656.api.sanity.io/v2023-01-01/data/query/production-be?[('query', '*[_type==\"sanity.fileAsset\" && originalFilename match \"*Dynamisch*\" && !(originalFilename match \"*Gas*\")]{originalFilename,url,_createdAt} | order(_createdAt desc)[0..29]')]",
    "variant": "text"
   },

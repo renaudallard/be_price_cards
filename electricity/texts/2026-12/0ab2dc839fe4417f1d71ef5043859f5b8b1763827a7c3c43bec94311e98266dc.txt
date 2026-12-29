@@ -549,7 +549,7 @@
 					function resetNewsSubscribe(obj) { if (obj.value == "") { obj.value = "Geef hier uw emailadres in"; } }
                     function submitNewsSubscribe() {
                         var mail = $("#txtMailNewsSubscribe").val();
-						var check = "018d0c6c1ecb015edd4a0f6a6e44be532c447f20";
+						var check = "292ebd5e20f3a26324c1e06ffc7afd6b3decc45f";
 						window.location.href = "https://mijn.ebem.be/Subscribe.aspx?mail=" + mail + "&check=" + encodeURIComponent(check);
                     }
                             </script>
