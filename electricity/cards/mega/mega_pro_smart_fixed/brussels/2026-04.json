@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "3d9e28e9163c20a90ac7ca4f7caec21d7ca0874da3c3951d3ef4d3d835e19ae9",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/3ee38cc5709e2909e800e7bd5b16dd74afa7016697e897ca79ca45b0e1631dbf.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-042026-Smart2204-Fixed.pdf",
    "variant": "plain"

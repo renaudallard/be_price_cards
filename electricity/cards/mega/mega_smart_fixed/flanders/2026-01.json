@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "ca01d5e6a8da60d04d0c23fbdb46ca0d5c830ee32e47e348dc951d24bd0a2adc",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/a163cdee6ed3b7a3c10dc7a21f69acacbefdb6a6501026295c57dc0940c00e31.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-012026-Smart2601-Fixed.pdf",
    "variant": "plain"

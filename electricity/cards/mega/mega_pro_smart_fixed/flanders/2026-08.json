@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "3515118f0da4499bda7f52463a263326fb115c8e37ca85741470348be84b5776",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/4f1c8de607ee1e32556b44f1d46225616ee46d6b625ed75f0c800c8f9793ecf1.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-082026-Smart1808-Fixed.pdf",
    "variant": "plain"

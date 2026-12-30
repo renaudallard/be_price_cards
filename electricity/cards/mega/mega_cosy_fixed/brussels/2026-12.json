@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
- "_seen_on": "2026-12-29",
+ "_schema_version": 107,
+ "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/bf9c2f73cb236a25f20ab0943bc839a92e56cf3326528eabc152619dd112a8ec.txt",
+   "text": "texts/2026-12/048b94514bbde635b63dd87516a7cc122cc7fec200e3013a9ac4492d39595cc6.txt",
    "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
    "variant": "text"
   },
   {
    "pdf": "d095955437163d69c49cda6b4fc5dfb6cd744f8eef93ec21b241e1a5662ef03f",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/613b82ea48b1b6620e6352af50b37c61a77bab08c43f8f7f95a10335c1987ed8.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy0112-Fixed.pdf",
    "variant": "plain"

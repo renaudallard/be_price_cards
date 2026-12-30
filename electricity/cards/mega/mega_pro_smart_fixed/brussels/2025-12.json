@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "c1557ae167df3e8972d3f0fb440dd0039ebfe106db842086f5f19de2a57a1071",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/b789d2c5989a21e4f76fb46a24695c3c03c216c25f531921b23ffc849f1b3c8b.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-122025-Smart1512-Fixed.pdf",
    "variant": "plain"

@@ -33,7 +33,7 @@
 						<title>Cartes tarifaires pour le gaz et l’électricité | Mega</title>
 			
 	<!-- Styles -->
-	<link rel="preload" as="style" href="../../css/dist/input.css?v=154893">
+	<link rel="preload" as="style" href="../../css/dist/input.css?v=140517">
 
 	<!-- Splide -->
 	<link href="../../css/src/splide.min.css" rel="stylesheet">
@@ -46,7 +46,7 @@
 
 	<!-- preload css / css -->
 	<link rel="preload" href="../../css/dist/input.css" as="style">
-	<link rel="stylesheet" href="../../css/dist/input.css?v=154893">
+	<link rel="stylesheet" href="../../css/dist/input.css?v=140517">
 
 	<!-- Favicon -->
 	<link rel="icon" href="/favicon.ico?v=4" sizes="16x16 32x32 48x48">
@@ -298,7 +298,7 @@
 </div>
 
 
-<script src="../../js/sendEmail.js?v=13702"></script>
+<script src="../../js/sendEmail.js?v=13055"></script>
 <a href="#mainContent" class="sr-only focus:not-sr-only focus:absolute focus:z-[9999] focus:top-2 focus:left-2 focus:bg-white focus:text-black focus:px-4 focus:py-2 focus:rounded focus:shadow-light">
 	Aller au contenu</a>
 
@@ -1465,8 +1465,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="ca904743" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="ca904743">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="a2b935c9" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="a2b935c9">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1479,8 +1479,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="ca9047431" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="ca9047431">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="a2b935c91" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="a2b935c91">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1497,12 +1497,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="ca904743" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="ca904743" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="a2b935c9" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="a2b935c9" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='ca904743' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='a2b935c9' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1510,8 +1510,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="ca9047432" type="checkbox" />
-								<label class="cbx rounded-xs flex gap-1" for="ca9047432">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="a2b935c92" type="checkbox" />
+								<label class="cbx rounded-xs flex gap-1" for="a2b935c92">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1673,8 +1673,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="836cf2e6" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="836cf2e6">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="fc7594a5" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="fc7594a5">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1687,8 +1687,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="836cf2e61" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="836cf2e61">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="fc7594a51" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="fc7594a51">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1705,12 +1705,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="836cf2e6" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="836cf2e6" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="fc7594a5" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="fc7594a5" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='836cf2e6' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='fc7594a5' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1718,8 +1718,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="836cf2e62" type="checkbox" checked />
-								<label class="cbx rounded-xs flex gap-1" for="836cf2e62">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="fc7594a52" type="checkbox" checked />
+								<label class="cbx rounded-xs flex gap-1" for="fc7594a52">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1878,8 +1878,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 	<label class="block italic" for="">Type d’énergie</label>
 	<div class="flex flex-col sm:flex-row gap-2 sm:gap-5 mb-2">
 		<div class="flex-1 relative">
-			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="11cae87c" type="checkbox" checked />
-			<label class="cbx border-2 border-grey bg-greyLight  p-4 pr-0 rounded-xs flex" for="11cae87c">
+			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="c52c9f1c" type="checkbox" checked />
+			<label class="cbx border-2 border-grey bg-greyLight  p-4 pr-0 rounded-xs flex" for="c52c9f1c">
 				<span class="min-w-[22px] ml-[-27px] bg-white outline outline-2 outline-white outline-offset-0">
 					<svg width="18px" height="15px" viewbox="0 0 12 10">
 						<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1890,8 +1890,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			</label>
 		</div>
 		<div class="flex-1 relative">
-			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="11cae87c1" type="checkbox" />
-			<label class="cbx border-2 border-grey bg-greyLight p-4 pr-0 rounded-xs flex" for="11cae87c1">
+			<input data-check='checks' class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="c52c9f1c1" type="checkbox" />
+			<label class="cbx border-2 border-grey bg-greyLight p-4 pr-0 rounded-xs flex" for="c52c9f1c1">
 				<span class="min-w-[22px] ml-[-27px] bg-white outline outline-2 outline-white outline-offset-0">
 					<svg width="18px" height="15px" viewbox="0 0 12 10">
 						<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1927,8 +1927,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Type d’énergie		</label>
 		<div class="flex flex-col sm:flex-row gap-2 sm:gap-6 mb-4">
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="cf1d5289" type="checkbox" name="elec" />
-				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="cf1d5289">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="b7e057b8" type="checkbox" name="elec" />
+				<label class="cbx relative border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="b7e057b8">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1941,8 +1941,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</label>
 			</div>
 			<div class="relative md:basis-6/12">
-				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="cf1d52891" type="checkbox" name="gas" />
-				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="cf1d52891">
+				<input data-check='checks' class="inp-cbx inp-cbx-bg opacity-0 absolute top-[50%] translate-y-[-50%]" id="b7e057b81" type="checkbox" name="gas" />
+				<label class="cbx border-2 border-yellow py-2 pl-2 pr-6 h-10 rounded-xs flex" for="b7e057b81">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -1959,12 +1959,12 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 			Code postal		</label>
 		<div class="flex md:flex-row flex-col items-start md:items-center gap-4 sm:gap-6">
 			<div class="flex flex-col [&_div]:flex-1 w-full md:basis-6/12">
-				<input data-zipCode="cf1d5289" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
-				<div data-zipcodelist="cf1d5289" class="input rounded-xs px-0 hidden">
+				<input data-zipCode="b7e057b8" data-check='zipCode' class="h-10 input rounded-xs" type="tel" name="contact-zipCode"  />
+				<div data-zipcodelist="b7e057b8" class="input rounded-xs px-0 hidden">
 					<ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
 					</ul>
 				</div>
-				<p data-zipcode-badnumber='cf1d5289' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+				<p data-zipcode-badnumber='b7e057b8' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
 				<div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
 					<img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
 					<div>
@@ -1972,8 +1972,8 @@ Il sera donc impossible d'effectuer une tentative de connexion multiple du ou de
 				</div>
 			</div>
 			<div class="flex flex-row items-end relative md:basis-6/12">
-									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="cf1d52892" type="checkbox" />
-								<label class="cbx rounded-xs flex gap-1" for="cf1d52892">
+									<input data-check="checkPro" data-checkPro="true" class="inp-cbx opacity-0 absolute top-[50%] translate-y-[-50%]" id="b7e057b82" type="checkbox" />
+								<label class="cbx rounded-xs flex gap-1" for="b7e057b82">
 					<span class="min-w-[22px] bg-white outline outline-2 outline-white outline-offset-0">
 						<svg width="18px" height="15px" viewbox="0 0 12 10">
 							<polyline points="1.5 6 4.5 9 10.5 1"></polyline>
@@ -2249,12 +2249,12 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                 <form data-check='form' action="" method="post">
                     <label class="block h4 mb-4" for="contact-zipCode">
                         Code postal                    </label>
-                    <input data-zipCode="93d177b6" data-check='zipCode' data-input-card="tarifCard" class="h-11 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
-                    <div data-zipcodelist="93d177b6" class="input rounded-xs px-0 hidden max-w-[400px]">
+                    <input data-zipCode="cb51a06f" data-check='zipCode' data-input-card="tarifCard" class="h-11 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
+                    <div data-zipcodelist="cb51a06f" class="input rounded-xs px-0 hidden max-w-[400px]">
                         <ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
                         </ul>
                     </div>
-                    <p data-zipcode-badnumber='93d177b6' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+                    <p data-zipcode-badnumber='cb51a06f' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
                     <div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
                         <img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
                         <div>
@@ -2344,7 +2344,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2352,7 +2352,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2360,14 +2360,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2378,7 +2379,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2386,7 +2387,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2394,7 +2395,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Fixed" title="Smart Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart1112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2443,7 +2444,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2451,7 +2452,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2459,14 +2460,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2477,7 +2479,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2485,7 +2487,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2493,7 +2495,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Flex" title="Cosy Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Cosy1112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2562,7 +2564,8 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                             </h3>
                                                                                                                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2632,7 +2635,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2640,7 +2643,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2648,14 +2651,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2666,7 +2670,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2674,7 +2678,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2682,7 +2686,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Smart Flex" title="Smart Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Smart0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2731,7 +2735,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2739,7 +2743,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2747,14 +2751,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2765,7 +2770,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2773,7 +2778,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2781,7 +2786,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Cosy Fixed" title="Cosy Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Cosy0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2830,7 +2835,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2838,7 +2843,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2846,14 +2851,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -2864,7 +2870,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2872,7 +2878,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2880,7 +2886,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Fixed" title="Online Fixed" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Online0112-Fixed.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -2938,7 +2944,8 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                             </h3>
                                                                                                                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                             </div>
                             <div class="flex flex-col items-center justify-center md:justify-start max-md:mx-auto w-fit">
                                 <!-- data-modal-trigger="mini_check" -->
@@ -2981,7 +2988,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122026-Online0112-Green.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2989,7 +2996,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122026-Online0112-Green.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
@@ -2997,14 +3004,15 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_elec.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Online0112-Green.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;électricité            </a>
         </div>
     </h3>
                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -3015,7 +3023,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                             
     <h3 data-region-card="BX" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122026-Online0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -3023,7 +3031,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="VL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122026-Online0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -3031,7 +3039,7 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
 
     <h3 data-region-card="WL" class="hidden">
         <div class="flex flex-row items-center gap-2">
-            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="Icon gaz">
+            <img src="../../images/svg/icon_gaz.svg" class="h-6 w-auto" alt="">
             <a data-product-element="Online Flex" title="Online Flex" href="https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122026-Online0112.pdf" target="_blank" class="link text-base font-medium m-0">
                 Carte&nbsp;tarifaire&nbsp;gaz            </a>
         </div>
@@ -3082,7 +3090,8 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                             </h3>
                                                                                                                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -3157,7 +3166,8 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                             </h3>
                                                                                                                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -3246,7 +3256,8 @@ Nous pouvons vous aider à choisir un contrat d'énergie qui convient à vos hab
                                                             </h3>
                                                                                                                                         </div>
                                     </div>
-                                                                <!-- Cartes tarifaires B2C GAZ -->
+                                    <!-- Cartes tarifaires INJECTION -->
+                                                                                                                                        <!-- Cartes tarifaires B2C GAZ -->
                                                                     <div class="flex flex-col items-center md:basis-3/12">
                                         <button class="link text-base font-medium mx-auto modal-trigger" data-modal-trigger="postcode_modal" data-region-card="none">
                                             <h3 class="m-0 flex flex-row items-center">
@@ -3659,12 +3670,12 @@ Offre valable du 01/12/2026 au 31/12/2026. La réduction moyenne de 315€ corre
 		<span class="h-[1px] w-full bg-grey block mb-4"></span>
 		<div>
                         <form data-check='form' action="" method="post">
-                <input data-zipCode="9c197cb5" data-check='zipCode' data-input-card="tarifCard" data-modal-close="postcode_modal" class="h-8 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
-                <div data-zipcodelist="9c197cb5" class="input rounded-xs px-0 hidden max-w-[400px]">
+                <input data-zipCode="3ebd9c05" data-check='zipCode' data-input-card="tarifCard" data-modal-close="postcode_modal" class="h-8 input rounded-xs max-w-[400px]" type="text" name="contact-zipCode" value=""/>
+                <div data-zipcodelist="3ebd9c05" class="input rounded-xs px-0 hidden max-w-[400px]">
                     <ul class="[&_li]:py-1 [&_li]:text-sm [&_li]:cursor-pointer hover:[&_li]:bg-grey [&_li]:px-3">
                     </ul>
                 </div>
-                <p data-zipcode-badnumber='9c197cb5' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
+                <p data-zipcode-badnumber='3ebd9c05' class="hidden mt-1 rounded-xs text-sm text-red bg-red bg-opacity-10 border-red py-2 px-4">Code postal incorrect</p>
                 <div data-check='zipCode-bruxelles' class="hidden flex flex-col sm:flex-row p-4 text-sm text-black rounded-xs bg-yellow bg-opacity-20" role="alert">
                     <img class="h-5 flex-shrink-0 inline w-5 mx-auto sm:mr-3 " src="../../images/icon_info.png" alt="">
                     <div>

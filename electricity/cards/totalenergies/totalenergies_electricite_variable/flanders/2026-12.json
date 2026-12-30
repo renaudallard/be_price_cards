@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
- "_seen_on": "2026-12-29",
+ "_schema_version": 107,
+ "_seen_on": "2026-12-30",
  "_sources": [
   {
    "pdf": "af4ea3fee09cac5125b50ac50bd352bd4d133de4c1997db443839ba8e8540e44",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/df0bb18bc900eafce54c2730bbda8f906b5de915436302dd46b1403674e285bb.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/ELECTRICITE-VARIABLE_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "91d8d50cf8ab274a80be9b80f942c51c186ff6d072f53d584583f9e08f6a6e1f",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/51191bfaea1c9fc9896348e3740d14369f54a6ca94974a7d050945b86b67afb4.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/INJECTION_ELECTRICITE-VARIABLE_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"

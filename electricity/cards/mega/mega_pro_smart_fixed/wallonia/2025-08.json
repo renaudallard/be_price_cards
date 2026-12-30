@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "86a3f4a341f65d3f9f8c6b9ed9716c4827a0d4342f137d9b0615c13623376080",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/ec5b3dea0a12056f901bb1c7bca1af0623595f9479af9cc74ce9a6acb3804c58.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-082025-Smart1508-Fixed.pdf",
    "variant": "plain"

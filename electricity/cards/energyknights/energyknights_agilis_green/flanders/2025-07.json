@@ -1,14 +1,14 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-10-20",
  "_sources": [
   {
    "pdf": "da1f4740b96a6964c78e95c40e6bc8726d58dda1ac185e182d554b795262f76d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-10/99c8bd3fddf684aac54e0a4924e3aa55f136f19895c0794b1fbb7396da81ee25.txt",
-   "url": "https://www.energyknights.be/website/getHistoricalTariffchart/par/2025-07/dynamicgreen/nl",
+   "url": "https://www.energyknights.be/website/getHistoricalTariffchart/par/2025-07/dynamicgreen/offtake/nl",
    "variant": "layout"
   }
  ],
@@ -184,7 +184,7 @@
  },
  "network_year": null,
  "publication_label": "2025-07",
- "source_url": "https://www.energyknights.be/website/getHistoricalTariffchart/par/2025-07/dynamicgreen/nl",
+ "source_url": "https://www.energyknights.be/website/getHistoricalTariffchart/par/2025-07/dynamicgreen/offtake/nl",
  "supplier": "energyknights",
  "supplier_prosumer_eur_per_kva_year": null,
  "taxes": {

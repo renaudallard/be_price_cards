@@ -1,17 +1,17 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
- "_seen_on": "2026-12-29",
+ "_schema_version": 107,
+ "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/ac32932017d028c0be7e340647474c9bded3634888624a699cc52b5e343790cd.txt",
+   "text": "texts/2026-12/7f3adabaa033f1111c1748028a4204a345dc0ad87287a0e29eacbb9a7f9ad791.txt",
    "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "2ba531e749710ecf8a2ec1e8ad6bfa05bb9e1947a7772b500b1739e2ef0d76a7",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/44e76ea985710af577051a9ff7d04b408d6c03578f5b80109cbb5e5b807d7631.txt",
    "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_012612_NL_ENECO_POWER_FIX_ONE.pdf",
    "variant": "plain"

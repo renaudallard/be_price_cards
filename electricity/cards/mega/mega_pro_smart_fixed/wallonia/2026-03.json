@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "ea25c0ac93c50805000386e0e34534739cab4c13a2604db92d845dab93ee39b8",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/f107506c811650c0765c27a8b454d299593fd178df4991a0cc00515026de629a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-032026-Smart2303-Fixed.pdf",
    "variant": "plain"

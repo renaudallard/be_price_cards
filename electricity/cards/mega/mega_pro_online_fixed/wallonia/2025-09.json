@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-29T13:58:49.453692+00:00",
+ "_cached_at": "2026-12-30T13:10:41.044030+00:00",
  "_probe_key": null,
- "_schema_version": 106,
+ "_schema_version": 107,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "6fd76f0de126976184c46447477048f82bca9d4ccb667d824e764e7becf120d4",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=bcf0c9f2810236d2",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
    "text": "texts/2026-12/61cda75976b50e16f95a7742fcc92b0e39bcbb64c92c8ec7392dd979880c176d.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-092025-Online1009-Fixed.pdf",
    "variant": "plain"
