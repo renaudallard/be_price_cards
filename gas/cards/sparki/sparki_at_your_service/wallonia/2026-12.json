@@ -2,13 +2,13 @@
  "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/c1b01200519207aba2d0c0fc1f9c1a1186f1aceeb446922addc9e53a00e0130d.txt",
+   "text": "texts/2026-12/d2fa1a9ff83fe528c9c6261b1a429cab300f843a4712f73e985f44544f7439c0.txt",
    "url": "https://sparki.be/elektriciteit-gas/tariefkaarten/",
    "variant": "text"
   },
   {
    "pdf": "36b7eae77be47417ec79547e573d9d0296d8854cf516bbbb76816e3c138f8d94",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=1327851aee943538",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
    "text": "texts/2026-12/431ef67e32fb33f022450cc33386405fcf60c64c32dba0b930210230a90faa3c.txt",
    "url": "https://sparki.be/wp-content/uploads/2026/12/Sparki_Tariefkaart_december_Particulier_AtYourService_Gas_FR.pdf",
    "variant": "layout"

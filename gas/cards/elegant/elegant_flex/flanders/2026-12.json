@@ -2,13 +2,13 @@
  "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/44d4cd98b6b063baf52187a45e84e334cff78e0b69537edf5b8ca82a5b17ea76.txt",
+   "text": "texts/2026-12/cbdfecfb9882fb9faf4511039c3ece6ca85b50d16a10d09ef0122811d3824b6c.txt",
    "url": "https://www.elegant.be/tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "98816164078432f4cc878711000641afb6678c5675020db25b8833c7783c5938",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=1327851aee943538",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
    "text": "texts/2026-12/b5eca6c531c61bfbfc60af91ceb1fe8b62e224f7cac5430d65131f05ced2d7b7.txt",
    "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Flex%20Gas_Residential.pdf",
    "variant": "layout"
