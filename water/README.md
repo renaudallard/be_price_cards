@@ -14,6 +14,8 @@ written daily by its `archive_cards.yml` workflow running
   that a parse read, stored once and shared between the rows that read
   it. Each row lists its own under `_sources`, and names a PDF or a
   picture it read by SHA-256; a picture's source is marked `ocr`.
+- `law.json`: the VAT rate the law sets on water, by month, as the European
+  Commission's VAT database gives it.
 - `pdfs.json`: where each PDF or picture is kept, as
   `<release tag>/<sha256>.pdf` (`.jpg`, `.png`) in
   the `water-<YYYY-MM>` releases of this repository.
