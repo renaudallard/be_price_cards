@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-28",
+ "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/e6d5ff791d4999a663f513777f2a9f92c0199e45dfc637b817bbbdc5cbd91fe1.txt",
+   "text": "texts/2026-12/44d4cd98b6b063baf52187a45e84e334cff78e0b69537edf5b8ca82a5b17ea76.txt",
    "url": "https://www.elegant.be/tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "3d438ede2ddd03f60c8b6824d74042a48b495ce50e8ffb7a14853cd49f627b29",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=252af442a8c19f0f",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=1327851aee943538",
    "text": "texts/2026-12/00af82a4dc2a32de4389e9b03eea461e03d23714f30b182194a147db606ac510.txt",
    "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/ComfortFlex%20Gas_Residential.pdf",
    "variant": "layout"

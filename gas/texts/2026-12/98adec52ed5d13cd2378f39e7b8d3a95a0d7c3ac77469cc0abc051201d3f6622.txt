@@ -29,7 +29,7 @@
         <link type="text/css" rel="stylesheet" href="/web/assets/29/90c860c/web.assets_frontend.min.css"/>
         <script id="web.layout.odooscript" type="text/javascript">
             var odoo = {
-                csrf_token: "c3e2c9f467a84bdb81c7a99b1761f1296919e507o1830029513",
+                csrf_token: "b0bcfde21901e46c8e7f45f504b2c1e3ea96e3f1o1830172698",
                 debug: "",
             };
         </script>
@@ -370,7 +370,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
                 </div>
             
             <form class="d-none" method="post" id="customer_form">
-                <input type="hidden" name="csrf_token" value="c3e2c9f467a84bdb81c7a99b1761f1296919e507o1830029513"/>
+                <input type="hidden" name="csrf_token" value="b0bcfde21901e46c8e7f45f504b2c1e3ea96e3f1o1830172698"/>
                 <input type="hidden" name="ratecard_ids"/>
                 <input type="hidden" name="product_group_id"/>
                 <input type="hidden" name="fix_variable"/>
@@ -392,7 +392,7 @@ Prijszekerheid voor 1 jaar*<br></p></span>
             <form class="d-none" method="post" id="detail_form">
                 <input type="hidden" name="zip"/>
                 <input type="hidden" name="city"/>
-                <input type="hidden" name="csrf_token" value="c3e2c9f467a84bdb81c7a99b1761f1296919e507o1830029513"/>
+                <input type="hidden" name="csrf_token" value="b0bcfde21901e46c8e7f45f504b2c1e3ea96e3f1o1830172698"/>
                 <input type="hidden" name="connection_type"/>
                 <input type="hidden" name="meter_type"/>
                 <input type="hidden" name="excl_night"/>

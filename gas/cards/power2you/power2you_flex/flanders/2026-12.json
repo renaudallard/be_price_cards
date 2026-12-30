@@ -1,14 +1,14 @@
 {
- "_seen_on": "2026-12-28",
+ "_seen_on": "2026-12-30",
  "_sources": [
   {
-   "text": "texts/2026-12/85ff91a6ddd9f2da48a733e0147c75703b0fe5c98b96b35ed94ec801f7d44791.txt",
+   "text": "texts/2026-12/0a93498c85114adf2826b46060acd4fa0e9881e0aa7b86a9c7228474dd6c134f.txt",
    "url": "https://www.power2you.be/products",
    "variant": "text"
   },
   {
    "pdf": "ba8e3a90da0bd3bdd98aae531eae294f216adadd23d6659aad36d2f9b89c3b9a",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=252af442a8c19f0f",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=1327851aee943538",
    "text": "texts/2026-12/e6d1f76251467ad4670d93f3048e2769666abff9986916832e5659cd8726d16e.txt",
    "url": "https://www.power2you.be/web/content/xx.product.group.tariff.card/2069/file",
    "variant": "plain"
