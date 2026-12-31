@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "b5b80f157b5eb18f100d9d569e4b8f6ac6df6c47d90588d2b5b261e400df8474",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/d759bc7594bddbd9fe4a07628a6baf8d1eb37aa03662463ce619c14aa12b91b5.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-022026-Offpeak-Bi-Fix.pdf",
    "variant": "plain"

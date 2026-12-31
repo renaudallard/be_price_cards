@@ -1,12 +1,12 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "088b96abea50e824f07fe7248a73a004e86b273e5f11ddd141d03a9af18f1cdb",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/abcc64a1c0524706e9aaf259df7657fd2f9bdaad77bf412a6cda6052e52841fc.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-032025-Cosy-Fixed.pdf",
    "variant": "plain"

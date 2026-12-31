@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "6572ad7df2ed2df2f473b2f6e89dc3b54ebc74b0bda0fe42747c7886abaf6734",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/4b9b95f1c43579d95c649536d6df8ee5bce0318e0dc4eb308f9a6ae875fc4a90.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-BX-122024-Smart0712-Fixed.pdf",
    "variant": "plain"

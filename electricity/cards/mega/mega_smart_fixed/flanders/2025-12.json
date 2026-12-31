@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "b55d10388fdff7507a9f83fbbad93eca4e5db74286ef957ee07788c39eb2f608",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/f6d793792ccc2fbfc9785e16d3ffe6411baad50014b890c883aacafe7239181b.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122025-Smart1512-Fixed.pdf",
    "variant": "plain"

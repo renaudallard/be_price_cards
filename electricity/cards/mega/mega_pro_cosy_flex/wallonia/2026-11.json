@@ -1,19 +1,19 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
    "pdf": "b8d1e4e4ec1613d98a7c6262bb8f33f559404fc600970d45e1a39dc37d973f77",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/8fe8898094d637ebbb5b183cb27d4f0e2ac44c59151ca21f71e90f59b2a4df41.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-112026-Cosy1711.pdf",
    "variant": "plain"
   },
   {
    "pdf": "dd63521d3199a3bf6b752a4ab51bf36f3b73c8c08688018591c063e220219f41",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/1c02b74b5dbe9ed767e2259a49d999961191caf05aef43192f0f815d9130e415.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-WL-122026-Cosy0112.pdf",
    "variant": "plain"

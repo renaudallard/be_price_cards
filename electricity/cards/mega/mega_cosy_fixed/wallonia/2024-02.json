@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "e37954ac715e0d33c011538a219f9ce460476791e9487590a3a1ee675992776d",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/35d5590b96fd3ac16cd68282167993d404b11cddd4a2e8b79ad001083a30d013.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-022024-Cosy-Fixed.pdf",
    "variant": "plain"

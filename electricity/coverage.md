@@ -18,7 +18,7 @@ cell is a month the archive does not hold.
 - [dats24](coverage/dats24.md): 2 rows, 2023-12 to 2026-07
 - [dots](coverage/dots.md): 2 rows, 2026-11 to 2026-12
 - [ebem](coverage/ebem.md): 3 rows, 2023-12 to 2026-12
-- [ecofix](coverage/ecofix.md): 8 rows, 2026-05 to 2026-12
+- [ecofix](coverage/ecofix.md): 16 rows, 2026-05 to 2026-12
 - [ecopower](coverage/ecopower.md): 2 rows, 2025-01 to 2026-11
 - [elegant](coverage/elegant.md): 3 rows, 2025-11 to 2026-12
 - [eneco](coverage/eneco.md): 10 rows, 2023-12 to 2026-12

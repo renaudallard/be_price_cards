@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-09-28",
  "_sources": [
   {
@@ -149,7 +149,7 @@
   "base": 0.011681200000000001,
   "factor": 1.06,
   "quarter_hourly": true,
-  "yearly_fixed_fee": 60.0
+  "yearly_fixed_fee": 131.88
  },
  "energy_kind": "dynamic",
  "green_option_eur_per_kwh": null,

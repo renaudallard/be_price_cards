@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "pdf": "47993ee147e31be19f4328a0b0d5391bea46f054d456e77bdd7e35e472502034",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/6bca79dbe4f30803d502065769f299d2054821e88782a3bd41ba8be25e8f1a27.txt",
    "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2025-02 E OCTA+SMARTVARIABLE RE VL FR.pdf",
    "variant": "aligned"

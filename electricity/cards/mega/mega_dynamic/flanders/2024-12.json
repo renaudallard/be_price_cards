@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "112076ac86167b7224c85894e4260cb4659ba9abc630ab2ffc79c8611abfe133",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/1a808f917689dd71d2febe57338bb3002049a2f74782a4319ba3373c7fce7381.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-VL-122024-Dynamic.pdf",
    "variant": "plain"

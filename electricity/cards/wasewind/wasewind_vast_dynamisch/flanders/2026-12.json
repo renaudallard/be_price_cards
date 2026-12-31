@@ -1,8 +1,8 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
- "_seen_on": "2026-12-30",
+ "_schema_version": 108,
+ "_seen_on": "2026-12-31",
  "_sources": [
   {
    "text": "texts/2026-12/be83d62557a0ed6afb2cec776ca686f9162095e0349af050ab803e2206370ee4.txt",
@@ -90,13 +90,13 @@
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/a1bbec6e2e4a294eadaedc1c996b13f9f8d926728a4599baad00fc4c256bb5fc.txt",
+   "text": "texts/2026-12/98b46275e53d7fa25e00fb1636ed0770d1b1abe2eddaebce304e2fae07325a7a.txt",
    "url": "https://www.wasewind.be/tariefkaarten-2026-incl.-btw-vast-dynamisch",
    "variant": "text"
   },
   {
    "pdf": "d5110abb0e61e38527d9586b7ff19631c47e1dbcf55dcf917f49ad34f254c73a",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/a903083400641a54c243977195ad86a50a066e4e3b34ac8430328e4323ff4970.txt",
    "url": "https://www.wasewind.be/frontend/files/userfiles/files/Tariefkaarten/Tarieven%202026/Tariefkaart%20WW-VD-HH-2612.pdf",
    "variant": "layout:min480"

@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "f21bbb4c3ae63dc0079108fa20ee018aab748b77c4d82b314cb6f7a05a60f55c",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/9e128e313f5d58eba60e5a61271bce8d8a6bbce90fa2cd75cec38ade12c83f4a.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-052026-Smart1505-Fixed.pdf",
    "variant": "plain"

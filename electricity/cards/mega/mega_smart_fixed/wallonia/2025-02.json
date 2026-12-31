@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-30T13:10:41.044030+00:00",
+ "_cached_at": "2026-12-31T12:18:58.541861+00:00",
  "_probe_key": null,
- "_schema_version": 107,
+ "_schema_version": 108,
  "_seen_on": "2026-12-24",
  "_sources": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "pdf": "bb5d74f9cac39170b61c26ec4caa41f9f6149670d4e9b62b9e61a28f9e955680",
-   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=6a4fd1fc4d3c3430",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
    "text": "texts/2026-12/0a662db91a86547cd394ae0a9ee09814b02a8e45f8e3de1f8712a5aa2df41661.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-022025-Smart0602-Fixed.pdf",
    "variant": "plain"
