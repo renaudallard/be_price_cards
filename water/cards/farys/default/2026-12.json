@@ -1,28 +1,28 @@
 {
- "_seen_on": "2026-12-02",
+ "_seen_on": "2026-12-31",
  "_sources": [
   {
-   "text": "texts/847e461ecc69e7aeb770e2053134bb67ac0091ec2296651e3aef2f25e5728427.txt",
+   "text": "texts/0a70c10e8fa9267552c836afbd36f0b1ccbc78cce810e613f16175089d268985.txt",
    "url": "https://www.farys.be/nl/watertarieven?ajax_form=1#municipality=25071",
    "variant": "text"
   }
  ],
- "basis_eur_per_m3": 3.0058,
- "comfort_eur_per_m3": 6.0116,
+ "basis_eur_per_m3": 3.2234,
+ "comfort_eur_per_m3": 6.4468,
  "cva_eur_per_m3": 0.0,
  "cvd_eur_per_m3": 0.0,
  "fse_eur_per_m3": 0.0,
  "linear_eur_per_m3": null,
- "publication_label": "Farys watertarieven 2026 (Gent-centrum)",
+ "publication_label": "Farys watertarieven 2027 (Gent-centrum)",
  "region": "flanders",
- "sanering_bovengemeentelijk_eur_per_m3": 1.7019,
- "sanering_gemeentelijk_eur_per_m3": 1.9572,
+ "sanering_bovengemeentelijk_eur_per_m3": 1.7885,
+ "sanering_gemeentelijk_eur_per_m3": 2.0568,
  "social_intervention_first_person": 0.0,
  "social_intervention_per_extra_person": 0.0,
  "source_url": "https://www.farys.be/nl/watertarieven",
  "utility": "farys",
- "valid_from": "2026-01-01",
- "valid_until": "2026-12-31",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
  "vat_rate": 0.06,
  "yearly_fixed_fee": 100.0,
  "yearly_fixed_fee_per_resident_discount": 20.0
