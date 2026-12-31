@@ -16,7 +16,7 @@ cell is a month the archive does not hold.
 - [bolt](coverage/bolt.md): 36 rows, 2024-01 to 2026-12
 - [cociter](coverage/cociter.md): 3 rows, 2023-12 to 2026-12
 - [dats24](coverage/dats24.md): 2 rows, 2023-12 to 2026-07
-- [dots](coverage/dots.md): 2 rows, 2026-11 to 2026-12
+- [dots](coverage/dots.md): 2 rows, 2026-11 to 2027-01
 - [ebem](coverage/ebem.md): 3 rows, 2023-12 to 2026-12
 - [ecofix](coverage/ecofix.md): 16 rows, 2026-05 to 2026-12
 - [ecopower](coverage/ecopower.md): 2 rows, 2025-01 to 2026-11
