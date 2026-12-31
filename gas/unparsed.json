@@ -311,150 +311,6 @@
    "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Variabel_NG_Res_366ad5917a.pdf"
   }
  ],
- "engie/engie_easy_fixed/brussels/2023-12": [
-  {
-   "pdf": "8f32432a1918853b9e16fdfe03c4614b5b80ef61a34924be332ebb96e7f97247",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/brussels/2024-01": [
-  {
-   "pdf": "bd133d5fa93778730ad1e1ac29b01211b1470f2b169f09d5b0b42b1c9801d167",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/brussels/2024-02": [
-  {
-   "pdf": "d0fdfb9e6616dc749cad3b6e0542aefea6be04d1d32979279d2c56cb802f743e",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/brussels/2024-03": [
-  {
-   "pdf": "3431d469625eb3b825d21aac8ff939c88478603a6e9e2c3c569d285c4e7a2dc8",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/flanders/2023-12": [
-  {
-   "pdf": "7c34739b540651411a73d6867271be13ad4b539aa519eed4ece144bfeb9fc416",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_V_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/flanders/2024-01": [
-  {
-   "pdf": "fdbbbe406871377e938f6d05165ea6c95e147e56f81b21579cec44d03ed529a3",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_V_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/flanders/2024-02": [
-  {
-   "pdf": "301c7211eb76af31f8eae248a3df6c5ca06a5534e11ce44075ac7ecbd48db015",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_V_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/flanders/2024-03": [
-  {
-   "pdf": "723f830d3d5c5ed0125bf2d903be43fc3c068df44f6da3d194485b4eea561670",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_V_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/wallonia/2023-12": [
-  {
-   "pdf": "877b3253c277caa9bca6176eded9a0e57d3cd88a0075f437d8d881c6690f77f2",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_W_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/wallonia/2024-01": [
-  {
-   "pdf": "1ba7034d6d3c9b60be6ff45ab34f65c3788e16a2c917e581f0d43c3066a1403a",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_W_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/wallonia/2024-02": [
-  {
-   "pdf": "6bd48b8151a0f2a4ec309e7b9dac1188e3d9d7fd5a190a4a67d1bbb5d025688c",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_W_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_fixed/wallonia/2024-03": [
-  {
-   "pdf": "06c1ad27e05ecd529746fb90f275585139ff5e59914c73b989306b6d6e641823",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_12_W_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/brussels/2023-12": [
-  {
-   "pdf": "cc2741cf01d4d48d083f17de639ab9076a42d01008954e418a9eda04943e937f",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_36_B_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/brussels/2024-01": [
-  {
-   "pdf": "bfbcc9fab354a4e2fa8f2793eda97191a0c7127b79f3c16e42af90d860e3faa3",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_36_B_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/brussels/2024-02": [
-  {
-   "pdf": "3f71a3c61cf5c1d9f552c94a73e4896428ccfb9db3f46aff8991736624cc8138",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_36_B_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/brussels/2024-03": [
-  {
-   "pdf": "50c0da68e0b0b4975002453927fea1b5835944c6bdf44714d6a9294a07b27093",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_36_B_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/flanders/2023-12": [
-  {
-   "pdf": "4402497bfaa5be970f3ec5f18d7570518aa265aafe3c238c751ce0e2f41ccce8",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_V_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/flanders/2024-01": [
-  {
-   "pdf": "ea19737e07fafe0e4104ff7fff980282e4035f8025e77825fcd3fd24f88c0805",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_V_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/flanders/2024-02": [
-  {
-   "pdf": "0001c01b2baa171d57c14a0cbf9b03e035e1ea2aa25d8e9fc15007c312407545",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_V_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/flanders/2024-03": [
-  {
-   "pdf": "2b25254191f452ae01eb3ff1172c7a8f9309781936c7a2e9b41d7ac9acfffb54",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_V_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/wallonia/2023-12": [
-  {
-   "pdf": "46322aad81602fe52c538dad5ead8f765cf7a941127aac286ae4d1037df73c6f",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_W_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/wallonia/2024-01": [
-  {
-   "pdf": "586d17e38b3d8a5f8fa14bf80488243a9ed73bfc2fd7eb4c27beb5550add2013",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_W_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/wallonia/2024-02": [
-  {
-   "pdf": "77b0ef063e805a9cfdcb0cff14b5f8ecad3bfe7102ab58d1c6fa14c358659acc",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_W_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_easy_variable/wallonia/2024-03": [
-  {
-   "pdf": "dc850a27b35887ae17b1f034d56894bfb9ae2bf37311f77e1eb41353b8161841",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_I_12_W_F&monthOffset=33&segment=R&language=F"
-  }
- ],
  "engie/engie_empty_house/brussels/2023-12": [
   {
    "pdf": "f408c413d5beebd9acde7017dcfdc4f9d1fc319b14072ef6104456bcfa737e12",
@@ -465,18 +321,6 @@
   {
    "pdf": "33f693702319c3b3ef222122997d41a743d3414520169b012e2eadd674fbaa42",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/brussels/2024-02": [
-  {
-   "pdf": "d90e17316e8a387742a23ddbf3846e666b27a0f3829cf41f7f0c5c840c34927b",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/brussels/2024-03": [
-  {
-   "pdf": "66ed5668c7c5660698e02de53ac43e32b66f9ebf8768fb89067bed9d850310e7",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=33&segment=R&language=F"
   }
  ],
  "engie/engie_empty_house/flanders/2023-12": [
@@ -491,18 +335,6 @@
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=35&segment=R&language=F"
   }
  ],
- "engie/engie_empty_house/flanders/2024-02": [
-  {
-   "pdf": "add3b4774f1a1bc73630adb5aabec9485cd9738e63e76aa6211eafae410846d5",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/flanders/2024-03": [
-  {
-   "pdf": "97d020a9379d66cbed53d99b629d72dd07d75e352272790f4d6c8a017f108fad",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=33&segment=R&language=F"
-  }
- ],
  "engie/engie_empty_house/wallonia/2023-12": [
   {
    "pdf": "a8445d88a0d02882c7775f4d67949713181bc8e19a47409838bcc449fe018200",
@@ -513,90 +345,6 @@
   {
    "pdf": "86cfb216298b67b0bc81a70e068e79183f873c7069a11a87e5d570593798906d",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/wallonia/2024-02": [
-  {
-   "pdf": "f9911e9b0e947ab99170c6b38993dcc1818b0b03dda73e4c084067d7841f2077",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/wallonia/2024-03": [
-  {
-   "pdf": "5aec09225dfb565558a5efd01fb7fb1f8d4a154f5dae1235100b91d54528ece8",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/brussels/2023-12": [
-  {
-   "pdf": "494d754e4ab976527bb3c7993932d33265900e7c6fdf97fb30b5b469905054d1",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_36_B_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/brussels/2024-01": [
-  {
-   "pdf": "3b93c8794f57e5b31c352506fef5a39f66c9d8091a5bdf4b4fa02a037418f854",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_36_B_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/brussels/2024-02": [
-  {
-   "pdf": "ad4dd574c91e46d7d6cb16da1b3ef18209efceab2262bbaa4c6c151310099f80",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_36_B_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/brussels/2024-03": [
-  {
-   "pdf": "25250b690ed990a2915531f17b0e89f4bdfe4ffbbcc6f5a05c365bc743587e06",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_36_B_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/flanders/2023-12": [
-  {
-   "pdf": "1090d5b395cc197ddd5deebd3daecb01d6fe70c45c85e046a3068c94db9df04d",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_V_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/flanders/2024-01": [
-  {
-   "pdf": "701ade0f850dd2b6a4fa8cdd36c14fb18104ca1caf47be7eee218d6774e7b3d7",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_V_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/flanders/2024-02": [
-  {
-   "pdf": "59557fdca6a9e433e77d508958ff685f9c23dab06b719e19e4ddb07605c88b69",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_V_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/flanders/2024-03": [
-  {
-   "pdf": "ef3fc674a8d0c64aca51cb31e648a281f839fa94022b1d43ca8a74dfc4399f86",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_V_F&monthOffset=33&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/wallonia/2023-12": [
-  {
-   "pdf": "b11760d294755fd964bb53f63e46b0355f54c273234de9c38662b21bb95d2f08",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_W_F&monthOffset=36&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/wallonia/2024-01": [
-  {
-   "pdf": "d415967f4f10d0d85a2d3321d12bceda59f2894238db7207f38c53978734db24",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_W_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/wallonia/2024-02": [
-  {
-   "pdf": "389f8834fc8e92b74d6d460cc6adb99cb88dfd47387bcc4e5d019030bfe2d8fb",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_W_F&monthOffset=34&segment=R&language=F"
-  }
- ],
- "engie/engie_flow/wallonia/2024-03": [
-  {
-   "pdf": "8539af84f4e3a5f77dc545f7906b2b05f0057ac9614dae59f6b599da21efe9de",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_FLOW_R_GREY_C_I_12_W_F&monthOffset=33&segment=R&language=F"
   }
  ],
  "evident/evident_flexi/flanders/2024-12": [

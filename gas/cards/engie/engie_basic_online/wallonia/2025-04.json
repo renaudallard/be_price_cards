@@ -1,0 +1,86 @@
+{
+ "_seen_on": "2026-12-31",
+ "_sources": [
+  {
+   "pdf": "f859c927ea57741672cfa34c8643a14ad5e0e37e8e98a501d123cf402d9803bf",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2026-12/7188ec8e7cb00304632f503eadb8b1e0c335f00372a07248a9d1353df47eb6bd.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_BASIC_R_GREY_C_I_24_W_F&monthOffset=20&segment=R&language=F",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "engie_basic_online",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     30.86,
+     0.04035999999999999
+    ],
+    "t2": [
+     135.42,
+     0.02043
+    ],
+    "t3": [
+     853.33,
+     0.01498
+    ]
+   },
+   "transport": 0.00165
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     33.98,
+     0.04247
+    ],
+    "t2": [
+     119.89,
+     0.023119999999999998
+    ],
+    "t3": [
+     945.72,
+     0.02052
+    ]
+   },
+   "transport": 0.00165
+  }
+ },
+ "energy": {
+  "base": 0.0044944,
+  "factor": 0.0010600000000000002,
+  "fee": 20.0,
+  "formula": "Prélèvement: 0,4240 + (0,1000 x ZTPDAM (Heren)",
+  "index": "ZTPDAM",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.04824,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2025-04",
+ "schema": 3,
+ "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_BASIC_R_GREY_C_I_24_W_F&monthOffset=20&segment=R&language=F",
+ "supplier": "engie",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0092502
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2025-04-30"
+}

@@ -1,0 +1,49 @@
+{
+ "_seen_on": "2026-12-31",
+ "_sources": [
+  {
+   "pdf": "97d020a9379d66cbed53d99b629d72dd07d75e352272790f4d6c8a017f108fad",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2026-12/a3cc61e36af27d4aa59fe17856a15ad049013e24105a763515926e2572758b59.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=33&segment=R&language=F",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "engie_empty_house",
+ "dsos": {},
+ "energy": {
+  "base": 0.018592400000000002,
+  "factor": 0.0021200000000000004,
+  "fee": 0.0,
+  "formula": "Prélèvement: 1,7540 + (0,2000 x ZTPDAM (Heren)",
+  "index": "ZTPDAM",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.07319,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2024-03",
+ "schema": 3,
+ "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=33&segment=R&language=F",
+ "supplier": "engie",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0095321
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2024-03-31"
+}

@@ -1,0 +1,71 @@
+{
+ "_seen_on": "2026-12-31",
+ "_sources": [
+  {
+   "pdf": "8f32432a1918853b9e16fdfe03c4614b5b80ef61a34924be332ebb96e7f97247",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2026-12/095c897d66b5af8334fc8b9e1bfd288a523b6fa309805d03faaaced69ec5eac7.txt",
+   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=36&segment=R&language=F",
+   "variant": "plain"
+  }
+ ],
+ "_via": "archive",
+ "contract": "engie_easy_fixed",
+ "dsos": {
+  "sibelga": {
+   "metering": 16.53,
+   "tiers": {
+    "t1": [
+     5.72,
+     0.01932
+    ],
+    "t2": [
+     41.47,
+     0.01209
+    ],
+    "t3": [
+     869.54,
+     0.00651
+    ]
+   },
+   "transport": 0.00153
+  }
+ },
+ "energy": {
+  "fee": 40.81,
+  "kind": "fixed",
+  "price": 0.07987
+ },
+ "publication_label": "2023-12",
+ "schema": 3,
+ "source_url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EASY_R_GREY_C_F_36_B_F&monthOffset=36&segment=R&language=F",
+ "supplier": "engie",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 0.0,
+  "contribution": 0.0010577,
+  "excise": [
+   [
+    12000.0,
+    0.0087238
+   ],
+   [
+    null,
+    0.0090839
+   ]
+  ],
+  "osp": {
+   "gt160": 882.13,
+   "q100": 475.22,
+   "q10_gt5000": 11.45,
+   "q10_le5000": 3.31,
+   "q16": 27.73,
+   "q160": 610.31,
+   "q25": 68.31,
+   "q40": 136.74,
+   "q65": 341.79
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": "2023-12-31"
+}
