@@ -1895,6 +1895,85 @@
     "t2_fixed": 40.63,
     "t2_proportional": 0.0136483
    }
+  },
+  "2027-01": {
+   "fluvius_antwerpen": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 14.34,
+    "t1_proportional": 0.0209206,
+    "t2_fixed": 76.12,
+    "t2_proportional": 0.0085664
+   },
+   "fluvius_halle_vilvoorde": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 15.15,
+    "t1_proportional": 0.0217233,
+    "t2_fixed": 80.45,
+    "t2_proportional": 0.0086665
+   },
+   "fluvius_imewo": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 17.05,
+    "t1_proportional": 0.0242171,
+    "t2_fixed": 90.54,
+    "t2_proportional": 0.0095224
+   },
+   "fluvius_kempen": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 14.18,
+    "t1_proportional": 0.0204201,
+    "t2_fixed": 75.3,
+    "t2_proportional": 0.0081992
+   },
+   "fluvius_limburg": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 13.16,
+    "t1_proportional": 0.0206835,
+    "t2_fixed": 69.85,
+    "t2_proportional": 0.009347
+   },
+   "fluvius_midden_vlaanderen": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 14.56,
+    "t1_proportional": 0.0211305,
+    "t2_fixed": 77.33,
+    "t2_proportional": 0.0085797
+   },
+   "fluvius_west": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 16.13,
+    "t1_proportional": 0.0229448,
+    "t2_fixed": 85.63,
+    "t2_proportional": 0.0090467
+   },
+   "fluvius_zenne_dijle": {
+    "metering_per_year": 18.48,
+    "t1_fixed": 15.92,
+    "t1_proportional": 0.0227633,
+    "t2_fixed": 84.51,
+    "t2_proportional": 0.0090475
+   },
+   "ores": {
+    "metering_per_year": 0.0,
+    "t1_fixed": 32.05,
+    "t1_proportional": 0.0439795,
+    "t2_fixed": 144.07,
+    "t2_proportional": 0.0224351
+   },
+   "resa": {
+    "metering_per_year": 0.0,
+    "t1_fixed": 33.22,
+    "t1_proportional": 0.0488879,
+    "t2_fixed": 117.22,
+    "t2_proportional": 0.0266245
+   },
+   "sibelga": {
+    "metering_per_year": 23.89,
+    "t1_fixed": 18.0,
+    "t1_proportional": 0.0172159,
+    "t2_fixed": 41.43,
+    "t2_proportional": 0.0127283
+   }
   }
  }
 }

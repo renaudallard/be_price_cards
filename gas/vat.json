@@ -1,15 +1,5 @@
 {
  "residential": {
-  "2023-12": {
-   "rate": 0.06,
-   "suppliers": [
-    "eneco",
-    "engie",
-    "luminus",
-    "mega",
-    "social"
-   ]
-  },
   "2024-01": {
    "rate": 0.06,
    "suppliers": [
@@ -492,6 +482,18 @@
     "sparki",
     "totalenergies",
     "trevion"
+   ]
+  },
+  "2027-01": {
+   "rate": 0.06,
+   "suppliers": [
+    "dots",
+    "ebem",
+    "eneco",
+    "frank",
+    "luminus",
+    "mega",
+    "social"
    ]
   }
  }

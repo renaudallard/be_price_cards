@@ -23,12 +23,6 @@
    "url": "https://files.boltenergie.be/pricelists/fix/fix_res_ng_fr_202405.pdf"
   }
  ],
- "energiebe/energiebe_fixed/flanders/2023-12": [
-  {
-   "pdf": "a856a5349155e9b492d0179a710f207aeda30a1244d9d16ed8b3f6ad6f576731",
-   "url": "https://energie.blob.core.windows.net/cms/assets/December_Tariefkaart_Vast_Energie_be_GAS_RES_e2004595d9.pdf"
-  }
- ],
  "energiebe/energiebe_fixed/flanders/2024-01": [
   {
    "pdf": "2d176c4906e69752f3d43edd4ded36b8775614b13459d6264a764d9056c96ef5",
@@ -165,12 +159,6 @@
   {
    "pdf": "d26a10cbc81e96b4ad28678ead82387334f8fa08d453a9b40eda0b1d7261cb53",
    "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Vast_NG_Res_e5365d98c4.pdf"
-  }
- ],
- "energiebe/energiebe_variable/flanders/2023-12": [
-  {
-   "pdf": "a2e63bf65a5577327d1eafae31f6d3c3fb841c67c1c7655b47ebda60b7162a8e",
-   "url": "https://energie.blob.core.windows.net/cms/assets/December_Tariefkaart_Variabel_Energie_be_GAS_RES_8a64d67ce9.pdf"
   }
  ],
  "energiebe/energiebe_variable/flanders/2024-01": [
@@ -311,34 +299,16 @@
    "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Variabel_NG_Res_366ad5917a.pdf"
   }
  ],
- "engie/engie_empty_house/brussels/2023-12": [
-  {
-   "pdf": "f408c413d5beebd9acde7017dcfdc4f9d1fc319b14072ef6104456bcfa737e12",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=36&segment=R&language=F"
-  }
- ],
  "engie/engie_empty_house/brussels/2024-01": [
   {
    "pdf": "33f693702319c3b3ef222122997d41a743d3414520169b012e2eadd674fbaa42",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=35&segment=R&language=F"
   }
  ],
- "engie/engie_empty_house/flanders/2023-12": [
-  {
-   "pdf": "116438b5d450ab8520de8f029b49b1191090f94527a74648f2293b75e6a3e45c",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=36&segment=R&language=F"
-  }
- ],
  "engie/engie_empty_house/flanders/2024-01": [
   {
    "pdf": "85f4a7476217136a7baabdec4787fbe80fb5fbaf3630bb6db5be066df5a388ce",
    "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=35&segment=R&language=F"
-  }
- ],
- "engie/engie_empty_house/wallonia/2023-12": [
-  {
-   "pdf": "a8445d88a0d02882c7775f4d67949713181bc8e19a47409838bcc449fe018200",
-   "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=G_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=36&segment=R&language=F"
   }
  ],
  "engie/engie_empty_house/wallonia/2024-01": [
@@ -455,58 +425,10 @@
    "url": "https://cdn.sanity.io/files/8navd656/production-be/d8f499f16596c527dfad2c4a8c0c82b58e11d9b5.pdf"
   }
  ],
- "mega/mega_cosy_flex/brussels/2023-12": [
-  {
-   "pdf": "43b3609977249927d4f2732b9299a03ff9386647242bce19a829980732a93342",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Cosy.pdf"
-  }
- ],
- "mega/mega_cosy_flex/flanders/2023-12": [
-  {
-   "pdf": "1cafb6fe2b406f9d35123cd0cbe8a00848b607d24b40f1ec3801af48598f9f0a",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Cosy.pdf"
-  }
- ],
- "mega/mega_cosy_flex/wallonia/2023-12": [
-  {
-   "pdf": "3ea6635c36333dbfc066973f794abcac2d6e01895f65a58cd5aeebf16068b4af",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Cosy.pdf"
-  }
- ],
- "mega/mega_online_flex/brussels/2023-12": [
-  {
-   "pdf": "2b8d386db0becf38ddb56251637aef15397204c4d79fb824c560e64ddcff51ce",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Online.pdf"
-  }
- ],
- "mega/mega_online_flex/flanders/2023-12": [
-  {
-   "pdf": "e839bd165532c89e06d56765c8a1eb873ca740cb4077505afe025c56b29c93d5",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Online.pdf"
-  }
- ],
- "mega/mega_online_flex/wallonia/2023-12": [
-  {
-   "pdf": "6f0de15e16877d94f9e36ece129b986bbecb8c00a90e643c0197d513e626156f",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Online.pdf"
-  }
- ],
- "mega/mega_prepaid_flex/brussels/2023-12": [
-  {
-   "pdf": "9d239cdaf984fec7f1a4e85cae5d35350d24c0085563ed4e6cfbd199ce531f34",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Prepaid.pdf"
-  }
- ],
  "mega/mega_prepaid_flex/brussels/2024-01": [
   {
    "pdf": "6e87e61e3a68c852c1f53281bed187b0cc388e804ebba77a7690f732e13b392b",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-012024-Prepaid.pdf"
-  }
- ],
- "mega/mega_prepaid_flex/flanders/2023-12": [
-  {
-   "pdf": "05612ac4956a89a5be657c70a70194309399d9e05eeca4f2c981341126b5b0d8",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Prepaid.pdf"
   }
  ],
  "mega/mega_prepaid_flex/flanders/2024-01": [
@@ -515,34 +437,10 @@
    "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-012024-Prepaid.pdf"
   }
  ],
- "mega/mega_prepaid_flex/wallonia/2023-12": [
-  {
-   "pdf": "9230ba104ae363017a6d9a92526db82172904a2e05bbff28a8688e60583fcef8",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Prepaid.pdf"
-  }
- ],
  "mega/mega_prepaid_flex/wallonia/2024-01": [
   {
    "pdf": "7b6447e9ec154c73f97d7aab59f91b0c424b6bafc28917c288327bc0b4e7adc9",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-012024-Prepaid.pdf"
-  }
- ],
- "mega/mega_smart_flex/brussels/2023-12": [
-  {
-   "pdf": "bef996b92be39236f10754f774e60fc14c6635c397bc39046d9b9e7521dd67c5",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-BX-122023-Smart0612.pdf"
-  }
- ],
- "mega/mega_smart_flex/flanders/2023-12": [
-  {
-   "pdf": "b3c97f219363b23191412ed75e27620987b76443c7b21579a066644427e5a0ca",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-VL-122023-Smart0612.pdf"
-  }
- ],
- "mega/mega_smart_flex/wallonia/2023-12": [
-  {
-   "pdf": "ed1d28b18b8b9cadfe02624ac63a15f8ab351ab736fd249418515f450d4cb563",
-   "url": "https://my.mega.be/resources/tarif/Mega-FR-NG-B2C-WL-122023-Smart0612.pdf"
   }
  ],
  "mega/mega_zen_fixed/brussels/2026-01": [

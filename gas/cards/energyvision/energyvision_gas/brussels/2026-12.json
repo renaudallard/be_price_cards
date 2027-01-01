@@ -1,15 +1,15 @@
 {
- "_seen_on": "2026-12-30",
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "text": "texts/2026-12/8390c457f47f96d190e19e30f0ba4be0fdca5a6c9d87a435795e6c9d91f40e72.txt",
+   "text": "texts/2027-01/81dc4deebde41cc8118f534f5936994f4a53a0b974be84d26be7bdb93bebb327.txt",
    "url": "https://www.brusol.be/nl/elektriciteit-en-gas/schrijf-je-in-voor-goedkope-stroom-van-brusol",
    "variant": "text"
   },
   {
    "pdf": "26c1ef19c036cbd0d1bfdba7610b454a9732770e79baca8d8f08f9ac7269936d",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
-   "text": "texts/2026-12/22e87389d0a645f6909892f31537e6b6d73d5120f5e518ee46cbc9ffff5368e8.txt",
+   "text": "texts/2027-01/22e87389d0a645f6909892f31537e6b6d73d5120f5e518ee46cbc9ffff5368e8.txt",
    "url": "https://www.brusol.be/sites/default/files/2026-11/EV-1226-GSG-BXL-nl.pdf",
    "variant": "layout"
   }
@@ -40,7 +40,7 @@
   "base": 0.004770000000000001,
   "factor": 0.0010812000000000003,
   "fee": 50.0,
-  "formula": "1,02 x\nZTP-RLP-M + 4,5 EUR/MWh",
+  "formula": "1,02 x ZTP-RLP-M + 4,5 EUR/MWh",
   "index": "ZTP-RLP-M",
   "kind": "indexed",
   "period": "month",

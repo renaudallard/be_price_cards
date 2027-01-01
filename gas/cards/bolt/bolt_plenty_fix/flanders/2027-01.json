@@ -1,0 +1,156 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/2027-01/85c98636801c8ae20869109ef77b111a90e53a5318e0fa2c9b8ddc21af20340b.txt",
+   "url": "https://www.boltenergie.be/fr/listes-des-prix",
+   "variant": "text"
+  },
+  {
+   "pdf": "4481e27bead1f7b3aa85b50b2669f50b870656a1d2dc201813506a59aadf36e0",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2027-01/c74db8169d29911983a68df318dab323f32a69732a991cd2303329a597b776dd.txt",
+   "url": "https://cdn.prod.backend.boltenergie.be/pdf/bolt/pricelists/2027/plenty_fix_res_ng_fr_vlg_20270101.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "live",
+ "contract": "bolt_plenty_fix",
+ "dsos": {
+  "fluvius_antwerpen": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     15.2,
+     0.02218
+    ],
+    "t2": [
+     80.69,
+     0.00908
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_halle_vilvoorde": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     16.06,
+     0.02303
+    ],
+    "t2": [
+     85.28,
+     0.00919
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_imewo": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     18.07,
+     0.025670000000000002
+    ],
+    "t2": [
+     95.97,
+     0.010089999999999998
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_kempen": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     15.03,
+     0.02165
+    ],
+    "t2": [
+     79.82,
+     0.00869
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_limburg": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     13.95,
+     0.021920000000000002
+    ],
+    "t2": [
+     74.04,
+     0.00991
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_midden_vlaanderen": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     15.43,
+     0.022400000000000003
+    ],
+    "t2": [
+     81.97,
+     0.00909
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_west": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     17.1,
+     0.024319999999999998
+    ],
+    "t2": [
+     90.77,
+     0.00959
+    ]
+   },
+   "transport": 0.001717
+  },
+  "fluvius_zenne_dijle": {
+   "metering": 19.59,
+   "tiers": {
+    "t1": [
+     16.88,
+     0.02413
+    ],
+    "t2": [
+     89.58,
+     0.00959
+    ]
+   },
+   "transport": 0.001717
+  }
+ },
+ "energy": {
+  "fee": 47.88,
+  "kind": "fixed",
+  "price": 0.08199999999999999
+ },
+ "publication_label": "2027-01",
+ "schema": 3,
+ "source_url": "https://cdn.prod.backend.boltenergie.be/pdf/bolt/pricelists/2027/plenty_fix_res_ng_fr_vlg_20270101.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0,
+  "excise": [
+   [
+    null,
+    0.012073400000000001
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2027-01-31"
+}

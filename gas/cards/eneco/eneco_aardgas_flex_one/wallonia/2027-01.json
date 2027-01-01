@@ -1,0 +1,83 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/2027-01/470989ca70dc1f3dbffbed8a6e429cc7100fee8ecbc8ae363204a247f46ef2a7.txt",
+   "url": "https://eneco.be/nl/elektriciteit-gas/tariefkaarten/",
+   "variant": "text"
+  },
+  {
+   "pdf": "3fabc4f8961215473d985f6dd997de690b232265943c8b35e08ab317f241a2cc",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2027-01/662a04d19db2ae2780014680b5ac60c95fd706b5b7cf7c57949ef437ce766b05.txt",
+   "url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_212701_NL_ENECO_GAS_FLEX_ONE.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "live",
+ "contract": "eneco_aardgas_flex_one",
+ "dsos": {
+  "ores": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     33.25,
+     0.0452
+    ],
+    "t2": [
+     148.2,
+     0.0231
+    ]
+   },
+   "transport": 0.00172
+  },
+  "resa": {
+   "metering": 0.0,
+   "tiers": {
+    "t1": [
+     35.21,
+     0.0518
+    ],
+    "t2": [
+     124.25,
+     0.0282
+    ]
+   },
+   "transport": 0.00172
+  }
+ },
+ "energy": {
+  "base": 0.0055650000000000005,
+  "factor": 0.00106,
+  "fee": 65.0,
+  "formula": "(0,1 X TTFDAH-AVG-M + 0,525) X 1,06",
+  "index": "TTFDAH-AVG-M",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.0827,
+  "settled": false,
+  "vat_grossed": []
+ },
+ "publication_label": "2027-01",
+ "schema": 3,
+ "source_url": "https://cdn.eneco.be/downloads/nl/general/tk/BC_032_212701_NL_ENECO_GAS_FLEX_ONE.pdf",
+ "supplier": "eneco",
+ "taxes": {
+  "card_vat_rate": 0.06,
+  "connection_fee": 7.5e-05,
+  "contribution": 0.0,
+  "excise": [
+   [
+    12000.0,
+    0.012073
+   ],
+   [
+    null,
+    0.012974000000000001
+   ]
+  ],
+  "osp": null,
+  "vat_rate": 0.0
+ },
+ "valid_until": "2027-01-31"
+}

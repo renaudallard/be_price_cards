@@ -1,0 +1,77 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/2027-01/85c98636801c8ae20869109ef77b111a90e53a5318e0fa2c9b8ddc21af20340b.txt",
+   "url": "https://www.boltenergie.be/fr/listes-des-prix",
+   "variant": "text"
+  },
+  {
+   "pdf": "ac38571eee8da514fa679140baecc1489f92c369a14fe4cf84e18195d1fff626",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=8d64032e404d8351",
+   "text": "texts/2027-01/3d7fd4af38af29f232d769724ce8c7e64a1bc3006818498de147a5df8afaa448.txt",
+   "url": "https://cdn.prod.backend.boltenergie.be/pdf/bolt/pricelists/2027/bolt_res_ng_fr_bru_20270101.pdf",
+   "variant": "layout"
+  }
+ ],
+ "_via": "live",
+ "contract": "bolt_variable",
+ "dsos": {
+  "sibelga": {
+   "metering": 24.95,
+   "tiers": {
+    "t1": [
+     15.9,
+     0.0199
+    ],
+    "t2": [
+     43.07,
+     0.01447
+    ]
+   },
+   "transport": 0.001717
+  }
+ },
+ "energy": {
+  "base": 0.013674,
+  "factor": 0.0011607000000000002,
+  "fee": 131.88,
+  "formula": "1,095 × TTF + 1,290",
+  "index": "TTF",
+  "kind": "indexed",
+  "period": "month",
+  "price": 0.0981,
+  "settled": false,
+  "vat_grossed": [
+   "factor",
+   "base"
+  ]
+ },
+ "publication_label": "2027-01",
+ "schema": 3,
+ "source_url": "https://cdn.prod.backend.boltenergie.be/pdf/bolt/pricelists/2027/bolt_res_ng_fr_bru_20270101.pdf",
+ "supplier": "bolt",
+ "taxes": {
+  "card_vat_rate": null,
+  "connection_fee": 0.0,
+  "contribution": 0.0,
+  "excise": [
+   [
+    null,
+    0.012073400000000001
+   ]
+  ],
+  "osp": {
+   "q100": 541.36,
+   "q10_gt5000": 12.97,
+   "q10_le5000": 3.69,
+   "q16": 31.55,
+   "q160": 695.28,
+   "q25": 77.85,
+   "q40": 155.69,
+   "q65": 389.36
+  },
+  "vat_rate": 0.0
+ },
+ "valid_until": null
+}
