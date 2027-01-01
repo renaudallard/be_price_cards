@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
+ "_schema_version": 110,
  "_seen_on": "2026-11-29",
  "_sources": [
   {
@@ -10,6 +10,13 @@
    "text": "texts/2026-11/427c84998c40c15d4d3114fa2e42f1efe480c0007fafe1ae140e101a0ebdc527.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECODYNAMIC_RE_WL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "4c829b70db4a6ab8b9951ab7d4ed5d97652b1f8277dba92131b20e212f260283",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2026-11/7f3e183ee0fd2908ef55e9cdaf9ab18008f34058d1c0edc6430714a127a71fe7.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_ECODYNAMIC_RE_WL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

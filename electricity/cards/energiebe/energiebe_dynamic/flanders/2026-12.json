@@ -1,20 +1,20 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "pdf": "f618f7b746f1b9c5ecdbf234cc3144e283055edb498b249818b8033cfa4275b1",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/4e98fa4258f4b13cece1a6b574fa6489bdbaa06495db09b179fc7aae867a2b45.txt",
+   "text": "texts/2027-01/4e98fa4258f4b13cece1a6b574fa6489bdbaa06495db09b179fc7aae867a2b45.txt",
    "url": "https://energie-production-api.azurewebsites.net/api/v1/data/document?key=DynamicTariffs",
    "variant": "layout"
   },
   {
    "pdf": "f618f7b746f1b9c5ecdbf234cc3144e283055edb498b249818b8033cfa4275b1",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/8ee26f210b7b24874f0e51e1481ec3575f146e328989096ff89bb73317673a81.txt",
+   "text": "texts/2027-01/8ee26f210b7b24874f0e51e1481ec3575f146e328989096ff89bb73317673a81.txt",
    "url": "https://energie-production-api.azurewebsites.net/api/v1/data/document?key=DynamicTariffs",
    "variant": "plain"
   }

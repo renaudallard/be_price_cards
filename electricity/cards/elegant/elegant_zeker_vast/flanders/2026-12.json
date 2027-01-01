@@ -1,18 +1,33 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "pdf": "1bb53d600b1e84b903e49d347a1852c3c5179ae4287af0a9f7fa3a748d42c404",
+   "text": "texts/2027-01/8abcbeaca98e89ccb5f26af88aacd4985268a17af78a334bb74546beeccd5cb8.txt",
+   "url": "https://www.elegant.be/api/trpc/energyExchanges.getRates?[('batch', '1'), ('input', '{\"0\": {\"exchangeId\": 13}}')]",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2027-01/5f7048511fcc5ab6f27a26fd0af93176d86815fd2810f8a3efb1eecb7a85a8bf.txt",
+   "url": "https://www.elegant.be/api/trpc/energyExchanges.listIndexes?[('batch', '1'), ('input', '{\"0\": {\"energyType\": \"Electricity\"}}')]",
+   "variant": "text"
+  },
+  {
+   "text": "texts/2027-01/1ce8b46f3bf24d76669cfaab0e8da6b2180bd35de05a3df3de6a589cf6a43b70.txt",
+   "url": "https://www.elegant.be/api/trpc/tariefArchief.search?[('batch', '1'), ('input', '{\"0\": {\"date\": \"2026-12-01\", \"energyType\": \"Electricity\", \"customerType\": \"Residential\"}}')]",
+   "variant": "text"
+  },
+  {
+   "pdf": "f3868c4b042323b7948609299d4249a831f942392743d829aa4630605622e841",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/663c17ad7aeead9d4d0c98f4c4068ad960035fb54a0195ff65d636e7d2d379df.txt",
-   "url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Zeker%20%26%20Vast%20Electricity_Residential.pdf",
+   "text": "texts/2027-01/593a4ea1e82904970da251e32ddfd68f5d1d3783296ffebcfc088d660740ff7e.txt",
+   "url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DZekerVastElectricity_20261201%26proposalDate%3D2026-12-01T00%253A00%253A00.0000000%252B01%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
    "variant": "layout"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "elegant_zeker_vast",
  "direct_debit_discount_eur": null,
  "dsos": {
@@ -160,7 +175,7 @@
   "base_offpeak": null,
   "base_peak": null,
   "base_transition": null,
-  "current": 0.1802,
+  "current": 0.15661629514499997,
   "factor": 0.85,
   "factor_offpeak": null,
   "factor_peak": null,
@@ -168,6 +183,7 @@
   "fixed_for_term": false,
   "floor_at_zero": false,
   "formula": "0.85 x EPEXDAMSPP -1.5 c€/kWh",
+  "index_realised": 0.2019015237,
   "minimum": null,
   "month_indexed": false,
   "offpeak": null,
@@ -186,7 +202,7 @@
  },
  "network_year": null,
  "publication_label": "december 2026",
- "source_url": "https://cdn.elegant.be/Pricing/TariffCharts/Current/Zeker%20%26%20Vast%20Electricity_Residential.pdf",
+ "source_url": "https://www.elegant.be/api/tarief-archief/tariff-chart?tariffChartPath=%2Fapi%2Fv1%2Ftariff-charts%3FproductOfferKey%3DZekerVastElectricity_20261201%26proposalDate%3D2026-12-01T00%253A00%253A00.0000000%252B01%253A00%26Partner%3DElegant%26Channel%3DOnline%26Campaign%3DNone%26Process%3DContractSignup%26CustomerType%3DResidential%26archive%3Dtrue%26Language%3DDutch",
  "supplier": "elegant",
  "supplier_prosumer_eur_per_kva_year": 48.0,
  "taxes": {

@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "ocr": "0.4.2+a5c8a17ccad7 pypdfium2==5.14.0 numpy==2.5.4 pdfplumber==0.11.9",
    "pdf": "f123d361e15ec4f83a8867858cd27c33f6c162dfb5c2e110bd47ef193c4e9064",
-   "text": "texts/2026-12/e9f55f120abcf26b1b69018cb0c922ab0aa13a3af48cece478198a438fe80fd6.txt",
+   "text": "texts/2027-01/e9f55f120abcf26b1b69018cb0c922ab0aa13a3af48cece478198a438fe80fd6.txt",
    "url": "https://portal.ecofixgp.be/docs/prices/current/EL_Ecofix_Be_Flexy_NL.pdf",
    "variant": "layout"
   }

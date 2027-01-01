@@ -1,16 +1,5 @@
 {
  "residential": {
-  "2023-12": {
-   "rate": 0.06,
-   "suppliers": [
-    "eneco",
-    "engie",
-    "luminus",
-    "mega",
-    "octaplus",
-    "social"
-   ]
-  },
   "2024-01": {
    "rate": 0.06,
    "suppliers": [
@@ -630,6 +619,7 @@
     "dots",
     "ebem",
     "ecofix",
+    "ecopower",
     "elegant",
     "eneco",
     "energyknights",
@@ -645,12 +635,19 @@
    ]
   },
   "2027-01": {
-   "too_few": {
-    "0.06": [
-     "dots",
-     "wasewind"
-    ]
-   }
+   "rate": 0.06,
+   "suppliers": [
+    "dots",
+    "ebem",
+    "eneco",
+    "energyknights",
+    "energyvision",
+    "frank",
+    "luminus",
+    "mega",
+    "social",
+    "wasewind"
+   ]
   }
  },
  "standard": {}

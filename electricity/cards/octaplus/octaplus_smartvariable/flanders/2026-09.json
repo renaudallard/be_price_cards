@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
+ "_schema_version": 110,
  "_seen_on": "2026-09-28",
  "_sources": [
   {
@@ -10,6 +10,13 @@
    "text": "texts/2026-09/a72a3c65b440330f021bf8f00485e3c53d9361a41be3c24fbb057de1f405da9d.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_SMARTVARIABLE_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "3a35e1a60704db1a5c50b027459f9b71907600641090407ed9b569c882453a03",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2026-09/997c0aa1986a92f932cde93d3a08f8e23b4862933a2f0ef4f17cc8558d381c1b.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_SMARTVARIABLE_RE_VL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

@@ -1,18 +1,18 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "text": "texts/2026-12/acb274a84608710c7d0fa8879f8a255bb6f038e8d6adaa37873ea4411c680b86.txt",
+   "text": "texts/2027-01/dd2fffa89fb75a2acb046b32eb2a47f95878e27895f91aa6a42b45c053a228be.txt",
    "url": "https://www.cociter.be/electricite/cartes-tarifaires/",
    "variant": "text"
   },
   {
    "pdf": "38e25e5bb4d3641f9aa2980a91872d134f9194093cc7de4d7dddacc73e17eaf4",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/793a84e1d469e742bfad7fd31094b122970a5a879197e58ae15a884ddd0a8cbe.txt",
+   "text": "texts/2027-01/793a84e1d469e742bfad7fd31094b122970a5a879197e58ae15a884ddd0a8cbe.txt",
    "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2612-fr.pdf",
    "variant": "plain"
   }

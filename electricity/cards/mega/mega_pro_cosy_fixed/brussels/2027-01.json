@@ -1,0 +1,117 @@
+{
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
+ "_probe_key": null,
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/2027-01/55ced8197803f15fdf236e2a24799966858d2323ed2216a17fb79495fa780afc.txt",
+   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
+   "variant": "text"
+  },
+  {
+   "pdf": "9c271cb3980185c8225d798222cb4bdc8c79577f5793dcf79a9bac981d2e2cfa",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2027-01/0d4b1c621043763b679d00a06fa340eeef60b7fa3b04bfd9a7f158f1f9150e04.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-012027-Cosy0101-Fixed.pdf",
+   "variant": "plain"
+  }
+ ],
+ "_via": "live",
+ "contract": "mega_pro_cosy_fixed",
+ "direct_debit_discount_eur": null,
+ "dsos": {
+  "sibelga": {
+   "brussels_osp_by_tier": {
+    "gt56": 163.44,
+    "le13": 25.2,
+    "le18": 37.68,
+    "le1_44": 0.0,
+    "le36": 50.28,
+    "le56": 100.56,
+    "le6": 12.6,
+    "le9_6": 20.16
+   },
+   "brussels_power_term_above_13kva": 123.80000000000001,
+   "capacity_eur_per_kw_year": null,
+   "data_management_per_year": 69.50999999999999,
+   "distribution_eco": null,
+   "distribution_exclusive_night": 0.0726,
+   "distribution_medium": null,
+   "distribution_offpeak": 0.0726,
+   "distribution_peak": 0.0969,
+   "distribution_pic": null,
+   "distribution_single": 0.0969,
+   "network_ceiling_eur_per_kwh": null,
+   "prosumer_eur_per_kva_year": null,
+   "transport": 0.0239
+  }
+ },
+ "energy": {
+  "exclusive_night": 0.17989999999999998,
+  "offpeak": 0.17989999999999998,
+  "peak": 0.2034,
+  "single": 0.1916,
+  "yearly_fixed_fee": 135.0,
+  "yearly_fixed_fee_exclusive_night": null
+ },
+ "energy_kind": "fixed",
+ "green_option_eur_per_kwh": null,
+ "injection": null,
+ "loyalty_discounts": [],
+ "minimum_fee": {
+  "each_year": true,
+  "months": 12,
+  "new_customer": false,
+  "on_change": true
+ },
+ "network_year": null,
+ "publication_label": "janvier 2027",
+ "source_url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-012027-Cosy0101-Fixed.pdf",
+ "supplier": "mega",
+ "supplier_prosumer_eur_per_kva_year": null,
+ "taxes": {
+  "brussels_renewables": 0.02342,
+  "energy_contribution": 0.0,
+  "energy_fund_eur_per_month": 0.0,
+  "federal_excise": 0.0111,
+  "federal_excise_bands": [
+   [
+    20000.0,
+    0.0111
+   ],
+   [
+    50000.0,
+    0.009000000000000001
+   ],
+   [
+    1000000.0,
+    0.0083
+   ]
+  ],
+  "flanders_renewables": 0.0,
+  "published_vat_rate": 0.0,
+  "region_connection_fee": 0.0,
+  "region_connection_fee_unavailable": false,
+  "vat_rate": 0.21,
+  "wallonia_renewables": 0.0
+ },
+ "valid_until": "2027-01-31",
+ "welcome_credit_after_months": 12,
+ "welcome_credit_cap_eur": null,
+ "welcome_credit_direct_debit_eur": 40.0,
+ "welcome_credit_eur": 30.0,
+ "welcome_credit_eur_per_kwh": null,
+ "welcome_credit_excludes_night_meter": false,
+ "welcome_credit_injection_eur_per_kwh": null,
+ "welcome_credit_injection_years": 1,
+ "welcome_credit_kind": "anniversary",
+ "welcome_credit_kwh": null,
+ "welcome_credit_kwh_rate": null,
+ "welcome_credit_lump_capped": false,
+ "welcome_credit_new_customers": false,
+ "welcome_credit_pct_of_energy": null,
+ "welcome_credit_requires_direct_debit": false,
+ "welcome_credit_rest_on_leaving": false,
+ "welcome_credit_signing_month": null
+}

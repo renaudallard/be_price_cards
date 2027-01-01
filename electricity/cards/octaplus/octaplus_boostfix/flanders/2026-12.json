@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
+ "_schema_version": 110,
  "_seen_on": "2026-12-31",
  "_sources": [
   {
@@ -10,6 +10,13 @@
    "text": "texts/2026-12/3560641c305134d84b32a30b8a7091642ed748f9264793186a5b68f3824beec2.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_BOOSTFIX_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "832363b1b803749db194a4b96ea88a0eb7c7dd4df26c0fcf41bb7f08f734d083",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2026-12/46f0f6fd440a4f27788b744e5a8d68df7ab1a1923eb6423567d2cc0efeab1ebf.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_BOOSTFIX_RE_VL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

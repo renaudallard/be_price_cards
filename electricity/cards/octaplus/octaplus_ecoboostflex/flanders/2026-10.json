@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
+ "_schema_version": 110,
  "_seen_on": "2026-10-29",
  "_sources": [
   {
@@ -10,6 +10,13 @@
    "text": "texts/2026-10/4ab05e8ae21b81e5b54beac1ff15d84ad4149e7bf76b47401bc4dbb9067087f8.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOBOOSTFLEX_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "be34ce83021e23ecb9dc9fe3c4661768ed61c02bfff1f791498b42d0cd7cbfef",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2026-10/ac3595f22409877c0305f22dc2b9bc302cf323df3e559138285607a9e1e6e576.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOBOOSTFLEX_RE_VL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

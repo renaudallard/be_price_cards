@@ -1,20 +1,20 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "pdf": "ac5305fbcc27041ca8e5e64e750fbcd4914114838b677c8b5fab5c64204a5c52",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/1a2c85b3c4c85487977565508aedf1348ea76aeedc3975241cf7bd23924fd0ef.txt",
+   "text": "texts/2027-01/1a2c85b3c4c85487977565508aedf1348ea76aeedc3975241cf7bd23924fd0ef.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/latest/INJECTION_PROCOMFORT-FIXED_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"
   },
   {
    "pdf": "0dc5f72ae2e4c3b6443d12cd0d3597e5c59e569c049259ed95e5565449e69f2a",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/33d58c4d6facb96ab9d35a053c6a1e0d81c870163f429459947f2c9fbff2d8eb.txt",
+   "text": "texts/2027-01/33d58c4d6facb96ab9d35a053c6a1e0d81c870163f429459947f2c9fbff2d8eb.txt",
    "url": "https://totalenergies.be/static/marketing-documents/b2b/tariff-card/latest/PROCOMFORT-FIXED_ELECTRICITY_VL_FR.pdf",
    "variant": "layout"
   }

@@ -1,23 +1,23 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "text": "texts/2026-12/42d51d19f6264d90b77a738c329c7a43d34a88543ae1cfd84fde66667147e603.txt",
+   "text": "texts/2027-01/42d51d19f6264d90b77a738c329c7a43d34a88543ae1cfd84fde66667147e603.txt",
    "url": "https://www.belvus.be/diensten",
    "variant": "text"
   },
   {
-   "text": "texts/2026-12/35f2706ccbf6cf09ea18e0865423e3aeb2d5fe6d8ae259feeb4b5b53992b9630.txt",
+   "text": "texts/2027-01/35f2706ccbf6cf09ea18e0865423e3aeb2d5fe6d8ae259feeb4b5b53992b9630.txt",
    "url": "https://www.belvus.be/historische-tariefkaarten",
    "variant": "text"
   },
   {
    "pdf": "3246bb55ce74aefc1ba4bf9799a785e6efb4451df2e8f151628804ad10f571a3",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/2a3737bb19331cf043d7c341e74a56d439cdded05df635553106867bf21c38f0.txt",
+   "text": "texts/2027-01/2a3737bb19331cf043d7c341e74a56d439cdded05df635553106867bf21c38f0.txt",
    "url": "https://www.belvus.be/public/tariefkaarten/2026-12/Tariefkaart_Dynamisch_EL.pdf?v=3246bb55ce74",
    "variant": "plain"
   }

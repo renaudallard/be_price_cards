@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "ocr": "0.4.2+a5c8a17ccad7 pypdfium2==5.14.0 numpy==2.5.4 pdfplumber==0.11.9",
    "pdf": "0de78e20e4c2b4e19365fb2e8be7ace2e005c772e07b777e0446c398e7c40e81",
-   "text": "texts/2026-12/76bef8717a1b003104dd7020c096e39dcec93d006de5fa7ef96aa92caec12b06.txt",
+   "text": "texts/2027-01/76bef8717a1b003104dd7020c096e39dcec93d006de5fa7ef96aa92caec12b06.txt",
    "url": "https://portal.ecofixgp.be/docs/prices/current/EL_Ecofix_Motion_Online_NL.pdf",
    "variant": "layout"
   }

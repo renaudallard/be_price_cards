@@ -1,13 +1,13 @@
 {
- "_cached_at": "2026-12-31T16:59:02.592456+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "pdf": "e595eb3bfdeba0998da419d32f5667e5f21706496de958546f0291d5d3cd4c76",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/b5a7687a239df2524dbc9381f4fbc52e900c86c07cccb195e986fa5c26359355.txt",
+   "text": "texts/2027-01/b5a7687a239df2524dbc9381f4fbc52e900c86c07cccb195e986fa5c26359355.txt",
    "url": "https://www.dotsenergy.be/api/tariefkaarten/dots-dynamic",
    "variant": "aligned:1.0"
   }
@@ -146,13 +146,13 @@
   }
  },
  "energy": {
-  "base": 0.0265636,
+  "base": 0.0105996,
   "factor": 1.1130000000000002,
   "quarter_hourly": true,
   "yearly_fixed_fee": 63.599999999999994
  },
  "energy_kind": "dynamic",
- "green_option_eur_per_kwh": null,
+ "green_option_eur_per_kwh": 0.00419,
  "injection": {
   "base": -0.01,
   "base_offpeak": null,
@@ -193,6 +193,7 @@
   "published_vat_rate": 0.0,
   "region_connection_fee": 0.0,
   "region_connection_fee_unavailable": false,
+  "renewables_signed": true,
   "vat_rate": 0.0,
   "wallonia_renewables": 0.0
  },

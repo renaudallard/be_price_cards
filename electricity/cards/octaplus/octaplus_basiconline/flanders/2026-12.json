@@ -1,7 +1,7 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
+ "_schema_version": 110,
  "_seen_on": "2026-12-31",
  "_sources": [
   {
@@ -10,6 +10,13 @@
    "text": "texts/2026-12/d47b69d37efa1287f3bfcf0b6c5b466b8980260043e4fed60654803349ae008e.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_BASICONLINE_RE_VL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "ac8f4f2b8b38647541d8db413b106ea2c199b43a5e87549161998cf0af88e628",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2026-12/7b75f6d01a2590bd6a33369524a9b2d080c809da911b36c81e226e39cd29418d.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_BASICONLINE_RE_VL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

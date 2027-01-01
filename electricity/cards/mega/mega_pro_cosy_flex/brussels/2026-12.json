@@ -1,23 +1,25 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "text": "texts/2026-12/7b43d279fb3341a96484823b10d2c839991fa09059e91892727c2564e74f6cea.txt",
-   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
-   "variant": "text"
+   "pdf": "4b2db540eeeb0ad3ca373ba9dfefd6ae960b7e4f1a598d810bb37c6eb9691e44",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2027-01/931ceac0e7ab07b7b4c70f740cea4ad1e1f5915ab15c1cbe99feb167c8deaff4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-012027-Cosy0101.pdf",
+   "variant": "plain"
   },
   {
    "pdf": "e3c23676098ce241acbafe8b762838d7df372ad451a49813f91238c47eedd2ba",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/b8c2dd37e749ecdbbb156513d17ac40bba118acfab8fd1aee22f1d0b702c0e32.txt",
+   "text": "texts/2027-01/b8c2dd37e749ecdbbb156513d17ac40bba118acfab8fd1aee22f1d0b702c0e32.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-BX-122026-Cosy1112.pdf",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "mega_pro_cosy_flex",
  "direct_debit_discount_eur": null,
  "dsos": {

@@ -1,15 +1,22 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
    "pdf": "4e8c907f81e2dafbf304d11e80b13533143c0e555f5111c074043b894e9d19cb",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/7163a2bda190dc4d805e34b0e8454c2ec8ea132d30e4a900caa6dcec8b02bef9.txt",
+   "text": "texts/2027-01/7163a2bda190dc4d805e34b0e8454c2ec8ea132d30e4a900caa6dcec8b02bef9.txt",
    "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOFIXED_RE_WL_FR.pdf",
    "variant": "aligned:1.0"
+  },
+  {
+   "pdf": "4e8c907f81e2dafbf304d11e80b13533143c0e555f5111c074043b894e9d19cb",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2027-01/f347d3accf5260389c7c461650207f582c9d35110c53cae89580af7b7ce74288.txt",
+   "url": "https://files.octaplus.be/tariffs/E_OCTA_ECOFIXED_RE_WL_FR.pdf",
+   "variant": "plain"
   }
  ],
  "_via": "live",

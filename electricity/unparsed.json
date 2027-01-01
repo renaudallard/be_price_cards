@@ -1,11 +1,4 @@
 {
-  "aspiravi/aspiravi_eco_plus_flex/flanders/2023-12": [
-    {
-      "url": "https://aspiravi-energy.be/wp-content/uploads/2024/10/TariffCard-Website-History_900027_Eco_Plus_flex_huishoudelijk_december-23.pdf",
-      "pdf": "08ba426400e63dadb4379b9766a0e3013bca22aa060247cccbeeea00c76186f2",
-      "via": "archive"
-    }
-  ],
   "aspiravi/aspiravi_eco_plus_flex/flanders/2024-01": [
     {
       "url": "https://aspiravi-energy.be/wp-content/uploads/2024/10/TariffCard-Website-History_900027_Eco_Plus_flex_huishoudelijk_januari-24.pdf",
@@ -195,13 +188,6 @@
       "via": "archive"
     }
   ],
-  "cociter/cociter_variable/wallonia/2023-12": [
-    {
-      "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2312-fr.pdf",
-      "pdf": "e7364b0774cef6877f4a8a8325626dcc2ca1476548533eb81a4f292607143e15",
-      "via": "archive"
-    }
-  ],
   "cociter/cociter_variable/wallonia/2024-01": [
     {
       "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2401-fr.pdf",
@@ -227,13 +213,6 @@
     {
       "url": "https://www.cociter.be/wp-content/uploads/RCVar_YMR_Coop-2404-fr.pdf",
       "pdf": "71875a96f9feb354b12b9e4bbde83e3096739b55f47614e63435420725ffc824",
-      "via": "archive"
-    }
-  ],
-  "ebem/ebem_dynamic/flanders/2023-12": [
-    {
-      "url": "https://www.ebem.be/media/fnoo2joj/ebem_tariefkaart-dynamic-12-2023_web.pdf",
-      "pdf": "433609482579c3d857324a0ba2285ffd4455843ce49b12abd92cd79c62db0047",
       "via": "archive"
     }
   ],
@@ -381,20 +360,6 @@
     {
       "url": "https://www.ebem.be/media/avcndgw2/ebem_tariefkaart-dynamic_09-2025.pdf",
       "pdf": "43758334748178b9647ab65e95ced0ae22b7724e683141f91823c2c6fb8ba9f0",
-      "via": "archive"
-    }
-  ],
-  "ebem/ebem_variable/flanders/2023-12": [
-    {
-      "url": "https://www.ebem.be/media/atkjcpuc/ebem_tariefkaart-elek-12-2023_web.pdf",
-      "pdf": "f370d7f63747c10568be3d7c60e35afd8ef862a686d535931e532acc6380d3ed",
-      "via": "archive"
-    }
-  ],
-  "energiebe/energiebe_dynamic/flanders/2023-12": [
-    {
-      "url": "https://energie.blob.core.windows.net/cms/assets/December_Tariefkaart_Energie_be_Dynamisch_RES_9d48856ae9.pdf",
-      "pdf": "dd72f84a3776ddd44f0475ce2e8f89ccd53a0aaf799dccda1e420ac5dcafb04e",
       "via": "archive"
     }
   ],
@@ -559,13 +524,6 @@
       "via": "archive"
     }
   ],
-  "energiebe/energiebe_fixed/flanders/2023-12": [
-    {
-      "url": "https://energie.blob.core.windows.net/cms/assets/December_Tariefkaart_Vast_Energie_be_ELEK_RES_e7fccb4d6f.pdf",
-      "pdf": "6ad9655ee432e92e718c420013b60c93a5338fc12d165740a6ee7dd5753aa496",
-      "via": "archive"
-    }
-  ],
   "energiebe/energiebe_fixed/flanders/2024-01": [
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/Januari_Tariefkaart_Vast_Energie_be_ELEK_RES_ebff71f326.pdf",
@@ -724,13 +682,6 @@
     {
       "url": "https://energie.blob.core.windows.net/cms/assets/November_Tariefkaart_Energie_be_Vast_aangepaste_gwkk_res_e60075f312.pdf",
       "pdf": "815c5209440b205b40b3db4938d6ef13390ab61d654e3d1f0d6fd65923648c2c",
-      "via": "archive"
-    }
-  ],
-  "energiebe/energiebe_variable/flanders/2023-12": [
-    {
-      "url": "https://energie.blob.core.windows.net/cms/assets/December_Tariefkaart_Variabel_Energie_be_ELEK_RES_03849c42a9.pdf",
-      "pdf": "fb38e8f0d9d94092ac843e460d3976a8bbef91befad983f1804668469ef595a7",
       "via": "archive"
     }
   ],
@@ -895,48 +846,6 @@
       "via": "archive"
     }
   ],
-  "engie/engie_empty_house/brussels/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_R_GREY_C_I_00_B_F&monthOffset=36&segment=R&language=F",
-      "pdf": "53ca9fed1395d920f14fcaf253ebda947c47839c1a9112753ff902e66e532140",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_empty_house/flanders/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_R_GREY_C_I_00_V_F&monthOffset=36&segment=R&language=F",
-      "pdf": "6d1be95bd4ab6bb3cd0c4c97ce304dbb6b5ab1f582bafdd02c41a230824e248d",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_empty_house/wallonia/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_R_GREY_C_I_00_W_F&monthOffset=36&segment=R&language=F",
-      "pdf": "e1670db920f8814a2eae8824484500967516a02494dbdd90638d431c9333a121",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_pro_empty_house/brussels/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_00_B_F&monthOffset=36&segment=P&language=F",
-      "pdf": "93b5a44f8ea24d5b301e8ef752b6e58fd0682c2360b4636e73044f67e86945c4",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_pro_empty_house/flanders/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_00_V_F&monthOffset=36&segment=P&language=F",
-      "pdf": "b664f33885bbf7b89cb19af54748ff5c3debb829165cc1b620c74879435980d5",
-      "via": "archive"
-    }
-  ],
-  "engie/engie_pro_empty_house/wallonia/2023-12": [
-    {
-      "url": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPTYHOUSE_P_GREY_C_I_00_W_F&monthOffset=36&segment=P&language=F",
-      "pdf": "efd8903b3316c10eeabdf8703e555ca922659affe242c0d00ea22a8c97b0a20c",
-      "via": "archive"
-    }
-  ],
   "frank/frank_dynamic/flanders/2026-03": [
     {
       "url": "https://cdn.sanity.io/files/8navd656/production-be/e21df1d1b938c5b1dee07cd2c24548605669d53e.pdf",
@@ -1012,6 +921,36 @@
       "url": "https://srv.octaplus.be/websiterest/getTariffSheet?RequestedPDF=2024-06 E OCTA+SMARTVARIABLE RE VL FR.pdf",
       "pdf": "0d29eda981d8401bb5fe9718f076106228002a813db35ddd0f3486bb6dcb40e5",
       "via": "archive"
+    }
+  ],
+  "social/social_engie/brussels/2027-01": [
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2026-Q4.pdf",
+      "pdf": "47a65291a950f7dc108be06d78668dc0754b432d7c55b014ecb859d106ddf659"
+    },
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2027-Q1.pdf",
+      "pdf": "52035200564ff9a80bd6e5d4498cab203f339e54dcf952d81c0dc5233e76402b"
+    }
+  ],
+  "social/social_engie/flanders/2027-01": [
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2026-Q4.pdf",
+      "pdf": "47a65291a950f7dc108be06d78668dc0754b432d7c55b014ecb859d106ddf659"
+    },
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2027-Q1.pdf",
+      "pdf": "52035200564ff9a80bd6e5d4498cab203f339e54dcf952d81c0dc5233e76402b"
+    }
+  ],
+  "social/social_engie/wallonia/2027-01": [
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2026-Q4.pdf",
+      "pdf": "47a65291a950f7dc108be06d78668dc0754b432d7c55b014ecb859d106ddf659"
+    },
+    {
+      "url": "https://www.creg.be/sites/default/files/assets/Tarifs/Social/E-TSS-FR-2027-Q1.pdf",
+      "pdf": "52035200564ff9a80bd6e5d4498cab203f339e54dcf952d81c0dc5233e76402b"
     }
   ],
   "totalenergies/totalenergies_mydynamic/brussels/2025-10": [

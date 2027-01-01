@@ -2603,6 +2603,149 @@
     "distribution_single": 0.0939223,
     "transport": 0.0214403
    }
+  },
+  "2027-01": {
+   "aieg": {
+    "data_management_per_year": 17.3489325,
+    "distribution_eco": 0.0458095,
+    "distribution_exclusive_night": 0.0670095,
+    "distribution_medium": 0.0988095,
+    "distribution_offpeak": 0.0670095,
+    "distribution_peak": 0.1213345,
+    "distribution_pic": 0.1518095,
+    "distribution_single": 0.1094095,
+    "prosumer_eur_per_kva_year": 82.1623905,
+    "transport": 0.0311019
+   },
+   "aiesh": {
+    "data_management_per_year": 17.1162498,
+    "distribution_eco": 0.0607094,
+    "distribution_exclusive_night": 0.0870365,
+    "distribution_medium": 0.126527,
+    "distribution_offpeak": 0.0870365,
+    "distribution_peak": 0.1544995,
+    "distribution_pic": 0.1923446,
+    "distribution_single": 0.1396906,
+    "prosumer_eur_per_kva_year": 97.0596921,
+    "transport": 0.0311019
+   },
+   "fluvius_antwerpen": {
+    "capacity_eur_per_kw_year": 53.865018,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.05095,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0535892,
+    "transport": 0.0
+   },
+   "fluvius_halle_vilvoorde": {
+    "capacity_eur_per_kw_year": 59.7704095,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0531448,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0556618,
+    "transport": 0.0
+   },
+   "fluvius_imewo": {
+    "capacity_eur_per_kw_year": 57.5618378,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0527953,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0554341,
+    "transport": 0.0
+   },
+   "fluvius_intergem": {
+    "capacity_eur_per_kw_year": 55.6810744,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0539457,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0567129,
+    "transport": 0.0
+   },
+   "fluvius_iveka": {
+    "capacity_eur_per_kw_year": 61.2445199,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0611988,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0646373,
+    "transport": 0.0
+   },
+   "fluvius_limburg": {
+    "capacity_eur_per_kw_year": 54.2063768,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0560204,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0589194,
+    "transport": 0.0
+   },
+   "fluvius_west": {
+    "capacity_eur_per_kw_year": 62.4539829,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.0645308,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0680693,
+    "transport": 0.0
+   },
+   "fluvius_zenne_dijle": {
+    "capacity_eur_per_kw_year": 58.8595217,
+    "data_management_per_year": 18.48,
+    "distribution_exclusive_night": 0.055694,
+    "distribution_offpeak": null,
+    "distribution_peak": null,
+    "distribution_single": 0.0585259,
+    "transport": 0.0
+   },
+   "ores": {
+    "data_management_per_year": 13.54,
+    "distribution_eco": 0.0521249,
+    "distribution_exclusive_night": 0.0769333,
+    "distribution_medium": 0.1141458,
+    "distribution_offpeak": 0.0769333,
+    "distribution_peak": 0.1405047,
+    "distribution_pic": 0.1761668,
+    "distribution_single": 0.12655,
+    "prosumer_eur_per_kva_year": 93.1871117,
+    "transport": 0.0311019
+   },
+   "resa": {
+    "data_management_per_year": 25.0,
+    "distribution_eco": 0.0594244,
+    "distribution_exclusive_night": 0.0795479,
+    "distribution_medium": 0.1097332,
+    "distribution_offpeak": 0.0795479,
+    "distribution_peak": 0.1311144,
+    "distribution_pic": 0.1600419,
+    "distribution_single": 0.1197949,
+    "prosumer_eur_per_kva_year": 81.79,
+    "transport": 0.0311019
+   },
+   "rew": {
+    "data_management_per_year": 21.62,
+    "distribution_eco": 0.0527673,
+    "distribution_exclusive_night": 0.0753206,
+    "distribution_medium": 0.1091505,
+    "distribution_offpeak": 0.0753206,
+    "distribution_peak": 0.1331135,
+    "distribution_pic": 0.1655338,
+    "distribution_single": 0.1204272,
+    "prosumer_eur_per_kva_year": 91.11,
+    "transport": 0.0311019
+   },
+   "sibelga": {
+    "brussels_power_term_above_13kva": 123.8,
+    "data_management_per_year": 69.51,
+    "distribution_exclusive_night": 0.0725733,
+    "distribution_offpeak": 0.0725733,
+    "distribution_peak": 0.096929,
+    "distribution_single": 0.096929,
+    "transport": 0.0239311
+   }
   }
  }
 }

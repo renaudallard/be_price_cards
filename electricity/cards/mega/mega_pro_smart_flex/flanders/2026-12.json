@@ -1,23 +1,25 @@
 {
- "_cached_at": "2026-12-31T12:18:58.541861+00:00",
+ "_cached_at": "2027-01-01T13:58:52.736914+00:00",
  "_probe_key": null,
- "_schema_version": 108,
- "_seen_on": "2026-12-31",
+ "_schema_version": 110,
+ "_seen_on": "2027-01-01",
  "_sources": [
   {
-   "text": "texts/2026-12/7b43d279fb3341a96484823b10d2c839991fa09059e91892727c2564e74f6cea.txt",
-   "url": "https://www.mega.be/fr/energie/cartes-tarifaires",
-   "variant": "text"
+   "pdf": "758e13c626222184129061f7f20f7349d5be1954dea25fd536c3ddc2b6a065ae",
+   "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
+   "text": "texts/2027-01/26f4112e08ca046386ed71ea978b9c31639973a0d621905d168ac132951bdee4.txt",
+   "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-012027-Smart0101.pdf",
+   "variant": "plain"
   },
   {
    "pdf": "07610605c287b77b932ca8836390969aa5e68205e8808d8f0c2bc19befe266fc",
    "readers": "pypdf==7.4.2 pdfplumber==0.11.9 render=a87e691a0a9cf026",
-   "text": "texts/2026-12/6f6b990196ab8dbb6e91deff9b61a3701fd8c1d1e3f2c3ec8ce2a98097ede746.txt",
+   "text": "texts/2027-01/6f6b990196ab8dbb6e91deff9b61a3701fd8c1d1e3f2c3ec8ce2a98097ede746.txt",
    "url": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2B-VL-122026-Smart0112.pdf",
    "variant": "plain"
   }
  ],
- "_via": "live",
+ "_via": "archive",
  "contract": "mega_pro_smart_flex",
  "direct_debit_discount_eur": null,
  "dsos": {
