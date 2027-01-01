@@ -15,7 +15,7 @@ month's card, still in force in it; a blank cell is a month the archive does not
 - [dots](coverage/dots.md): 1 row, 2026-09 to 2027-01
 - [ebem](coverage/ebem.md): 2 rows, 2025-01 to 2027-01
 - [ecofix](coverage/ecofix.md): 4 rows, 2026-09 to 2026-12
-- [elegant](coverage/elegant.md): 3 rows, 2025-12 to 2026-12
+- [elegant](coverage/elegant.md): 5 rows, 2025-12 to 2027-01
 - [eneco](coverage/eneco.md): 8 rows, 2024-01 to 2027-01
 - [energiebe](coverage/energiebe.md): 2 rows, 2024-01 to 2026-12
 - [energyvision](coverage/energyvision.md): 7 rows, 2025-10 to 2027-01
