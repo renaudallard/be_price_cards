@@ -1,0 +1,29 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/6cfba3a75d3cb334e4c235709c6fe7998b2089d20a3b6e194e3f5930b7e57704.txt",
+   "url": "https://www.swde.be/fr/le-prix-de-leau-la-swde",
+   "variant": "text"
+  }
+ ],
+ "basis_eur_per_m3": null,
+ "comfort_eur_per_m3": null,
+ "cva_eur_per_m3": 2.888,
+ "cvd_eur_per_m3": 3.33,
+ "fse_eur_per_m3": 0.0357,
+ "linear_eur_per_m3": null,
+ "publication_label": "SWDE water prices 2027 (page states no year)",
+ "region": "wallonia",
+ "sanering_bovengemeentelijk_eur_per_m3": 0.0,
+ "sanering_gemeentelijk_eur_per_m3": 0.0,
+ "social_intervention_first_person": 0.0,
+ "social_intervention_per_extra_person": 0.0,
+ "source_url": "https://www.swde.be/fr/le-prix-de-leau-la-swde",
+ "utility": "swde",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
+ "vat_rate": 0.06,
+ "yearly_fixed_fee": 153.24,
+ "yearly_fixed_fee_per_resident_discount": 0.0
+}

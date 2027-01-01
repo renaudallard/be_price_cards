@@ -1,0 +1,36 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/12ec2baf243d5f7a1db73235582dee819baa5be22617f9bf45040b21cc7887a7.txt",
+   "url": "https://www.aquaduin.be/nl/zelf-regelen/tarieven/tarieven-2027",
+   "variant": "text"
+  },
+  {
+   "pdf": "00918ce81e598ec2c9f37901a1d5c79618c1bc08587f6eeeb5ef1f30a73c1967",
+   "readers": "pdfplumber==0.11.11 render=ae8e9717f32747e1",
+   "text": "texts/72174bb6b8dffd37f3322cf93e36226571b9dd58318c0366617eefe078078864.txt",
+   "url": "https://www.aquaduin.be/volumes/general/Paginas/Tarieven/overzicht-tarieven-2027.pdf?v=1798037346",
+   "variant": "layout"
+  }
+ ],
+ "basis_eur_per_m3": 6.2804,
+ "comfort_eur_per_m3": 12.5608,
+ "cva_eur_per_m3": 0.0,
+ "cvd_eur_per_m3": 0.0,
+ "fse_eur_per_m3": 0.0,
+ "linear_eur_per_m3": null,
+ "publication_label": "Aquaduin overzicht tarieven 2027",
+ "region": "flanders",
+ "sanering_bovengemeentelijk_eur_per_m3": 0.0,
+ "sanering_gemeentelijk_eur_per_m3": 0.0,
+ "social_intervention_first_person": 0.0,
+ "social_intervention_per_extra_person": 0.0,
+ "source_url": "https://www.aquaduin.be/nl/zelf-regelen/tarieven/tarieven-2027",
+ "utility": "aquaduin",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
+ "vat_rate": 0.06,
+ "yearly_fixed_fee": 100.0,
+ "yearly_fixed_fee_per_resident_discount": 20.0
+}

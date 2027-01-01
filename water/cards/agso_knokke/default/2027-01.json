@@ -1,0 +1,29 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/ea6547b459e01ae427d3a1a35ce82922f2b0c1e28ea08b0f2719a56663605ecb.txt",
+   "url": "https://www.agsoknokke-heist.be/waterbedrijf/tarieven/tarieven-kleinverbruikers",
+   "variant": "text"
+  }
+ ],
+ "basis_eur_per_m3": 2.4368,
+ "comfort_eur_per_m3": 4.8736,
+ "cva_eur_per_m3": 0.0,
+ "cvd_eur_per_m3": 0.0,
+ "fse_eur_per_m3": 0.0,
+ "linear_eur_per_m3": null,
+ "publication_label": "AGSO Knokke-Heist tarieven 2027",
+ "region": "flanders",
+ "sanering_bovengemeentelijk_eur_per_m3": 1.7885,
+ "sanering_gemeentelijk_eur_per_m3": 2.0568,
+ "social_intervention_first_person": 0.0,
+ "social_intervention_per_extra_person": 0.0,
+ "source_url": "https://www.agsoknokke-heist.be/waterbedrijf/tarieven/tarieven-kleinverbruikers",
+ "utility": "agso_knokke",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
+ "vat_rate": 0.06,
+ "yearly_fixed_fee": 100.0,
+ "yearly_fixed_fee_per_resident_discount": 20.0
+}

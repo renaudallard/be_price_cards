@@ -1,0 +1,34 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/ce6c7eb173b5c384d995ddb676beee95ecf46d25f6a46706860e2a9d942ab970.txt",
+   "url": "https://www.saint-leger.be/vivre-a-saint-leger/services-communaux/taxes-et-redevances/redevances?b_size=200",
+   "variant": "text"
+  },
+  {
+   "text": "texts/6cfba3a75d3cb334e4c235709c6fe7998b2089d20a3b6e194e3f5930b7e57704.txt",
+   "url": "https://www.swde.be/fr/le-prix-de-leau-la-swde",
+   "variant": "text"
+  }
+ ],
+ "basis_eur_per_m3": null,
+ "comfort_eur_per_m3": null,
+ "cva_eur_per_m3": 2.888,
+ "cvd_eur_per_m3": 1.7976,
+ "fse_eur_per_m3": 0.0357,
+ "linear_eur_per_m3": null,
+ "publication_label": "Saint-Léger tarif de l'eau, exercice 2026 (exercice 2027 pas encore publié), CVA et FSE de la SWDE",
+ "region": "wallonia",
+ "sanering_bovengemeentelijk_eur_per_m3": 0.0,
+ "sanering_gemeentelijk_eur_per_m3": 0.0,
+ "social_intervention_first_person": 0.0,
+ "social_intervention_per_extra_person": 0.0,
+ "source_url": "https://www.saint-leger.be/vivre-a-saint-leger/services-communaux/taxes-et-redevances/redevances?b_size=200",
+ "utility": "saint_leger",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
+ "vat_rate": 0.06,
+ "yearly_fixed_fee": 122.592,
+ "yearly_fixed_fee_per_resident_discount": 0.0
+}

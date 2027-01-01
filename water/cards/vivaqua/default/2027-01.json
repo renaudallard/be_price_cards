@@ -1,0 +1,34 @@
+{
+ "_seen_on": "2027-01-01",
+ "_sources": [
+  {
+   "text": "texts/9cbb3c4ca13405b0118db4fc0b893eba200ac4b484cb2c3dfb03e7a238998953.txt",
+   "url": "https://www.vivaqua.be/en/the-domestic-linear-rate/",
+   "variant": "text"
+  },
+  {
+   "text": "texts/db5c7ff40056baccb91e747d66a8d689f1855665d3379352bc1fd7b080ee2600.txt",
+   "url": "https://www.vivaqua.be/fr/intervention-sociale/",
+   "variant": "text"
+  }
+ ],
+ "basis_eur_per_m3": null,
+ "comfort_eur_per_m3": null,
+ "cva_eur_per_m3": 0.0,
+ "cvd_eur_per_m3": 0.0,
+ "fse_eur_per_m3": 0.0,
+ "linear_eur_per_m3": 2.424528301886792,
+ "publication_label": "Price from January 1st 2027 (VAT included 6 %)",
+ "region": "brussels",
+ "sanering_bovengemeentelijk_eur_per_m3": 0.0,
+ "sanering_gemeentelijk_eur_per_m3": 2.8679245283018866,
+ "social_intervention_first_person": 58.7,
+ "social_intervention_per_extra_person": 53.36,
+ "source_url": "https://www.vivaqua.be/en/the-domestic-linear-rate/",
+ "utility": "vivaqua",
+ "valid_from": "2027-01-01",
+ "valid_until": "2027-12-31",
+ "vat_rate": 0.06,
+ "yearly_fixed_fee": 39.72641509433962,
+ "yearly_fixed_fee_per_resident_discount": 0.0
+}
